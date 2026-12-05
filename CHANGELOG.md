@@ -1,5 +1,14 @@
 # @pocket-trash/localizations
 
+## 0.59.0
+
+_Published 2026-12-05._
+
+### Minor Changes
+
+- 904b4e6: Require Node 24.21.0 or newer within Node 24, and run pnpm scripts on the pinned
+  Node 24.21.0 through pnpm runtime management.
+
 ## 0.58.1
 
 _Published 2026-12-05._
