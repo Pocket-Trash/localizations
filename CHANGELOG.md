@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.59.1
+
+_Published 2026-12-05._
+
+### Patch Changes
+
+- ed31a39: Remove the committed agent skill copies and the `skills` CLI dev dependency; agents get skills from the `pt` plugin.
+
 ## 0.59.0
 
 _Published 2026-12-05._
