@@ -73,16 +73,17 @@ Use a conventional commit message for the pull request title too, such as
 
 ## Dependency Security
 
-pnpm runs this repo on Node 22.20.0, whatever Node is active in your shell.
-`devEngines.runtime` in `package.json` pins it: `pnpm install` downloads that
-Node (its integrity hashes are in `pnpm-lock.yaml`), and `pnpm run`,
-`pnpm exec`, and Git hooks use it, so you do not need nvm to switch versions.
+pnpm runs this repo on Node 24.21.0, the same version as the other Pocket Trash
+repos, whatever Node is active in your shell. `devEngines.runtime` in
+`package.json` pins it: `pnpm install` downloads that Node (its integrity hashes
+are in `pnpm-lock.yaml`), and `pnpm run`, `pnpm exec`, and Git hooks use it, so
+you do not need nvm to switch versions.
 CI's `setup-node` uses the same version, and a test fails when the two differ.
 To change Node, update `devEngines.runtime.version`, the `engines` range, and
 every `node-version` in `.github/workflows` together. The release script still
 publishes with the npm CLI the publish workflow installs.
 
-Use Node 22.20.0 or newer within Node 22 and pnpm 11.27.1. Installs reject
+Use Node 24.21.0 or newer within Node 24 and pnpm 11.27.1. Installs reject
 external package releases younger than seven days, missing publication times,
 and lockfiles that do not satisfy the current policy.
 
