@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.58.1
+
+_Published 2026-12-05._
+
+### Patch Changes
+
+- 3ef970b: Patch the `tar` advisories pulled in by the `skills` CLI dev dependency.
+
 ## 0.58.0
 
 _Published 2026-11-27._
