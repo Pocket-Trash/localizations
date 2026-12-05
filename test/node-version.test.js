@@ -12,12 +12,15 @@ test("pnpm pins one exact Node version inside the engines range", () => {
     version: pinned,
     onFail: "download",
   });
-  assert.match(pinned, /^22\.\d+\.\d+$/u);
-  const [, minor] = pinned.split(".").map(Number);
-  const [, minimumMinor] = /^>=22\.(\d+)\.\d+ <23$/u
+  assert.match(pinned, /^24\.\d+\.\d+$/u);
+  const [, minor, patch] = pinned.split(".").map(Number);
+  const [, minimumMinor, minimumPatch] = /^>=24\.(\d+)\.(\d+) <25$/u
     .exec(pkg.engines.node)
     .map(Number);
-  assert.ok(minor >= minimumMinor, `${pinned} satisfies ${pkg.engines.node}`);
+  assert.ok(
+    minor > minimumMinor || (minor === minimumMinor && patch >= minimumPatch),
+    `${pinned} satisfies ${pkg.engines.node}`,
+  );
 });
 
 test("scripts run on the pinned Node version", () => {

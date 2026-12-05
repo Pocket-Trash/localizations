@@ -56,12 +56,12 @@
     "test": "pnpm changelog:validate && pnpm run build && node --test"
   },
   "engines": {
-    "node": ">=22.20.0 <23"
+    "node": ">=24.21.0 <25"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "22.20.0",
+      "version": "24.21.0",
       "onFail": "download"
     }
   },
