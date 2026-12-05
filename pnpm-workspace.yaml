@@ -5,5 +5,3 @@ minimumReleaseAgeExclude:
   - "@pocket-trash/skills"
 minimumReleaseAgeIgnoreMissingTime: false
 minimumReleaseAgeStrict: true
-overrides:
-  "tar@7": "8.0.2"

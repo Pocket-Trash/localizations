@@ -1,6 +1,6 @@
 # System Instructions
 
-- Pocket Trash repo skills come from `https://github.com/Pocket-Trash/skills` as the single source of truth for Codex and Claude Code. New worktrees install them automatically. Do not edit local skill copies directly; update the shared repo instead.
+- Pocket Trash skills come from the `pt` plugin (`https://github.com/Pocket-Trash/skills`), the single source of truth for Codex and Claude Code. Use them by their plugin names, such as `$pt:commit` or `/pt:commit`. This repo commits no skill copies; change skills in the `skills` repo.
 - After code changes, run:
   - `pnpm format`
   - `pnpm lint`
