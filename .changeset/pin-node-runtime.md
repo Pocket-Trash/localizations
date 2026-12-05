@@ -1,5 +1,6 @@
 ---
-"@pocket-trash/localizations": patch
+"@pocket-trash/localizations": minor
 ---
 
-Run pnpm scripts on the pinned Node 22.20.0 through pnpm runtime management.
+Require Node 24.21.0 or newer within Node 24, and run pnpm scripts on the pinned
+Node 24.21.0 through pnpm runtime management.
