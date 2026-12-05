@@ -56,7 +56,14 @@
     "test": "pnpm changelog:validate && pnpm run build && node --test"
   },
   "engines": {
-    "node": ">=22.20.0 <23"
+    "node": ">=24.21.0 <25"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.21.0",
+      "onFail": "download"
+    }
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.14",
