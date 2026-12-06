@@ -229,6 +229,16 @@ async function startRegistry(t, packages) {
 
 async function startAuditRegistry(t, audit, status = 200) {
   const server = createServer((request, response) => {
+    // A global pnpm 12 switches to the pinned pnpm through this registry.
+    // Send its metadata lookups to npm; only the audit gets the fixture.
+    if (request.method === "GET") {
+      response
+        .writeHead(307, {
+          location: `https://registry.npmjs.org${request.url}`,
+        })
+        .end();
+      return;
+    }
     if (request.method !== "POST") {
       response.writeHead(404).end();
       return;
