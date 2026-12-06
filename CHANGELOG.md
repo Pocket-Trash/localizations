@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.59.2
+
+_Published 2026-12-06._
+
+### Patch Changes
+
+- f014273: Fix the security policy audit tests when the global pnpm is 12.
+
 ## 0.59.1
 
 _Published 2026-12-05._
