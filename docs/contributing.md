@@ -83,7 +83,7 @@ To change Node, update `devEngines.runtime.version`, the `engines` range, and
 every `node-version` in `.github/workflows` together. The release script still
 publishes with the npm CLI the publish workflow installs.
 
-Use Node 24.21.0 or newer within Node 24 and pnpm 11.27.1. Installs reject
+Use Node 24.21.0 or newer within Node 24 and pnpm 12.25.1. Installs reject
 external package releases younger than seven days, missing publication times,
 and lockfiles that do not satisfy the current policy.
 
