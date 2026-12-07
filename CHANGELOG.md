@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.59.3
+
+_Published 2026-12-07._
+
+### Patch Changes
+
+- 4eae144: Pin pnpm 12.25.1.
+
 ## 0.59.2
 
 _Published 2026-12-06._
