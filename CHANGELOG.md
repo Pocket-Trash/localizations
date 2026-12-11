@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.59.4
+
+_Published 2026-12-11._
+
+### Patch Changes
+
+- c5aefdb: Move GitHub Actions from the Node 20 runtime to their Node 24 releases.
+
 ## 0.59.3
 
 _Published 2026-12-07._
