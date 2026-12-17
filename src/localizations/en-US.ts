@@ -702,9 +702,40 @@ export const enUS = {
         catalogImageTrash: "Catalog image trash",
         description: "Manage Pocket Trash administration.",
         materials: "Materials",
+        sendNotification: "Send notification",
         title: "Admin Panel",
       },
       notifications: {
+        send: {
+          title: "Send notification",
+          description:
+            "Send a title and a Markdown message to chosen users or to everyone.",
+          audienceLabel: "Audience",
+          audienceUsers: "Chosen users",
+          audienceEveryone: "Everyone",
+          audienceEveryoneHelp: "Every user except banned users.",
+          recipientSearchLabel: "Search users",
+          recipientSearchPlaceholder: "Search by name or email",
+          recipientNoResults: "No users found.",
+          recipientsSelected: "Selected users: {count}",
+          removeRecipient: "Remove {name}",
+          recipientRequired: "Choose at least one user.",
+          titleLabel: "Title",
+          titleRequired: "A title is required.",
+          messageLabel: "Message",
+          messageRequired: "A message is required.",
+          noRecall: "You cannot recall a notification after you send it.",
+          submit: "Send notification",
+          sending: "Sending…",
+          confirmEveryone: {
+            title: "Send to everyone?",
+            description:
+              "Every user except banned users will get this notification. You cannot recall it.",
+            confirm: "Send to everyone",
+          },
+          success: "Notification sent. Recipients: {count}",
+          failure: "We couldn't send this notification. Try again.",
+        },
         title: "Notifications",
       },
       settings: {
@@ -779,6 +810,8 @@ export const enUS = {
           reject: "Reject collection item",
           title: "Collection item approval",
         },
+        ownerReasonHelp: "The owner sees this reason in their notification.",
+        ownerReasonLabel: "Reason for the owner",
         reasonLabel: "Decision reason",
         reasonPlaceholder: "Explain this approval decision",
         reject: "Reject product",
@@ -1838,12 +1871,90 @@ export const enUS = {
       logOut: "Log out",
       materials: "Materials",
       makers: "Makers",
+      notifications: "Notifications",
       privacy: "Privacy",
       products: "Products",
       resources: "Resources",
       selectLanguage: "Select language",
       termsOfService: "Terms of service",
       user: "User",
+    },
+    notifications: {
+      title: "Notifications",
+      description:
+        "Messages from Pocket Trash about your account, catalog items, and feedback.",
+      bellLabel: "Notifications, unread: {count}",
+      empty: "You have no notifications.",
+      error: "We couldn't load your notifications.",
+      loading: "Loading notifications…",
+      sentAt: "Sent {date}",
+      unread: "Unread",
+      pagination: {
+        label: "Notification pages",
+        nextPage: "Next page",
+        previousPage: "Previous page",
+        pageStatus: "Page {page} of {pageCount}",
+      },
+      toast: {
+        one: "New notification: {title}",
+        many: "New notifications: {count}. View them all.",
+      },
+      approval: {
+        product: {
+          approved: {
+            title: "Product approved",
+            message: "Your product {name} was approved.\n\nReason: {reason}",
+          },
+          rejected: {
+            title: "Product rejected",
+            message: "Your product {name} was rejected.\n\nReason: {reason}",
+          },
+          pending: {
+            title: "Product returned to review",
+            message:
+              "Your product {name} was returned to pending review.\n\nReason: {reason}",
+          },
+        },
+        collectionItem: {
+          approved: {
+            title: "Collection item approved",
+            message:
+              "Your collection item {name} was approved.\n\nReason: {reason}",
+          },
+          rejected: {
+            title: "Collection item rejected",
+            message:
+              "Your collection item {name} was rejected.\n\nReason: {reason}",
+          },
+          pending: {
+            title: "Collection item returned to review",
+            message:
+              "Your collection item {name} was returned to pending review.\n\nReason: {reason}",
+          },
+        },
+      },
+      feedback: {
+        approved: {
+          title: "Feedback approved",
+          message:
+            "Your request “{title}” was approved and is now on the feedback board.",
+        },
+        denied: {
+          title: "Feedback not accepted",
+          message:
+            "Your request “{title}” was not accepted, so it no longer appears in your requests.",
+        },
+        merged: {
+          title: "Feedback merged",
+          message:
+            "Your request “{title}” covers the same idea as an existing request, so staff merged them. It no longer appears in your requests.",
+        },
+        completed: {
+          title: "Feedback completed",
+          message:
+            "Your request “{title}” is complete. Thank you for the idea.",
+        },
+      },
     },
     locale: {
       enUS: "English (US)",
