@@ -644,9 +644,38 @@ export type CompleteLocalizationResource = Readonly<{
         catalogImageTrash: string;
         description: string;
         materials: string;
+        sendNotification: string;
         title: string;
       };
       notifications: {
+        send: {
+          title: string;
+          description: string;
+          audienceLabel: string;
+          audienceUsers: string;
+          audienceEveryone: string;
+          audienceEveryoneHelp: string;
+          recipientSearchLabel: string;
+          recipientSearchPlaceholder: string;
+          recipientNoResults: string;
+          recipientsSelected: string;
+          removeRecipient: string;
+          recipientRequired: string;
+          titleLabel: string;
+          titleRequired: string;
+          messageLabel: string;
+          messageRequired: string;
+          noRecall: string;
+          submit: string;
+          sending: string;
+          confirmEveryone: {
+            title: string;
+            description: string;
+            confirm: string;
+          };
+          success: string;
+          failure: string;
+        };
         title: string;
       };
       settings: {
@@ -721,6 +750,8 @@ export type CompleteLocalizationResource = Readonly<{
           reject: string;
           title: string;
         };
+        ownerReasonHelp: string;
+        ownerReasonLabel: string;
         reasonLabel: string;
         reasonPlaceholder: string;
         reject: string;
@@ -1702,12 +1733,81 @@ export type CompleteLocalizationResource = Readonly<{
       logOut: string;
       materials: string;
       makers: string;
+      notifications: string;
       privacy: string;
       products: string;
       resources: string;
       selectLanguage: string;
       termsOfService: string;
       user: string;
+    };
+    notifications: {
+      title: string;
+      description: string;
+      bellLabel: string;
+      empty: string;
+      error: string;
+      loading: string;
+      sentAt: string;
+      unread: string;
+      pagination: {
+        label: string;
+        nextPage: string;
+        previousPage: string;
+        pageStatus: string;
+      };
+      toast: {
+        one: string;
+        many: string;
+      };
+      approval: {
+        product: {
+          approved: {
+            title: string;
+            message: string;
+          };
+          rejected: {
+            title: string;
+            message: string;
+          };
+          pending: {
+            title: string;
+            message: string;
+          };
+        };
+        collectionItem: {
+          approved: {
+            title: string;
+            message: string;
+          };
+          rejected: {
+            title: string;
+            message: string;
+          };
+          pending: {
+            title: string;
+            message: string;
+          };
+        };
+      };
+      feedback: {
+        approved: {
+          title: string;
+          message: string;
+        };
+        denied: {
+          title: string;
+          message: string;
+        };
+        merged: {
+          title: string;
+          message: string;
+        };
+        completed: {
+          title: string;
+          message: string;
+        };
+      };
     };
     locale: {
       enUS: string;

@@ -711,9 +711,40 @@ export const esMX = {
         catalogImageTrash: "Papelera de imágenes del catálogo",
         description: "Administra Pocket Trash.",
         materials: "Materiales",
+        sendNotification: "Enviar notificación",
         title: "Panel de administración",
       },
       notifications: {
+        send: {
+          title: "Enviar notificación",
+          description:
+            "Envía un título y un mensaje en Markdown a usuarios específicos o a todos.",
+          audienceLabel: "Audiencia",
+          audienceUsers: "Usuarios elegidos",
+          audienceEveryone: "Todos",
+          audienceEveryoneHelp: "Todos los usuarios, excepto los bloqueados.",
+          recipientSearchLabel: "Buscar usuarios",
+          recipientSearchPlaceholder: "Buscar por nombre o email",
+          recipientNoResults: "No se encontraron usuarios.",
+          recipientsSelected: "Usuarios seleccionados: {count}",
+          removeRecipient: "Quitar {name}",
+          recipientRequired: "Elige al menos un usuario.",
+          titleLabel: "Título",
+          titleRequired: "El título es obligatorio.",
+          messageLabel: "Mensaje",
+          messageRequired: "El mensaje es obligatorio.",
+          noRecall: "No puedes retirar una notificación después de enviarla.",
+          submit: "Enviar notificación",
+          sending: "Enviando…",
+          confirmEveryone: {
+            title: "¿Enviar a todos?",
+            description:
+              "Todos los usuarios, excepto los bloqueados, recibirán esta notificación. No podrás retirarla.",
+            confirm: "Enviar a todos",
+          },
+          success: "Notificación enviada. Destinatarios: {count}",
+          failure: "No pudimos enviar esta notificación. Inténtalo de nuevo.",
+        },
         title: "Notificaciones",
       },
       settings: {
@@ -791,6 +822,8 @@ export const esMX = {
           reject: "Rechazar artículo de la colección",
           title: "Aprobación del artículo de la colección",
         },
+        ownerReasonHelp: "El propietario verá este motivo en su notificación.",
+        ownerReasonLabel: "Motivo para el propietario",
         reasonLabel: "Motivo de la decisión",
         reasonPlaceholder: "Explica esta decisión de aprobación",
         reject: "Rechazar producto",
@@ -1877,12 +1910,89 @@ export const esMX = {
       logOut: "Cerrar sesion",
       materials: "Materiales",
       makers: "Fabricantes",
+      notifications: "Notificaciones",
       privacy: "Privacidad",
       products: "",
       resources: "",
       selectLanguage: "Seleccionar idioma",
       termsOfService: "Términos del servicio",
       user: "Usuario",
+    },
+    notifications: {
+      title: "Notificaciones",
+      description:
+        "Mensajes de Pocket Trash sobre tu cuenta, los artículos del catálogo y tus sugerencias.",
+      bellLabel: "Notificaciones, sin leer: {count}",
+      empty: "No tienes notificaciones.",
+      error: "No pudimos cargar tus notificaciones.",
+      loading: "Cargando notificaciones…",
+      sentAt: "Enviada el {date}",
+      unread: "No leída",
+      pagination: {
+        label: "Páginas de notificaciones",
+        nextPage: "Página siguiente",
+        previousPage: "Página anterior",
+        pageStatus: "Página {page} de {pageCount}",
+      },
+      toast: {
+        one: "Nueva notificación: {title}",
+        many: "Notificaciones nuevas: {count}. Ver todas.",
+      },
+      approval: {
+        product: {
+          approved: {
+            title: "Producto aprobado",
+            message: "Tu producto {name} fue aprobado.\n\nMotivo: {reason}",
+          },
+          rejected: {
+            title: "Producto rechazado",
+            message: "Tu producto {name} fue rechazado.\n\nMotivo: {reason}",
+          },
+          pending: {
+            title: "Producto devuelto a revisión",
+            message:
+              "Tu producto {name} volvió a quedar pendiente de revisión.\n\nMotivo: {reason}",
+          },
+        },
+        collectionItem: {
+          approved: {
+            title: "Artículo de la colección aprobado",
+            message:
+              "Tu artículo de la colección {name} fue aprobado.\n\nMotivo: {reason}",
+          },
+          rejected: {
+            title: "Artículo de la colección rechazado",
+            message:
+              "Tu artículo de la colección {name} fue rechazado.\n\nMotivo: {reason}",
+          },
+          pending: {
+            title: "Artículo de la colección devuelto a revisión",
+            message:
+              "Tu artículo de la colección {name} volvió a quedar pendiente de revisión.\n\nMotivo: {reason}",
+          },
+        },
+      },
+      feedback: {
+        approved: {
+          title: "Sugerencia aprobada",
+          message:
+            "Tu solicitud “{title}” fue aprobada y ahora aparece en el tablero de sugerencias.",
+        },
+        denied: {
+          title: "Sugerencia no aceptada",
+          message:
+            "Tu solicitud “{title}” no fue aceptada, por lo que ya no aparece en tus solicitudes.",
+        },
+        merged: {
+          title: "Sugerencia combinada",
+          message:
+            "Tu solicitud “{title}” trata la misma idea que una solicitud existente, así que el personal las combinó. Ya no aparece en tus solicitudes.",
+        },
+        completed: {
+          title: "Sugerencia completada",
+          message: "Tu solicitud “{title}” está completa. Gracias por la idea.",
+        },
+      },
     },
     locale: {
       enUS: "",
