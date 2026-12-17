@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.60.0
+
+_Published 2026-12-17._
+
+### Minor Changes
+
+- 5dedad5: Add user notification text, the notification pages and bell, and the admin send notification form in en-US and es-MX.
+
 ## 0.59.4
 
 _Published 2026-12-11._
