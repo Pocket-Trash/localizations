@@ -665,6 +665,7 @@ export type CompleteLocalizationResource = Readonly<{
           titleRequired: string;
           messageLabel: string;
           messageRequired: string;
+          messageTooLong: string;
           noRecall: string;
           submit: string;
           sending: string;
