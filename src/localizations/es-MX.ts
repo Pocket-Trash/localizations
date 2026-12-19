@@ -2003,7 +2003,7 @@ export const esMX = {
     page: {
       apiKeys: {
         note: "Una clave de API actúa como tú. Quien la tenga puede leer, cambiar y eliminar todo lo que tú puedes. Mantenla en secreto y revócala si se filtra.",
-        reference: "Leer la referencia de la API",
+        help: "Aprende a usar la API",
       },
       betaFeatures: {
         empty: "No hay funciones beta disponibles.",

@@ -1818,7 +1818,7 @@ export type CompleteLocalizationResource = Readonly<{
     page: {
       apiKeys: {
         note: string;
-        reference: string;
+        help: string;
       };
       betaFeatures: {
         empty: string;

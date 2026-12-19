@@ -1965,7 +1965,7 @@ export const enUS = {
     page: {
       apiKeys: {
         note: "An API key acts as you. Anyone who has it can read, change, and delete anything you can. Keep it secret, and revoke it if it leaks.",
-        reference: "Read the API reference",
+        help: "Learn how to use the API",
       },
       betaFeatures: {
         empty: "No beta features are available.",
