@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.61.0
+
+_Published 2026-12-19._
+
+### Minor Changes
+
+- ad03888: Add the admin send notification over-long message error in en-US and es-MX.
+
 ## 0.60.0
 
 _Published 2026-12-17._
