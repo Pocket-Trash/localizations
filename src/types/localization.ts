@@ -2101,6 +2101,55 @@ export type CompleteLocalizationResource = Readonly<{
       saveFailed: string;
     };
   };
+  clerk: {
+    apiKeys: {
+      action__add: string;
+      action__search: string;
+      copySecret: {
+        formButtonPrimary__copyAndClose: string;
+        formHint: string;
+        formTitle: string;
+      };
+      createdAndExpirationStatus__expiresOn: string;
+      createdAndExpirationStatus__never: string;
+      detailsTitle__emptyRow: string;
+      formButtonPrimary__add: string;
+      formFieldCaption__expiration__expiresOn: string;
+      formFieldCaption__expiration__never: string;
+      formFieldOption__expiration__180d: string;
+      formFieldOption__expiration__1d: string;
+      formFieldOption__expiration__1y: string;
+      formFieldOption__expiration__30d: string;
+      formFieldOption__expiration__60d: string;
+      formFieldOption__expiration__7d: string;
+      formFieldOption__expiration__90d: string;
+      formFieldOption__expiration__never: string;
+      formHint: string;
+      formTitle: string;
+      lastUsed__days: string;
+      lastUsed__hours: string;
+      lastUsed__minutes: string;
+      lastUsed__months: string;
+      lastUsed__seconds: string;
+      lastUsed__years: string;
+      menuAction__revoke: string;
+      revokeConfirmation: {
+        confirmationText: string;
+        formButtonPrimary__revoke: string;
+        formHint: string;
+        formTitle: string;
+        inputLabel: string;
+      };
+      tableHeader__actions: string;
+      tableHeader__lastUsed: string;
+      tableHeader__name: string;
+    };
+    userProfile: {
+      apiKeysPage: {
+        title: string;
+      };
+    };
+  };
 }>;
 
 export type TranslationKey = DotPaths<CompleteLocalizationResource>;
