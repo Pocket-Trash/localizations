@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.63.0
+
+_Published 2026-12-19._
+
+### Minor Changes
+
+- 9150d5b: Add the user API keys page navigation label, security note, and API help link in en-US and es-MX.
+
 ## 0.62.0
 
 _Published 2026-12-19._
