@@ -7,3 +7,18 @@ category: API
 Pocket Trash has an API for reading and changing your own collections, collection items, settings, notifications, feedback, and resources, and for browsing public collections, makers, and materials.
 
 The [Pocket Trash API reference](https://api.pocket-trash.app/api/v0/docs) lists every route, field, and response. It reads the live OpenAPI document at `https://api.pocket-trash.app/api/v0/openapi.json`, so it always matches the deployed API.
+
+## Create an API key
+
+An API key lets your own scripts and tools call the API as you. Anyone who has your key can read, change, and delete anything you can, so keep it secret.
+
+1. Open [API keys](/user/api-keys) in your user pages.
+2. Create a key. Copy it right away and store it somewhere safe.
+3. Send the key in the `Authorization` header of each request:
+
+```sh
+curl https://api.pocket-trash.app/api/v0/collections \
+  -H "Authorization: Bearer ak_..."
+```
+
+If a key leaks or you no longer need it, revoke it on the same page. A revoked key stops working on the next request.

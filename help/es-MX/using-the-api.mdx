@@ -7,3 +7,18 @@ category: API
 Pocket Trash tiene una API para consultar y modificar tus propias colecciones, artículos de colección, ajustes, notificaciones, sugerencias y recursos, y para explorar colecciones públicas, fabricantes y materiales.
 
 La [referencia de la API de Pocket Trash](https://api.pocket-trash.app/api/v0/docs) enumera todas las rutas, campos y respuestas. Lee el documento OpenAPI en vivo en `https://api.pocket-trash.app/api/v0/openapi.json`, por lo que siempre coincide con la API implementada.
+
+## Crea una clave de API
+
+Una clave de API permite que tus propios scripts y herramientas llamen a la API como tú. Quien tenga tu clave puede leer, cambiar y eliminar todo lo que tú puedes, así que mantenla en secreto.
+
+1. Abre [Claves de API](/user/api-keys) en tus páginas de usuario.
+2. Crea una clave. Cópiala de inmediato y guárdala en un lugar seguro.
+3. Envía la clave en el encabezado `Authorization` de cada solicitud:
+
+```sh
+curl https://api.pocket-trash.app/api/v0/collections \
+  -H "Authorization: Bearer ak_..."
+```
+
+Si una clave se filtra o ya no la necesitas, revócala en la misma página. Una clave revocada deja de funcionar en la siguiente solicitud.
