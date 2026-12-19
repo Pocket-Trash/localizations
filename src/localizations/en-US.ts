@@ -1862,6 +1862,7 @@ export const enUS = {
       account: "Account",
       accountMenu: "Account menu",
       admin: "Admin",
+      apiKeys: "API keys",
       betaFeatures: "Beta features",
       changelog: "Changelog",
       collections: "Collections",
@@ -1962,6 +1963,10 @@ export const enUS = {
       esMX: "Spanish (Mexico)",
     },
     page: {
+      apiKeys: {
+        note: "An API key acts as you. Anyone who has it can read, change, and delete anything you can. Keep it secret, and revoke it if it leaks.",
+        reference: "Read the API reference",
+      },
       betaFeatures: {
         empty: "No beta features are available.",
       },
