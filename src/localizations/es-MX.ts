@@ -733,6 +733,7 @@ export const esMX = {
           titleRequired: "El título es obligatorio.",
           messageLabel: "Mensaje",
           messageRequired: "El mensaje es obligatorio.",
+          messageTooLong: "Escribe 5,000 caracteres o menos.",
           noRecall: "No puedes retirar una notificación después de enviarla.",
           submit: "Enviar notificación",
           sending: "Enviando…",

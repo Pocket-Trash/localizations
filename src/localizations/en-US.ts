@@ -724,6 +724,7 @@ export const enUS = {
           titleRequired: "A title is required.",
           messageLabel: "Message",
           messageRequired: "A message is required.",
+          messageTooLong: "Enter 5,000 characters or fewer.",
           noRecall: "You cannot recall a notification after you send it.",
           submit: "Send notification",
           sending: "Sending…",
