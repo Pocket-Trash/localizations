@@ -2270,4 +2270,57 @@ export const enUS = {
       saveFailed: "We couldn't save your upload. Try again.",
     },
   },
+  clerk: {
+    apiKeys: {
+      action__add: "Add new key",
+      action__search: "Search keys",
+      copySecret: {
+        formButtonPrimary__copyAndClose: "Copy & Close",
+        formHint:
+          "For security reasons, we won't allow you to view it again later.",
+        formTitle: 'Copy your "{{name}}" API Key now',
+      },
+      createdAndExpirationStatus__expiresOn:
+        "Created {{ createdDate | shortDate('en-US') }} • Expires {{ expiresDate | longDate('en-US') }}",
+      createdAndExpirationStatus__never:
+        "Created {{ createdDate | shortDate('en-US') }} • Never expires",
+      detailsTitle__emptyRow: "No API keys found",
+      formButtonPrimary__add: "Create key",
+      formFieldCaption__expiration__expiresOn: "Expiring {{ date }}",
+      formFieldCaption__expiration__never: "This key will never expire",
+      formFieldOption__expiration__180d: "180 Days",
+      formFieldOption__expiration__1d: "1 Day",
+      formFieldOption__expiration__1y: "1 Year",
+      formFieldOption__expiration__30d: "30 Days",
+      formFieldOption__expiration__60d: "60 Days",
+      formFieldOption__expiration__7d: "7 Days",
+      formFieldOption__expiration__90d: "90 Days",
+      formFieldOption__expiration__never: "Never",
+      formHint:
+        "Provide a name to generate a new key. You’ll be able to revoke it anytime.",
+      formTitle: "Add new API key",
+      lastUsed__days: "{{days}}d ago",
+      lastUsed__hours: "{{hours}}h ago",
+      lastUsed__minutes: "{{minutes}}m ago",
+      lastUsed__months: "{{months}}mo ago",
+      lastUsed__seconds: "{{seconds}}s ago",
+      lastUsed__years: "{{years}}y ago",
+      menuAction__revoke: "Revoke key",
+      revokeConfirmation: {
+        confirmationText: "Revoke",
+        formButtonPrimary__revoke: "Revoke key",
+        formHint: "Are you sure you want to delete this Secret key?",
+        formTitle: 'Revoke "{{apiKeyName}}" secret key?',
+        inputLabel: 'Type "Revoke" to confirm',
+      },
+      tableHeader__actions: "Actions",
+      tableHeader__lastUsed: "Last used",
+      tableHeader__name: "Name",
+    },
+    userProfile: {
+      apiKeysPage: {
+        title: "API keys",
+      },
+    },
+  },
 } satisfies CompleteLocalizationResource;

@@ -2318,4 +2318,57 @@ export const esMX = {
       saveFailed: "No pudimos guardar tu carga. Inténtalo de nuevo.",
     },
   },
+  clerk: {
+    apiKeys: {
+      action__add: "Agregar nueva clave",
+      action__search: "Buscar claves",
+      copySecret: {
+        formButtonPrimary__copyAndClose: "Copiar y cerrar",
+        formHint:
+          "Por razones de seguridad, no podrás verla de nuevo más tarde.",
+        formTitle: 'Copia ahora tu clave de API "{{name}}"',
+      },
+      createdAndExpirationStatus__expiresOn:
+        "Creada el {{ createdDate | shortDate('es-MX') }} • Vence el {{ expiresDate | longDate('es-MX') }}",
+      createdAndExpirationStatus__never:
+        "Creada el {{ createdDate | shortDate('es-MX') }} • Nunca vence",
+      detailsTitle__emptyRow: "No se encontraron claves de API",
+      formButtonPrimary__add: "Crear clave",
+      formFieldCaption__expiration__expiresOn: "Vence el {{ date }}",
+      formFieldCaption__expiration__never: "Esta clave nunca vencerá",
+      formFieldOption__expiration__180d: "180 días",
+      formFieldOption__expiration__1d: "1 día",
+      formFieldOption__expiration__1y: "1 año",
+      formFieldOption__expiration__30d: "30 días",
+      formFieldOption__expiration__60d: "60 días",
+      formFieldOption__expiration__7d: "7 días",
+      formFieldOption__expiration__90d: "90 días",
+      formFieldOption__expiration__never: "Nunca",
+      formHint:
+        "Escribe un nombre para generar una nueva clave. Podrás revocarla en cualquier momento.",
+      formTitle: "Agregar nueva clave de API",
+      lastUsed__days: "hace {{days}} d",
+      lastUsed__hours: "hace {{hours}} h",
+      lastUsed__minutes: "hace {{minutes}} min",
+      lastUsed__months: "hace {{months}} mes(es)",
+      lastUsed__seconds: "hace {{seconds}} s",
+      lastUsed__years: "hace {{years}} año(s)",
+      menuAction__revoke: "Revocar clave",
+      revokeConfirmation: {
+        confirmationText: "Revocar",
+        formButtonPrimary__revoke: "Revocar clave",
+        formHint: "¿Seguro que quieres revocar esta clave secreta?",
+        formTitle: '¿Revocar la clave secreta "{{apiKeyName}}"?',
+        inputLabel: 'Escribe "Revocar" para confirmar',
+      },
+      tableHeader__actions: "Acciones",
+      tableHeader__lastUsed: "Último uso",
+      tableHeader__name: "Nombre",
+    },
+    userProfile: {
+      apiKeysPage: {
+        title: "Claves de API",
+      },
+    },
+  },
 } satisfies LocalizationResource;
