@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.62.0
+
+_Published 2026-12-19._
+
+### Minor Changes
+
+- 26402be: Add the "Using the API" help document in en-US and es-MX.
+
 ## 0.61.0
 
 _Published 2026-12-19._
