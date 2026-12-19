@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.64.0
+
+_Published 2026-12-19._
+
+### Minor Changes
+
+- ee091e4: Explain how to create and use an API key in the Using the API help page.
+
 ## 0.63.0
 
 _Published 2026-12-19._
