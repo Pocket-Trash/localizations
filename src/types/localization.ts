@@ -1724,6 +1724,7 @@ export type CompleteLocalizationResource = Readonly<{
       account: string;
       accountMenu: string;
       admin: string;
+      apiKeys: string;
       betaFeatures: string;
       changelog: string;
       collections: string;
@@ -1815,6 +1816,10 @@ export type CompleteLocalizationResource = Readonly<{
       esMX: string;
     };
     page: {
+      apiKeys: {
+        note: string;
+        help: string;
+      };
       betaFeatures: {
         empty: string;
       };
