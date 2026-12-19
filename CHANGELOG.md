@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.65.0
+
+_Published 2026-12-19._
+
+### Minor Changes
+
+- b6b7a22: Add Spanish text for Clerk's API keys panel.
+
 ## 0.64.0
 
 _Published 2026-12-19._
