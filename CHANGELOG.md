@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.68.0
+
+_Published 2026-12-25._
+
+### Minor Changes
+
+- fd99605: Add English and Spanish text for the admin maker form error shown when a logo upload repeats an image the maker already has.
+
 ## 0.67.0
 
 _Published 2026-12-25._
