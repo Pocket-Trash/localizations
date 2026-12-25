@@ -725,7 +725,7 @@ export const esMX = {
         logo: "Logotipo",
         logoDark: "Logotipo para el tema oscuro",
         logoDuplicate:
-          "Este fabricante ya tiene esa imagen. Elige otro archivo para el logotipo.",
+          "Este fabricante ya tiene o tuvo esa imagen. Elige otro archivo para el logotipo.",
         logoHint:
           "Agrega uno o ambos. Si solo hay uno, se muestra en los dos temas.",
         logoLight: "Logotipo para el tema claro",

@@ -715,7 +715,7 @@ export const enUS = {
         logo: "Logo",
         logoDark: "Logo for the dark theme",
         logoDuplicate:
-          "This maker already has that image. Choose a different file for the logo.",
+          "This maker already has, or once had, that image. Choose a different file for the logo.",
         logoHint: "Add one or both. With one, it shows in both themes.",
         logoLight: "Logo for the light theme",
         moveLinkDown: "Move link {number} down",
