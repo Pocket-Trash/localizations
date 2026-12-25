@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.66.0
+
+_Published 2026-12-25._
+
+### Minor Changes
+
+- f6da1f9: Add text for the image and file notes in the Markdown pages served to AI agents.
+
 ## 0.65.1
 
 _Published 2026-12-25._
