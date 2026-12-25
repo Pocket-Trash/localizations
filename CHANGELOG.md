@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.65.1
+
+_Published 2026-12-25._
+
+### Patch Changes
+
+- 8d3e054: Update es-toolkit to fix a security advisory.
+
 ## 0.65.0
 
 _Published 2026-12-19._
