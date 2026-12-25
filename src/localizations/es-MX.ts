@@ -74,6 +74,8 @@ export const esMX = {
       imageOriginal: "Archivo original: {type}, {size}",
       imageLinksExpire:
         "Los enlaces de las imágenes vencen el {time}. Vuelve a solicitar esta página para obtener enlaces nuevos.",
+      filesOnWebsite:
+        "Descarga estos archivos desde esta página del sitio web.",
     },
     fountainPen: {
       productType: "Plumas fuente",

@@ -91,6 +91,7 @@ export const enUS = {
       imageOriginal: "Original file: {type}, {size}",
       imageLinksExpire:
         "Image links expire at {time}. Request this page again for new links.",
+      filesOnWebsite: "Download these files from this page on the website.",
     },
     fountainPen: {
       productType: "Fountain pens",
