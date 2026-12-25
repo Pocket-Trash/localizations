@@ -650,6 +650,7 @@ export type CompleteLocalizationResource = Readonly<{
         locationUnavailable: string;
         logo: string;
         logoDark: string;
+        logoDuplicate: string;
         logoHint: string;
         logoLight: string;
         moveLinkDown: string;
