@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.67.0
+
+_Published 2026-12-25._
+
+### Minor Changes
+
+- c66e38f: Add English and Spanish text for the maker map, maker profile contact and links, and the admin maker location, phone, links, and logo fields.
+
 ## 0.66.0
 
 _Published 2026-12-25._
