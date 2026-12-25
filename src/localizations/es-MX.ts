@@ -70,6 +70,11 @@ export const esMX = {
     },
   },
   web: {
+    agentMarkdown: {
+      imageOriginal: "Archivo original: {type}, {size}",
+      imageLinksExpire:
+        "Los enlaces de las imágenes vencen el {time}. Vuelve a solicitar esta página para obtener enlaces nuevos.",
+    },
     fountainPen: {
       productType: "Plumas fuente",
       create: "Crear pluma fuente",

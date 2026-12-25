@@ -87,6 +87,10 @@ export type CompleteLocalizationResource = Readonly<{
     };
   };
   web: {
+    agentMarkdown: {
+      imageOriginal: string;
+      imageLinksExpire: string;
+    };
     fountainPen: {
       productType: string;
       create: string;

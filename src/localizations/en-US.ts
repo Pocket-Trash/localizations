@@ -87,6 +87,11 @@ export const enUS = {
     },
   },
   web: {
+    agentMarkdown: {
+      imageOriginal: "Original file: {type}, {size}",
+      imageLinksExpire:
+        "Image links expire at {time}. Request this page again for new links.",
+    },
     fountainPen: {
       productType: "Fountain pens",
       create: "Create fountain pen",
