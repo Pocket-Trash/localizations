@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.69.0
+
+_Published 2026-12-26._
+
+### Minor Changes
+
+- eb472dc: Add English and Spanish (es-MX) text for Ink products, ink collection items, pen inking and cleaning, the ink history, the currently inked page, and the Callout tone labels.
+
 ## 0.68.0
 
 _Published 2026-12-25._
