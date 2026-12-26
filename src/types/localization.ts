@@ -71,6 +71,7 @@ export type CompleteLocalizationResource = Readonly<{
     };
     productTypes: {
       "fountain-pen": string;
+      ink: string;
       nib: string;
       pen: string;
       "pen-actuator": string;
@@ -189,6 +190,176 @@ export type CompleteLocalizationResource = Readonly<{
           twist: string;
           bolt: string;
           hybrid: string;
+        };
+      };
+    };
+    ink: {
+      productType: string;
+      create: string;
+      details: string;
+      nameHelp: string;
+      line: string;
+      lineHelp: string;
+      newLine: string;
+      colorCode: string;
+      colorCodeHelp: string;
+      primaryColor: string;
+      secondaryColor: string;
+      chemistry: string;
+      waterResistance: string;
+      properties: string;
+      limitedEdition: string;
+      releaseYear: string;
+      cautions: string;
+      cautionsHelp: string;
+      availableAs: string;
+      containerTypes: string;
+      containerTypesHelp: string;
+      bottleSizes: string;
+      sampleSizes: string;
+      sizeMl: string;
+      addSize: string;
+      removeSize: string;
+      colorFamily: string;
+      lineAndMaker: string;
+      containerKind: {
+        bottle: string;
+        cartridges: string;
+        sample: string;
+      };
+      containerWithVolume: {
+        bottle: string;
+        sample: string;
+      };
+      linePage: {
+        eyebrow: string;
+        inkCount: string;
+        documentTitle: string;
+        notFound: string;
+      };
+      makerLines: {
+        heading: string;
+        lineCount: string;
+      };
+      owned: {
+        container: string;
+        other: string;
+        otherKind: string;
+        volume: string;
+        listedContainers: string;
+        amountLeft: string;
+        amountLeftHelp: string;
+        notSet: string;
+        pensInked: string;
+        inkedSince: string;
+      };
+      fillLevel: {
+        unopened: string;
+        moreThanHalf: string;
+        aboutHalf: string;
+        lessThanHalf: string;
+        empty: string;
+      };
+      pen: {
+        heading: string;
+        notInked: string;
+        inkPen: string;
+        changeInk: string;
+        cleanPen: string;
+        history: string;
+        inkedOn: string;
+        daysInked: string;
+        cardInked: string;
+      };
+      inkDialog: {
+        title: string;
+        ink: string;
+        inkedOn: string;
+        cleanedOn: string;
+        notes: string;
+        notesHelp: string;
+        inkedTitle: string;
+        inkedBody: string;
+        cleanAndInk: string;
+        notListed: string;
+        addToCatalog: string;
+        inked: string;
+      };
+      cleanDialog: {
+        title: string;
+        body: string;
+        cleaned: string;
+      };
+      history: {
+        title: string;
+        ink: string;
+        inked: string;
+        cleaned: string;
+        days: string;
+        notes: string;
+        current: string;
+        empty: string;
+        rangeCurrent: string;
+        range: string;
+        editInking: string;
+        deleteInking: string;
+        editTitle: string;
+        deleteConfirm: string;
+        updated: string;
+        deleted: string;
+      };
+      currentlyInked: {
+        title: string;
+        penCount: string;
+        pen: string;
+        ink: string;
+        inked: string;
+        days: string;
+        empty: string;
+        emptyLink: string;
+      };
+      errors: {
+        inkingOpen: string;
+        cleanedBeforeInked: string;
+        inkInUse: string;
+        invalidInk: string;
+        detailRequired: string;
+        secondaryColorSame: string;
+        containerVolumeRequired: string;
+        cartridgeVolume: string;
+        containerDuplicate: string;
+        tooManyContainers: string;
+        tooManyProperties: string;
+        releaseYear: string;
+        noMaterials: string;
+      };
+      options: {
+        chemistry: {
+          dye: string;
+          pigment: string;
+          ironGall: string;
+        };
+        waterResistance: {
+          none: string;
+          resistant: string;
+          waterproof: string;
+        };
+        property: {
+          shimmer: string;
+          sheen: string;
+          shading: string;
+          scented: string;
+          fluorescent: string;
+          fastDrying: string;
+          lubricated: string;
+          freezeResistant: string;
+          document: string;
+          notForFountainPens: string;
+        };
+        limitedEdition: {
+          unknown: string;
+          yes: string;
+          no: string;
         };
       };
     };
@@ -758,6 +929,13 @@ export type CompleteLocalizationResource = Readonly<{
         archived: string;
       };
     };
+    callout: {
+      tone: {
+        info: string;
+        warning: string;
+        danger: string;
+      };
+    };
     catalog: {
       aliases: {
         add: string;
@@ -773,6 +951,7 @@ export type CompleteLocalizationResource = Readonly<{
       };
       addProductType: {
         "fountain-pen": string;
+        ink: string;
         nib: string;
         pen: string;
         "pen-actuator": string;
