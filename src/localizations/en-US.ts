@@ -261,6 +261,12 @@ export const enUS = {
           "Unopened, more than half, about half, less than half, or empty.",
         notSet: "Not set",
         pensInked: "Pens inked with this ink",
+        filledFrom: {
+          bottle: "Filled from this bottle",
+          sample: "Filled from this sample",
+          cartridges: "Filled from these cartridges",
+          other: "Filled from this item",
+        },
         inkedSince: "Since {date} · Days inked: {days}",
       },
       fillLevel: {
@@ -284,6 +290,8 @@ export const enUS = {
       inkDialog: {
         title: "Ink {pen}",
         ink: "Ink",
+        from: "From",
+        notRecorded: "Not recorded",
         inkedOn: "Inked on",
         cleanedOn: "Cleaned on",
         notes: "Notes",
@@ -307,6 +315,7 @@ export const enUS = {
         cleaned: "Cleaned",
         days: "Days",
         notes: "Notes",
+        fromItem: "From: {item}",
         current: "Current",
         empty: "This pen has no inkings yet.",
         rangeCurrent: "{start} to now · Days inked: {days}",
@@ -334,6 +343,8 @@ export const enUS = {
           "This pen is already inked. Clean it first, or use Clean and ink.",
         cleanedBeforeInked: "The cleaned date can’t be before the inked date.",
         penNotOwned: "A sold, gifted, or lost pen can’t be inked.",
+        invalidSource:
+          "Choose one of your own bottles, samples, or cartridges of this ink.",
         inkInUse:
           "This ink can’t be deleted while it is in a collection or inked in a pen.",
         invalidInk: "Choose an ink you can see in the catalog.",
@@ -2249,6 +2260,12 @@ export const enUS = {
             "Your request “{title}” is complete. Thank you for the idea.",
         },
       },
+      ink: {
+        flushReminder: {
+          title: "Time to flush {pen}",
+          message: "{pen} has held {ink} for {days} days.",
+        },
+      },
     },
     locale: {
       enUS: "English (US)",
@@ -2518,6 +2535,11 @@ export const enUS = {
       displayPreferencesMachinedPens: "Display preferences for Pocket Trash.",
       grams: "Grams",
       inches: "Inches",
+      inkFlushReminderDays: "{days} days",
+      inkFlushReminderDescription:
+        "Get a notification when a pen has held the same ink this long.",
+      inkFlushReminderLabel: "Remind me to flush inked pens",
+      inkFlushReminderOff: "Off",
       imperial: "Imperial",
       language: "Language",
       light: "Light",
@@ -2528,6 +2550,9 @@ export const enUS = {
       profileVisibilityDescription:
         "Private profiles are hidden from People search and profile pages. Your public content shows “Private user” instead of your username and avatar; content titles and descriptions stay unchanged.",
       profileVisibilityLabel: "Profile visibility",
+      publicCurrentlyInkedDescription:
+        "List your inked pens and their inks on your public profile. Only public pens with public details appear, and notes stay private.",
+      publicCurrentlyInkedLabel: "Publish currently inked pens",
       publicTrendsDescription:
         "Share a page containing only your public collections and approved public items. Trends stay private until you enable this setting.",
       publicTrendsLabel: "Publish Trends",
