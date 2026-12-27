@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.71.0
+
+_Published 2026-12-27._
+
+### Minor Changes
+
+- 26ef531: Add English and Spanish (es-MX) text for linking an inking to an owned bottle, ink flush reminders and their notification, and the public Currently inked profile setting.
+
 ## 0.70.0
 
 _Published 2026-12-27._
