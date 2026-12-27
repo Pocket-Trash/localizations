@@ -251,6 +251,12 @@ export type CompleteLocalizationResource = Readonly<{
         amountLeftHelp: string;
         notSet: string;
         pensInked: string;
+        filledFrom: {
+          bottle: string;
+          sample: string;
+          cartridges: string;
+          other: string;
+        };
         inkedSince: string;
       };
       fillLevel: {
@@ -274,6 +280,8 @@ export type CompleteLocalizationResource = Readonly<{
       inkDialog: {
         title: string;
         ink: string;
+        from: string;
+        notRecorded: string;
         inkedOn: string;
         cleanedOn: string;
         notes: string;
@@ -297,6 +305,7 @@ export type CompleteLocalizationResource = Readonly<{
         cleaned: string;
         days: string;
         notes: string;
+        fromItem: string;
         current: string;
         empty: string;
         rangeCurrent: string;
@@ -322,6 +331,7 @@ export type CompleteLocalizationResource = Readonly<{
         inkingOpen: string;
         cleanedBeforeInked: string;
         penNotOwned: string;
+        invalidSource: string;
         inkInUse: string;
         invalidInk: string;
         detailRequired: string;
@@ -2084,6 +2094,12 @@ export type CompleteLocalizationResource = Readonly<{
           message: string;
         };
       };
+      ink: {
+        flushReminder: {
+          title: string;
+          message: string;
+        };
+      };
     };
     locale: {
       enUS: string;
@@ -2336,6 +2352,10 @@ export type CompleteLocalizationResource = Readonly<{
       grams: string;
       imperial: string;
       inches: string;
+      inkFlushReminderDays: string;
+      inkFlushReminderDescription: string;
+      inkFlushReminderLabel: string;
+      inkFlushReminderOff: string;
       language: string;
       light: string;
       measurementSystem: string;
@@ -2344,6 +2364,8 @@ export type CompleteLocalizationResource = Readonly<{
       millimeters: string;
       profileVisibilityDescription: string;
       profileVisibilityLabel: string;
+      publicCurrentlyInkedDescription: string;
+      publicCurrentlyInkedLabel: string;
       publicTrendsDescription: string;
       publicTrendsLabel: string;
       publicTrendsProfileRequirement: string;

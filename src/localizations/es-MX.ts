@@ -246,6 +246,12 @@ export const esMX = {
           "Sin abrir, más de la mitad, aproximadamente la mitad, menos de la mitad o vacío.",
         notSet: "Sin definir",
         pensInked: "Plumas entintadas con esta tinta",
+        filledFrom: {
+          bottle: "Llenada con este frasco",
+          sample: "Llenada con esta muestra",
+          cartridges: "Llenada con estos cartuchos",
+          other: "Llenada con este envase",
+        },
         inkedSince: "Desde {date} · Días con tinta: {days}",
       },
       fillLevel: {
@@ -269,6 +275,8 @@ export const esMX = {
       inkDialog: {
         title: "Entintar {pen}",
         ink: "Tinta",
+        from: "Origen",
+        notRecorded: "No registrado",
         inkedOn: "Entintada el",
         cleanedOn: "Limpiada el",
         notes: "Notas",
@@ -292,6 +300,7 @@ export const esMX = {
         cleaned: "Limpiada",
         days: "Días",
         notes: "Notas",
+        fromItem: "Origen: {item}",
         current: "Actual",
         empty: "Esta pluma aún no se ha entintado.",
         rangeCurrent: "{start} hasta ahora · Días con tinta: {days}",
@@ -321,6 +330,8 @@ export const esMX = {
           "La fecha de limpieza no puede ser anterior a la fecha de entintado.",
         penNotOwned:
           "No se puede entintar una pluma vendida, regalada o perdida.",
+        invalidSource:
+          "Elige uno de tus propios frascos, muestras o cartuchos de esta tinta.",
         inkInUse:
           "Esta tinta no se puede eliminar mientras esté en una colección o entintada en una pluma.",
         invalidInk: "Elige una tinta que puedas ver en el catálogo.",
@@ -2293,6 +2304,12 @@ export const esMX = {
           message: "Tu solicitud “{title}” está completa. Gracias por la idea.",
         },
       },
+      ink: {
+        flushReminder: {
+          title: "Es hora de enjuagar {pen}",
+          message: "{pen} tiene {ink} desde hace {days} días.",
+        },
+      },
     },
     locale: {
       enUS: "",
@@ -2572,6 +2589,11 @@ export const esMX = {
         "Preferencias de visualizacion para el archivo de plumas maquinadas.",
       grams: "Gramos",
       inches: "Pulgadas",
+      inkFlushReminderDays: "{days} días",
+      inkFlushReminderDescription:
+        "Recibe una notificación cuando una pluma lleve este tiempo con la misma tinta.",
+      inkFlushReminderLabel: "Recordarme enjuagar las plumas entintadas",
+      inkFlushReminderOff: "Desactivado",
       imperial: "",
       language: "Idioma",
       light: "Claro",
@@ -2582,6 +2604,9 @@ export const esMX = {
       profileVisibilityDescription:
         "Los perfiles privados no aparecen en la búsqueda de personas ni se pueden consultar en las páginas de perfil. En tu contenido público se muestra “Usuario privado” en lugar de tu nombre de usuario y avatar; los títulos y las descripciones del contenido no cambian.",
       profileVisibilityLabel: "Visibilidad del perfil",
+      publicCurrentlyInkedDescription:
+        "Muestra tus plumas entintadas y sus tintas en tu perfil público. Solo aparecen las plumas públicas con detalles públicos, y las notas siguen siendo privadas.",
+      publicCurrentlyInkedLabel: "Publicar plumas entintadas actualmente",
       publicTrendsDescription:
         "Comparte una página que contiene solo tus colecciones públicas y artículos públicos aprobados. Las tendencias permanecen privadas hasta que actives esta opción.",
       publicTrendsLabel: "Publicar tendencias",
