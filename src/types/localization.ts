@@ -321,6 +321,7 @@ export type CompleteLocalizationResource = Readonly<{
       errors: {
         inkingOpen: string;
         cleanedBeforeInked: string;
+        penNotOwned: string;
         inkInUse: string;
         invalidInk: string;
         detailRequired: string;

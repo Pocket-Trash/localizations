@@ -319,6 +319,8 @@ export const esMX = {
           "Esta pluma ya está entintada. Límpiala primero o usa Limpiar y entintar.",
         cleanedBeforeInked:
           "La fecha de limpieza no puede ser anterior a la fecha de entintado.",
+        penNotOwned:
+          "No se puede entintar una pluma vendida, regalada o perdida.",
         inkInUse:
           "Esta tinta no se puede eliminar mientras esté en una colección o entintada en una pluma.",
         invalidInk: "Elige una tinta que puedas ver en el catálogo.",
