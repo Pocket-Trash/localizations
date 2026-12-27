@@ -333,6 +333,7 @@ export const enUS = {
         inkingOpen:
           "This pen is already inked. Clean it first, or use Clean and ink.",
         cleanedBeforeInked: "The cleaned date can’t be before the inked date.",
+        penNotOwned: "A sold, gifted, or lost pen can’t be inked.",
         inkInUse:
           "This ink can’t be deleted while it is in a collection or inked in a pen.",
         invalidInk: "Choose an ink you can see in the catalog.",
