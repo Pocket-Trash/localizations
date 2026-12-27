@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.70.0
+
+_Published 2026-12-27._
+
+### Minor Changes
+
+- 2b0f6ee: Add English and Spanish (es-MX) text for the error shown when a sold, gifted, or lost pen can’t be inked.
+
 ## 0.69.0
 
 _Published 2026-12-26._
