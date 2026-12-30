@@ -1137,6 +1137,18 @@ export type CompleteLocalizationResource = Readonly<{
       selectMaterial: string;
       selectMaterials: string;
       selectProductType: string;
+      similar: {
+        title: string;
+        description: string;
+        blockedDescription: string;
+        yours: string;
+        opensInNewTab: string;
+        goBack: string;
+        createAnyway: string;
+        editPending: string;
+        useProduct: string;
+        useProductLabel: string;
+      };
     };
     slider: {
       productType: {
