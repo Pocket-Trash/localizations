@@ -2624,7 +2624,7 @@ export const esMX = {
       dark: "Oscuro",
       dimensionUnits: "Unidades de dimensiones",
       dimensions: "Dimensiones",
-      displayCurrency: "Moneda de visualizacion",
+      displayCurrency: "Moneda predeterminada para nuevos precios",
       displayPreferences: "Preferencias de visualizacion para el archivo.",
       displayPreferencesMachinedPens:
         "Preferencias de visualizacion para el archivo de plumas maquinadas.",
