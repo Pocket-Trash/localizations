@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.73.0
+
+_Published 2026-12-30._
+
+### Minor Changes
+
+- be7bc23: Add ink cartridge connector family, cartridge length, and pen fit warning strings.
+
 ## 0.72.0
 
 _Published 2026-12-30._
