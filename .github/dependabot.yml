@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: main
+    schedule:
+      interval: weekly
+      day: monday
+      time: "04:00"
+      timezone: America/Toronto
+    open-pull-requests-limit: 10
+    versioning-strategy: increase
+    cooldown:
+      default-days: 2
+    groups:
+      # The Changeset writer marks only patch and minor updates; majors get their own PRs.
+      compatible:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - patch
+          - minor
+    # commitlint requires an empty scope here.
+    commit-message:
+      prefix: chore
