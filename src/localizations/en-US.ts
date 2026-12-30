@@ -240,6 +240,17 @@ export const enUS = {
         bottle: "Bottle, {volume} ml",
         sample: "Sample, {volume} ml",
       },
+      cartridgeTypes: "Cartridge types",
+      connector: "Connector",
+      cartridgeLength: "Cartridge length",
+      cartridgeLengths: {
+        short: "Short",
+        long: "Long",
+      },
+      addCartridges: "Add cartridges",
+      removeCartridges: "Remove {cartridges}",
+      cartridgesWithConnector: "Cartridges: {connector}",
+      cartridgesWithConnectorAndLength: "Cartridges: {connector} ({length})",
       linePage: {
         eyebrow: "Ink line",
         inkCount: "Inks: {count}",
@@ -302,6 +313,14 @@ export const enUS = {
         notListed: "Not listed?",
         addToCatalog: "Add the ink to the catalog",
         inked: "Pen inked with {ink}.",
+        cartridgeMismatch:
+          "These are {cartridge} cartridges. This pen takes {pen} cartridges.",
+        cartridgeOnlyMismatch:
+          "This ink comes only as {cartridge} cartridges. This pen takes {pen} cartridges.",
+        cartridgeTooLong:
+          "These are long cartridges. This pen takes only short cartridges.",
+        cartridgeOnlyTooLong:
+          "This ink comes only as long cartridges. This pen takes only short cartridges.",
       },
       cleanDialog: {
         title: "Clean {pen}",
@@ -354,6 +373,9 @@ export const enUS = {
         containerVolumeRequired: "Bottles and samples need a size in ml.",
         cartridgeVolume: "Cartridges don’t take a size.",
         containerDuplicate: "Each container size can only be added once.",
+        cartridgeFields: "Only cartridges take a connector or length.",
+        cartridgeDuplicate: "Each cartridge type can only be added once.",
+        invalidConnector: "Choose a connector from the list.",
         tooManyContainers: "Add up to 20 containers.",
         tooManyProperties: "Choose up to 10 properties.",
         releaseYear: "Enter a year between 1800 and 2100.",
