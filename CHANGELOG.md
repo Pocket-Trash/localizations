@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.72.0
+
+_Published 2026-12-30._
+
+### Minor Changes
+
+- 6d5c1af: Name the affected files in image upload error messages, add upload errors for unreadable images, too many pixels, expired sign-in, rate limiting, and uploads already running in another tab, and include the file name in the maker logo duplicate message. Includes drafted es-MX text.
+
 ## 0.71.1
 
 _Published 2026-12-30._
