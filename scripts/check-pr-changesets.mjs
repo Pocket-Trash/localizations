@@ -43,21 +43,33 @@ export function getPackageBump(content, packageName = PACKAGE_NAME) {
 async function main() {
   const { files, changesets } = await getPullRequestFiles();
   const result = checkChangesets(changesets);
+  let markerError;
 
-  if (process.env.GITHUB_OUTPUT) {
-    await appendFile(
-      process.env.GITHUB_OUTPUT,
-      `checked=true\nbump=${result.bump ?? ""}\n`,
-    );
+  if (result.hasRelease) {
+    try {
+      await checkPullRequestMarker(files, changesets);
+    } catch (error) {
+      markerError = error;
+    }
   }
 
+  if (process.env.GITHUB_OUTPUT) {
+    // A rejected marker clears the release label instead of keeping its bump.
+    const bump = markerError ? "" : (result.bump ?? "");
+    await appendFile(process.env.GITHUB_OUTPUT, `checked=true\nbump=${bump}\n`);
+  }
+
+  if (markerError) throw markerError;
   if (!result.hasRelease) {
     throw new Error(`Add a release changeset for ${PACKAGE_NAME}.`);
   }
+}
 
+async function checkPullRequestMarker(files, changesets) {
   const { owner, repo, pullNumber, headers } = githubContext();
   const api = `https://api.github.com/repos/${owner}/${repo}`;
   const pull = await fetchJson(`${api}/pulls/${pullNumber}`, headers);
+  const sha = /^[a-f\d]{40}$/;
   await checkDependabotMarker({
     number: pull.number,
     author: pull.user?.login,
@@ -66,12 +78,16 @@ async function main() {
       .filter(({ content }) => getPackageBump(content) !== null)
       .map(({ filename }) => filename),
     readManifests: async () => {
+      if (!sha.test(pull.base?.sha ?? "") || !sha.test(pull.head?.sha ?? ""))
+        throw new Error("Invalid pull request base or head.");
       const compare = await fetchJson(
         `${api}/compare/${pull.base.sha}...${pull.head.sha}`,
         headers,
       );
+      const mergeBase = compare.merge_base_commit?.sha ?? "";
+      if (!sha.test(mergeBase)) throw new Error("Invalid merge base.");
       return Promise.all(
-        [compare.merge_base_commit.sha, pull.head.sha].map(async (ref) =>
+        [mergeBase, pull.head.sha].map(async (ref) =>
           JSON.parse(
             await fetchRaw(`${api}/contents/package.json?ref=${ref}`, headers),
           ),

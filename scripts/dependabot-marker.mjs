@@ -96,22 +96,24 @@ export async function checkDependabotMarker({
     releases[0] !== marker
   )
     return;
+  const recovery = `Delete ${marker} and add a reviewed Changeset.`;
   const manifest = files.find(({ filename }) => filename === "package.json");
   if (manifest && manifest.status !== "modified")
     throw new Error(
-      `${marker} needs human review: package.json was ${manifest.status}.`,
+      `${marker} needs human review: package.json was ${manifest.status}. ${recovery}`,
     );
   if (manifest) {
-    const [before, after] = await readManifests();
     try {
+      const [before, after] = await readManifests();
       if (qualifyManifest(before, after)) return;
     } catch (error) {
-      throw new Error(`${marker} needs human review: ${error.message}`, {
-        cause: error,
-      });
+      throw new Error(
+        `${marker} needs human review: ${error.message} ${recovery}`,
+        { cause: error },
+      );
     }
   }
   throw new Error(
-    `${marker} no longer matches a patch or minor dependency update. Replace it with a reviewed Changeset.`,
+    `${marker} no longer matches a patch or minor dependency update. ${recovery}`,
   );
 }
