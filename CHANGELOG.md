@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.74.2
+
+_Published 2026-12-30._
+
+### Patch Changes
+
+- 2340931: Block a Dependabot Changeset marker that no longer matches a patch or minor update.
+
 ## 0.74.1
 
 _Published 2026-12-30._
