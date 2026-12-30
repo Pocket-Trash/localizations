@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.74.1
+
+_Published 2026-12-30._
+
+### Patch Changes
+
+- 87a0906: Turn on weekly Dependabot updates that add their own patch Changeset.
+
 ## 0.74.0
 
 _Published 2026-12-30._
