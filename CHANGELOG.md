@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.71.1
+
+_Published 2026-12-30._
+
+### Patch Changes
+
+- 3d8bb84: Accept package releases once they are two days old.
+
 ## 0.71.0
 
 _Published 2026-12-27._
