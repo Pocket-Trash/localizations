@@ -27,6 +27,17 @@ git add .
 git commit -m "Add Spanish copy for save action"
 ```
 
+## Dependabot updates
+
+Dependabot opens dependency PRs on Mondays at 04:00 Toronto time, after a
+two-day cooldown. Patch and minor updates share one PR; each major update gets
+its own. For a compatible update, the `Dependabot Changeset` workflow commits
+`.changeset/dependabot-<PR>.md` with a patch bump, using the
+`pocket-trash-changesets` App. Majors, lockfile-only and other unknown changes
+get no Changeset: add one by hand after assessing the release impact. Merging a
+Dependabot PR publishes its pending Changesets like any other merge: a patch
+for a generated marker, or whatever bump the hand-written Changeset sets.
+
 ## Automatic releases and manual retries
 
 Merges to `main` automatically publish pending Changesets through

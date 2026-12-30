@@ -26,7 +26,9 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: git fetch origin ${{ github.base_ref }}
-      - run: pnpm exec commitlint --from origin/${{ github.base_ref }} --to HEAD --git-log-args=--first-parent --verbose
+      # Dependabot bodies carry long URL lines; squash merges keep only the linted title.
+      - if: github.event.pull_request.user.login != 'dependabot[bot]'
+        run: pnpm exec commitlint --from origin/${{ github.base_ref }} --to HEAD --git-log-args=--first-parent --verbose
       - run: printf '%s\n' "$PR_TITLE" | pnpm exec commitlint
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
