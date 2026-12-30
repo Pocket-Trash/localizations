@@ -1047,19 +1047,19 @@ test("shared upload copy formats sizes and keeps failures target-neutral", () =>
 
   assert.equal(
     translations["en-US"]["web.upload.saveFailed"],
-    "We couldn't save your upload. Try again.",
+    "We couldn't upload {files}. Try again.",
   );
   assert.equal(
     translations["es-MX"]["web.upload.saveFailed"],
-    "No pudimos guardar tu carga. Inténtalo de nuevo.",
+    "No pudimos subir {files}. Inténtalo de nuevo.",
   );
   assert.equal(
     translations["en-US"]["web.upload.finalizationFailure"],
-    "Your files were uploaded, but the upload could not be finalized. Try again.",
+    "We couldn't finish saving {files}. Try again.",
   );
   assert.equal(
     translations["es-MX"]["web.upload.finalizationFailure"],
-    "Tus archivos se cargaron, pero no se pudo finalizar la carga. Inténtalo de nuevo.",
+    "No pudimos terminar de guardar {files}. Inténtalo de nuevo.",
   );
   assert.equal(
     translations["en-US"]["web.resources.upload.fileTypes"],
