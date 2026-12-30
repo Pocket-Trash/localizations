@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { isDeepStrictEqual } from "node:util";
+import { getPackageBump } from "./check-pr-changesets.mjs";
 
 // Single-package port of the writer pinned at Pocket-Trash/pocket-trash@1234cd47 (ENG-658).
 /** Trusted repository identity; fork and cross-repository writes are forbidden. */
@@ -72,24 +73,6 @@ async function content(path, sha) {
   )
     throw new Error("Invalid GitHub file content.");
   return Buffer.from(file.content, "base64").toString("utf8");
-}
-
-/**
- * Detects a Changeset that already releases this package.
- * @param text - Changeset file contents.
- * @returns Whether its front matter names this package with a bump.
- */
-function releasesPackage(text) {
-  const frontmatter = text.match(/^---\r?\n([\s\S]*?)\r?\n---/u)?.[1] ?? "";
-  return frontmatter
-    .split(/\r?\n/u)
-    .some(
-      (line) =>
-        line
-          .trim()
-          .match(/^['"]?([^'":]+)['"]?:\s*(patch|minor|major)$/u)?.[1] ===
-        packageName,
-    );
 }
 
 /**
@@ -206,7 +189,8 @@ async function main() {
     if (/^\.changeset\/[\w-]+\.md$/u.test(file.filename)) {
       const text = await content(file.filename, pull.head.sha);
       if (file.filename === marker) existing = text;
-      else released ||= releasesPackage(text);
+      // Same predicate as the required changeset check.
+      else released ||= getPackageBump(text, packageName) !== null;
       continue;
     }
     if (file.filename === "pnpm-lock.yaml") continue;
@@ -217,7 +201,13 @@ async function main() {
   if (released) return;
   let qualified = false;
   if (manifestChanged) {
-    const before = JSON.parse(await content("package.json", pull.base.sha));
+    // Compare with the merge base: release commits on main change `version`.
+    const { merge_base_commit: mergeBase } = await request(
+      `/compare/${pull.base.sha}...${pull.head.sha}`,
+    );
+    if (!/^[a-f\d]{40}$/u.test(mergeBase?.sha ?? ""))
+      throw new Error("Invalid merge base.");
+    const before = JSON.parse(await content("package.json", mergeBase.sha));
     const after = JSON.parse(await content("package.json", pull.head.sha));
     if (before.name !== packageName)
       throw new Error("Unknown root package mapping.");

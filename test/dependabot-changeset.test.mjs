@@ -32,6 +32,7 @@ function scenario(t, mode, env = {}) {
     import {writeFileSync} from 'node:fs';
     const mode=process.env.WRITER_CASE,calls=[];let reads=0;
     const repo=${JSON.stringify(repository)},pkg=${JSON.stringify(packageName)},head='a'.repeat(40),base='b'.repeat(40);
+    const mergeBase='9'.repeat(40);
     const marker='---\\n"'+pkg+'": patch\\n---\\n\\nRefresh compatible dependencies.\\n';
     const pull={state:'open',user:{login:'dependabot[bot]',type:'Bot'},base:{ref:'main',sha:base,repo:{id:1,full_name:repo}},head:{ref:'dependabot/npm_and_yarn/example',sha:head,repo:{id:1,full_name:repo,fork:false}}};
     if(mode==='fork')pull.head.repo.fork=true;
@@ -57,13 +58,15 @@ function scenario(t, mode, env = {}) {
         if(['generatedMarker','rebasedMarker','appMarkerCommit','legacyMarkerCommit'].includes(mode))files.push({filename:'.changeset/dependabot-1.md',status:'added'});
         return Response.json(files);
       }
+      if(p==='/compare/'+base+'...'+pull.head.sha)return Response.json({merge_base_commit:{sha:mode==='badMergeBase'?'invalid':mergeBase}});
       if(p.startsWith('/contents/')){
         const name=decodeURIComponent(p.slice('/contents/'.length));let text;
         if(name==='.changeset/human.md')text=mode==='otherPackageMarker'?marker.replace(pkg,'@pocket-trash/other'):marker;
         else if(name.startsWith('.changeset/'))text=mode==='rebasedMarker'?marker.replace('Refresh','Stale'):marker;
-        else { const manifest={name:mode==='wrongName'?'other':pkg,dependencies:{example:u.searchParams.get('ref')===base?(mode==='preOne'?'0.1.0':'1.2.3'):mode==='preOne'?'0.2.0':mode==='unsafeVersion'?'9007199254740992.1.0':mode==='major'||mode==='humanMajor'?'2.0.0':mode==='unknownVersion'?'latest':mode==='patch'?'1.2.4':'1.3.0'}};
-          if(u.searchParams.get('ref')!==base&&mode==='unrelatedManifest')manifest.scripts={install:'unsafe'};
-          if(u.searchParams.get('ref')!==base&&mode==='removeDependency')manifest.dependencies={};
+        else { const ref=u.searchParams.get('ref');if(ref===base&&mode!=='releasedBase')throw new Error('Read the base tip');
+          const manifest={name:mode==='wrongName'?'other':pkg,version:ref===base?'0.2.0':'0.1.0',dependencies:{example:ref===mergeBase?(mode==='preOne'?'0.1.0':'1.2.3'):mode==='preOne'?'0.2.0':mode==='unsafeVersion'?'9007199254740992.1.0':mode==='major'||mode==='humanMajor'?'2.0.0':mode==='unknownVersion'?'latest':mode==='patch'?'1.2.4':'1.3.0'}};
+          if(ref!==mergeBase&&mode==='unrelatedManifest')manifest.scripts={install:'unsafe'};
+          if(ref!==mergeBase&&mode==='removeDependency')manifest.dependencies={};
           text=JSON.stringify(manifest);
         }
         return Response.json({encoding:'base64',content:Buffer.from(text).toString('base64')});
@@ -157,6 +160,7 @@ for (const mode of [
   "preOne",
   "unsafeVersion",
   "missingRepoId",
+  "badMergeBase",
   "legacyMarkerCommit",
   "readOnly",
 ]) {
@@ -186,6 +190,10 @@ test("a Changeset for another package does not release this one", (t) => {
   const { result, calls } = scenario(t, "otherPackageMarker");
   assert.equal(result.status, 0, result.stderr);
   assert.ok(calls.some((c) => c.method === "PATCH"));
+});
+test("writer qualifies against the merge base after main releases a version", (t) => {
+  const { result } = scenario(t, "releasedBase");
+  assert.equal(result.status, 0, result.stderr);
 });
 test("writer accepts a compatible patch", (t) => {
   const { result } = scenario(t, "patch");
