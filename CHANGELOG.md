@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.74.0
+
+_Published 2026-12-30._
+
+### Minor Changes
+
+- 912136a: Add the similar products warning text for the web product create form: dialog title and descriptions, the Yours badge, link and button labels. Includes drafted es-MX text.
+
 ## 0.73.0
 
 _Published 2026-12-30._
