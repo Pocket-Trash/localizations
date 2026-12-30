@@ -1205,6 +1205,20 @@ export const enUS = {
       selectMaterial: "Select a material",
       selectMaterials: "Select materials",
       selectProductType: "Select a product type",
+      similar: {
+        title: "Similar products found",
+        description:
+          "These {type} products from {maker} have similar names. Check that yours isn't already in the catalog before you add it.",
+        blockedDescription:
+          "You already added this {type} from {maker}, and it's waiting for review. Edit it instead of adding it again.",
+        yours: "Yours",
+        opensInNewTab: "{name} (opens in a new tab)",
+        goBack: "Go back",
+        createAnyway: "Add anyway",
+        editPending: "Edit your pending product",
+        useProduct: "Use this product",
+        useProductLabel: "Use {name}",
+      },
     },
     slider: {
       productType: {

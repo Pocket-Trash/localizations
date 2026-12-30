@@ -1230,6 +1230,20 @@ export const esMX = {
       selectMaterial: "Selecciona un material",
       selectMaterials: "",
       selectProductType: "",
+      similar: {
+        title: "Se encontraron productos similares",
+        description:
+          "Estos productos de tipo {type} de {maker} tienen nombres similares. Verifica que el tuyo no esté ya en el catálogo antes de agregarlo.",
+        blockedDescription:
+          "Ya agregaste este producto de tipo {type} de {maker} y está pendiente de revisión. Edítalo en lugar de agregarlo de nuevo.",
+        yours: "Tuyo",
+        opensInNewTab: "{name} (se abre en una pestaña nueva)",
+        goBack: "Volver",
+        createAnyway: "Agregar de todos modos",
+        editPending: "Editar tu producto pendiente",
+        useProduct: "Usar este producto",
+        useProductLabel: "Usar {name}",
+      },
     },
     slider: {
       productType: {
