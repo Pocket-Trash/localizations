@@ -1,3 +1,5 @@
+import { checkDependabotMarker } from "./dependabot-marker.mjs";
+
 const PACKAGE_NAME = "@pocket-trash/localizations";
 const bumpPriority = ["patch", "minor", "major"];
 
@@ -39,8 +41,8 @@ export function getPackageBump(content, packageName = PACKAGE_NAME) {
 }
 
 async function main() {
-  const files = await getPullRequestChangesetFiles();
-  const result = checkChangesets(files);
+  const { files, changesets } = await getPullRequestFiles();
+  const result = checkChangesets(changesets);
 
   if (process.env.GITHUB_OUTPUT) {
     await appendFile(
@@ -52,19 +54,49 @@ async function main() {
   if (!result.hasRelease) {
     throw new Error(`Add a release changeset for ${PACKAGE_NAME}.`);
   }
+
+  const { owner, repo, pullNumber, headers } = githubContext();
+  const api = `https://api.github.com/repos/${owner}/${repo}`;
+  const pull = await fetchJson(`${api}/pulls/${pullNumber}`, headers);
+  await checkDependabotMarker({
+    number: pull.number,
+    author: pull.user?.login,
+    files,
+    releases: changesets
+      .filter(({ content }) => getPackageBump(content) !== null)
+      .map(({ filename }) => filename),
+    readManifests: async () => {
+      const compare = await fetchJson(
+        `${api}/compare/${pull.base.sha}...${pull.head.sha}`,
+        headers,
+      );
+      return Promise.all(
+        [compare.merge_base_commit.sha, pull.head.sha].map(async (ref) =>
+          JSON.parse(
+            await fetchRaw(`${api}/contents/package.json?ref=${ref}`, headers),
+          ),
+        ),
+      );
+    },
+  });
 }
 
-async function getPullRequestChangesetFiles() {
+function githubContext() {
   const token = requiredEnv("GITHUB_TOKEN");
-  const repository = requiredEnv("GITHUB_REPOSITORY");
+  const [owner, repo] = requiredEnv("GITHUB_REPOSITORY").split("/");
   const pullNumber = requiredEnv("PR_NUMBER");
-  const [owner, repo] = repository.split("/");
   const headers = {
     Authorization: `Bearer ${token}`,
     Accept: "application/vnd.github+json",
     "X-GitHub-Api-Version": "2022-11-28",
   };
+  return { owner, repo, pullNumber, headers };
+}
+
+async function getPullRequestFiles() {
+  const { owner, repo, pullNumber, headers } = githubContext();
   const files = [];
+  const changesets = [];
 
   for (let page = 1; ; page += 1) {
     const url = `https://api.github.com/repos/${owner}/${repo}/pulls/${pullNumber}/files?per_page=100&page=${page}`;
@@ -78,13 +110,14 @@ async function getPullRequestChangesetFiles() {
     if (!pageFiles.length) break;
 
     for (const file of pageFiles) {
+      files.push({ filename: file.filename, status: file.status });
       if (
         file.filename.startsWith(".changeset/") &&
         file.filename.endsWith(".md") &&
         file.filename !== ".changeset/README.md" &&
         file.status !== "removed"
       ) {
-        files.push({
+        changesets.push({
           filename: file.filename,
           content: await fetchRaw(file.contents_url, headers),
         });
@@ -92,7 +125,17 @@ async function getPullRequestChangesetFiles() {
     }
   }
 
-  return files;
+  return { files, changesets };
+}
+
+async function fetchJson(url, headers) {
+  const response = await fetch(url, { headers });
+  if (!response.ok) {
+    throw new Error(
+      `GitHub API failed: ${response.status} ${await response.text()}`,
+    );
+  }
+  return response.json();
 }
 
 async function fetchRaw(url, headers) {
