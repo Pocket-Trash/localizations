@@ -2647,7 +2647,7 @@ export const esMX = {
       imageTooManyPixels:
         "No se puede subir {files}. Las imágenes pueden tener hasta {maxPixels} megapíxeles.",
       imageUnreadable:
-        "No se puede subir {files}. El contenido no corresponde a una imagen JPEG, PNG, WebP o AVIF. Vuelve a guardar en uno de esos formatos o quita de esta carga.",
+        "No se puede subir {files}. El contenido debe ser una imagen JPEG, PNG, WebP o AVIF, sin importar lo que diga el nombre del archivo. Vuelve a guardar en uno de esos formatos.",
       rateLimited:
         "Iniciaste muchas cargas en el último minuto. Espera un minuto y vuelve a subir {files}.",
       saveFailed: "No pudimos subir {files}. Inténtalo de nuevo.",

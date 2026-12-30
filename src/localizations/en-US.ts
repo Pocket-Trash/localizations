@@ -2591,7 +2591,7 @@ export const enUS = {
       imageTooManyPixels:
         "Can't upload {files}. Images can be up to {maxPixels} megapixels.",
       imageUnreadable:
-        "Can't upload {files}. The file contents aren't a JPEG, PNG, WebP, or AVIF image. Save again in one of those formats, or remove from this upload.",
+        "Can't upload {files}. File contents must be a JPEG, PNG, WebP, or AVIF image, whatever the file name says. Save again in one of those formats.",
       rateLimited:
         "You've started a lot of uploads in the last minute. Wait a minute, then upload {files} again.",
       saveFailed: "We couldn't upload {files}. Try again.",
