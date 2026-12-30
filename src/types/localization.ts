@@ -2393,8 +2393,13 @@ export type CompleteLocalizationResource = Readonly<{
       sizeMiB: string;
     };
     upload: {
+      alreadyUploading: string;
       finalizationFailure: string;
+      imageTooManyPixels: string;
+      imageUnreadable: string;
+      rateLimited: string;
       saveFailed: string;
+      signedOut: string;
     };
   };
   clerk: {

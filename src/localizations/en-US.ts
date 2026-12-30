@@ -906,7 +906,7 @@ export const enUS = {
         logo: "Logo",
         logoDark: "Logo for the dark theme",
         logoDuplicate:
-          "This maker already has, or once had, that image. Choose a different file for the logo.",
+          "This maker already has, or once had, {filename}. Choose a different file for the logo.",
         logoHint: "Add one or both. With one, it shows in both themes.",
         logoLight: "Logo for the light theme",
         moveLinkDown: "Move link {number} down",
@@ -2470,7 +2470,8 @@ export const enUS = {
           "Share files with the Pocket Trash community. All fields are required.",
         descriptionLabel: "Description",
         descriptionPlaceholder: "Describe this resource",
-        expired: "This upload session expired. Start the upload again.",
+        expired:
+          "The upload of {files} took too long and stopped. Start it again.",
         fileFailure: "{filename} couldn't be uploaded. Retry this file.",
         fileHelp:
           "Choose 1–{maxFiles} files. Each file can be up to {maxFileSize}; the complete upload can be up to {maxSessionSize}.",
@@ -2492,7 +2493,7 @@ export const enUS = {
         previewTypes: "Allowed preview types: JPEG, PNG, WebP, and AVIF.",
         progress: "Uploading {filename}: {percent}%",
         retryFile: "Retry {filename}",
-        sessionFailure: "We couldn't start the upload. Try again.",
+        sessionFailure: "We couldn't start uploading {files}. Try again.",
         success: "Your resource was added.",
         title: "Add Resource",
         versionSuccess: "Version {version} was uploaded.",
@@ -2500,8 +2501,10 @@ export const enUS = {
       validation: {
         duplicateFilename: "Remove the duplicate filename {filename}.",
         fileTooLarge: "{filename} must be {maxSize} or smaller.",
-        imageInvalidType: "Choose a supported image type.",
-        imageTooLarge: "Each image must be {maxSize} or smaller.",
+        imageInvalidType:
+          "Can't upload {files}. Only JPEG, PNG, WebP, and AVIF images are allowed.",
+        imageTooLarge:
+          "Can't upload {files}. Each image can be up to {maxSize}.",
         invalidFileType: "{filename} is not an allowed file type.",
         previewInvalidType: "Choose a supported preview image type.",
         previewTooLarge: "The preview image must be {maxSize} or smaller.",
@@ -2582,9 +2585,17 @@ export const enUS = {
       sizeMiB: "{value} MiB",
     },
     upload: {
-      finalizationFailure:
-        "Your files were uploaded, but the upload could not be finalized. Try again.",
-      saveFailed: "We couldn't save your upload. Try again.",
+      alreadyUploading:
+        "Already uploading in another window or tab: {files}. Wait for that upload to finish, then try again.",
+      finalizationFailure: "We couldn't finish saving {files}. Try again.",
+      imageTooManyPixels:
+        "Can't upload {files}. Images can be up to {maxPixels} megapixels.",
+      imageUnreadable:
+        "Can't upload {files}. File contents must be a JPEG, PNG, WebP, or AVIF image, whatever the file name says. Save again in one of those formats.",
+      rateLimited:
+        "You've started a lot of uploads in the last minute. Wait a minute, then upload {files} again.",
+      saveFailed: "We couldn't upload {files}. Try again.",
+      signedOut: "Your sign-in expired. Sign in again, then upload {files}.",
     },
   },
   clerk: {

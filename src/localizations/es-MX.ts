@@ -920,7 +920,7 @@ export const esMX = {
         logo: "Logotipo",
         logoDark: "Logotipo para el tema oscuro",
         logoDuplicate:
-          "Este fabricante ya tiene o tuvo esa imagen. Elige otro archivo para el logotipo.",
+          "Este fabricante ya tiene o tuvo {filename}. Elige otro archivo para el logotipo.",
         logoHint:
           "Agrega uno o ambos. Si solo hay uno, se muestra en los dos temas.",
         logoLight: "Logotipo para el tema claro",
@@ -2519,7 +2519,8 @@ export const esMX = {
           "Comparte archivos con la comunidad de Pocket Trash. Todos los campos son obligatorios.",
         descriptionLabel: "Descripción",
         descriptionPlaceholder: "Describe este recurso",
-        expired: "Esta sesión de carga venció. Inicia la carga de nuevo.",
+        expired:
+          "La carga de {files} tardó demasiado y se detuvo. Inicíala la de nuevo.",
         fileFailure:
           "No se pudo subir {filename}. Vuelve a intentar este archivo.",
         fileHelp:
@@ -2544,7 +2545,8 @@ export const esMX = {
           "Tipos de vista previa permitidos: JPEG, PNG, WebP y AVIF.",
         progress: "Subiendo {filename}: {percent}%",
         retryFile: "Reintentar {filename}",
-        sessionFailure: "No pudimos iniciar la carga. Inténtalo de nuevo.",
+        sessionFailure:
+          "No pudimos iniciar la carga de {files}. Inténtalo de nuevo.",
         success: "Se agregó tu recurso.",
         title: "Agregar recurso",
         versionSuccess: "La versión {version} se subió.",
@@ -2552,8 +2554,10 @@ export const esMX = {
       validation: {
         duplicateFilename: "Quita el nombre de archivo duplicado {filename}.",
         fileTooLarge: "{filename} debe pesar {maxSize} o menos.",
-        imageInvalidType: "Elige un tipo de imagen compatible.",
-        imageTooLarge: "Cada imagen debe pesar {maxSize} o menos.",
+        imageInvalidType:
+          "No se puede subir {files}. Solo se permiten imágenes JPEG, PNG, WebP y AVIF.",
+        imageTooLarge:
+          "No se puede subir {files}. Cada imagen puede pesar hasta {maxSize}.",
         invalidFileType: "El tipo de archivo de {filename} no está permitido.",
         previewInvalidType:
           "Elige un tipo de imagen de vista previa compatible.",
@@ -2636,9 +2640,19 @@ export const esMX = {
       sizeMiB: "{value} MiB",
     },
     upload: {
+      alreadyUploading:
+        "Ya hay una carga en curso en otra ventana o pestaña: {files}. Espera a que termine y vuelve a intentarlo.",
       finalizationFailure:
-        "Tus archivos se cargaron, pero no se pudo finalizar la carga. Inténtalo de nuevo.",
-      saveFailed: "No pudimos guardar tu carga. Inténtalo de nuevo.",
+        "No pudimos terminar de guardar {files}. Inténtalo de nuevo.",
+      imageTooManyPixels:
+        "No se puede subir {files}. Las imágenes pueden tener hasta {maxPixels} megapíxeles.",
+      imageUnreadable:
+        "No se puede subir {files}. El contenido debe ser una imagen JPEG, PNG, WebP o AVIF, sin importar lo que diga el nombre del archivo. Vuelve a guardar en uno de esos formatos.",
+      rateLimited:
+        "Iniciaste muchas cargas en el último minuto. Espera un minuto y vuelve a subir {files}.",
+      saveFailed: "No pudimos subir {files}. Inténtalo de nuevo.",
+      signedOut:
+        "Tu sesión expiró. Inicia sesión de nuevo y luego sube {files}.",
     },
   },
   clerk: {
