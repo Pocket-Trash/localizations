@@ -1,4 +1,4 @@
-minimumReleaseAge: 10080
+minimumReleaseAge: 2880
 minimumReleaseAgeExclude:
   - "@pocket-trash/cli"
   - "@pocket-trash/localizations"
