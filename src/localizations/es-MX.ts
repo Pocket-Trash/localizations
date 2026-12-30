@@ -225,6 +225,17 @@ export const esMX = {
         bottle: "Frasco, {volume} ml",
         sample: "Muestra, {volume} ml",
       },
+      cartridgeTypes: "Tipos de cartuchos",
+      connector: "Conexión",
+      cartridgeLength: "Longitud del cartucho",
+      cartridgeLengths: {
+        short: "Corto",
+        long: "Largo",
+      },
+      addCartridges: "Agregar cartuchos",
+      removeCartridges: "Quitar {cartridges}",
+      cartridgesWithConnector: "Cartuchos: {connector}",
+      cartridgesWithConnectorAndLength: "Cartuchos: {connector} ({length})",
       linePage: {
         eyebrow: "Línea de tintas",
         inkCount: "Tintas: {count}",
@@ -287,6 +298,14 @@ export const esMX = {
         notListed: "¿No aparece?",
         addToCatalog: "Agrega la tinta al catálogo",
         inked: "Pluma entintada con {ink}.",
+        cartridgeMismatch:
+          "Son cartuchos {cartridge}. Esta pluma usa cartuchos {pen}.",
+        cartridgeOnlyMismatch:
+          "Esta tinta solo viene en cartuchos {cartridge}. Esta pluma usa cartuchos {pen}.",
+        cartridgeTooLong:
+          "Son cartuchos largos. Esta pluma solo usa cartuchos cortos.",
+        cartridgeOnlyTooLong:
+          "Esta tinta solo viene en cartuchos largos. Esta pluma solo usa cartuchos cortos.",
       },
       cleanDialog: {
         title: "Limpiar {pen}",
@@ -343,6 +362,10 @@ export const esMX = {
         cartridgeVolume: "Los cartuchos no llevan tamaño.",
         containerDuplicate:
           "Cada tamaño de envase solo se puede agregar una vez.",
+        cartridgeFields: "Solo los cartuchos llevan conexión o longitud.",
+        cartridgeDuplicate:
+          "Cada tipo de cartucho solo se puede agregar una vez.",
+        invalidConnector: "Elige una conexión de la lista.",
         tooManyContainers: "Agrega hasta 20 envases.",
         tooManyProperties: "Elige hasta 10 propiedades.",
         releaseYear: "Escribe un año entre 1800 y 2100.",

@@ -231,6 +231,17 @@ export type CompleteLocalizationResource = Readonly<{
         bottle: string;
         sample: string;
       };
+      cartridgeTypes: string;
+      connector: string;
+      cartridgeLength: string;
+      cartridgeLengths: {
+        short: string;
+        long: string;
+      };
+      addCartridges: string;
+      removeCartridges: string;
+      cartridgesWithConnector: string;
+      cartridgesWithConnectorAndLength: string;
       linePage: {
         eyebrow: string;
         inkCount: string;
@@ -292,6 +303,10 @@ export type CompleteLocalizationResource = Readonly<{
         notListed: string;
         addToCatalog: string;
         inked: string;
+        cartridgeMismatch: string;
+        cartridgeOnlyMismatch: string;
+        cartridgeTooLong: string;
+        cartridgeOnlyTooLong: string;
       };
       cleanDialog: {
         title: string;
@@ -339,6 +354,9 @@ export type CompleteLocalizationResource = Readonly<{
         containerVolumeRequired: string;
         cartridgeVolume: string;
         containerDuplicate: string;
+        cartridgeFields: string;
+        cartridgeDuplicate: string;
+        invalidConnector: string;
         tooManyContainers: string;
         tooManyProperties: string;
         releaseYear: string;
