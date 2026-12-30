@@ -2,6 +2,9 @@ import { isDeepStrictEqual } from "node:util";
 
 // Shared by the Dependabot Changeset writer and the required Changeset check.
 
+/** A generated Dependabot marker that no longer matches its PR. */
+export class StaleMarkerError extends Error {}
+
 /**
  * Recognizes a stable exact/caret/tilde version without broad ranges or tags.
  * @param value - Dependency declaration.
@@ -78,9 +81,11 @@ export function qualifyManifest(before, after) {
  * @param options.author - Pull request author login.
  * @param options.files - Changed files with `filename` and `status`.
  * @param options.releases - Changeset paths the required check accepts.
- * @param options.readManifests - Reads package.json at the merge base and head.
+ * @param options.readManifests - Reads package.json text at the merge base and
+ * head, with `null` for a missing file.
  * @returns Completion when the marker is absent, overridden or still valid.
- * @rejects When the marker no longer matches a qualifying update.
+ * @rejects With `StaleMarkerError` when the marker no longer matches a
+ * qualifying update, or with the reader's error when a read fails.
  */
 export async function checkDependabotMarker({
   number,
@@ -99,21 +104,24 @@ export async function checkDependabotMarker({
   const recovery = `Delete ${marker} and add a reviewed Changeset.`;
   const manifest = files.find(({ filename }) => filename === "package.json");
   if (manifest && manifest.status !== "modified")
-    throw new Error(
+    throw new StaleMarkerError(
       `${marker} needs human review: package.json was ${manifest.status}. ${recovery}`,
     );
   if (manifest) {
+    // A failed read is not a verdict on the marker, so it propagates as is.
+    const texts = await readManifests();
     try {
-      const [before, after] = await readManifests();
+      if (texts.includes(null)) throw new Error("package.json is missing.");
+      const [before, after] = texts.map((text) => JSON.parse(text));
       if (qualifyManifest(before, after)) return;
     } catch (error) {
-      throw new Error(
+      throw new StaleMarkerError(
         `${marker} needs human review: ${error.message} ${recovery}`,
         { cause: error },
       );
     }
   }
-  throw new Error(
+  throw new StaleMarkerError(
     `${marker} no longer matches a patch or minor dependency update. ${recovery}`,
   );
 }

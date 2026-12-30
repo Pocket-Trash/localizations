@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { checkDependabotMarker } from "../scripts/dependabot-marker.mjs";
+import {
+  checkDependabotMarker,
+  StaleMarkerError,
+} from "../scripts/dependabot-marker.mjs";
 
 const marker = ".changeset/dependabot-7.md";
 
@@ -25,7 +28,8 @@ function pull(headVersion, overrides = {}) {
       { filename: marker, status: "added" },
     ],
     releases: [marker],
-    readManifests: async () => [manifest("^4.1.0"), manifest(headVersion)],
+    readManifests: async () =>
+      [manifest("^4.1.0"), manifest(headVersion)].map((m) => JSON.stringify(m)),
     ...overrides,
   };
 }
@@ -63,6 +67,20 @@ test("rejects a marker when the manifest is removed", async () => {
       }),
     ),
     /package\.json was removed/,
+  );
+});
+
+test("a failed manifest read is not a stale marker", async () => {
+  await assert.rejects(
+    checkDependabotMarker(
+      pull("^4.2.0", {
+        readManifests: async () => {
+          throw new Error("GitHub API failed: 502");
+        },
+      }),
+    ),
+    (error) =>
+      !(error instanceof StaleMarkerError) && /502/.test(error.message),
   );
 });
 

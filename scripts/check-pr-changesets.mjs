@@ -1,4 +1,7 @@
-import { checkDependabotMarker } from "./dependabot-marker.mjs";
+import {
+  checkDependabotMarker,
+  StaleMarkerError,
+} from "./dependabot-marker.mjs";
 
 const PACKAGE_NAME = "@pocket-trash/localizations";
 const bumpPriority = ["patch", "minor", "major"];
@@ -49,6 +52,8 @@ async function main() {
     try {
       await checkPullRequestMarker(files, changesets);
     } catch (error) {
+      // Other errors throw before any output, so the label stays as it was.
+      if (!(error instanceof StaleMarkerError)) throw error;
       markerError = error;
     }
   }
@@ -87,10 +92,8 @@ async function checkPullRequestMarker(files, changesets) {
       const mergeBase = compare.merge_base_commit?.sha ?? "";
       if (!sha.test(mergeBase)) throw new Error("Invalid merge base.");
       return Promise.all(
-        [mergeBase, pull.head.sha].map(async (ref) =>
-          JSON.parse(
-            await fetchRaw(`${api}/contents/package.json?ref=${ref}`, headers),
-          ),
+        [mergeBase, pull.head.sha].map((ref) =>
+          fetchRaw(`${api}/contents/package.json?ref=${ref}`, headers),
         ),
       );
     },
