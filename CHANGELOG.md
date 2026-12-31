@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.77.1
+
+_Published 2026-12-31._
+
+### Patch Changes
+
+- 1390eb7: Upgrade `typescript` to 7.1.2.
+
 ## 0.77.0
 
 _Published 2026-12-31._
