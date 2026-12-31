@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.74.4
+
+_Published 2026-12-31._
+
+### Patch Changes
+
+- e8eb4f5: Refresh compatible dependencies.
+
 ## 0.74.3
 
 _Published 2026-12-31._
