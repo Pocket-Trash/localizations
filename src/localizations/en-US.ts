@@ -93,6 +93,21 @@ export const enUS = {
       imageLinksExpire:
         "Image links expire at {time}. Request this page again for new links.",
       filesOnWebsite: "Download these files from this page on the website.",
+      llms: {
+        summary:
+          "Pocket Trash is a public catalog of everyday-carry gear, pens and inks, with makers, materials, collections and shared resources.",
+        markdownHelp:
+          "Every public page has a Markdown version at the same address. Send `Accept: text/markdown`, or add `.md` to the path, such as `/products.md`. The homepage is `/index.md`. Profiles, `/users/<name>`, have no `.md` address.",
+        pages: "Pages",
+        api: "API",
+        apiReference: "User API reference",
+        openApi: "OpenAPI document",
+      },
+      makerMap: {
+        description: "Makers with a public location.",
+        view: "This list shows the makers inside the shared map view at {latitude}, {longitude}, zoom {zoom}.",
+        emptyView: "No makers are inside this map view.",
+      },
     },
     fountainPen: {
       productType: "Fountain pens",
@@ -1456,6 +1471,7 @@ export const enUS = {
       },
     },
     collections: {
+      itemsHeading: "Collection items",
       itemDetails: {
         title: "Item details",
         materialsAndFinish: "Materials and finish: {name}",
