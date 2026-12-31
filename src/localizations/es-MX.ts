@@ -156,6 +156,8 @@ export const esMX = {
       alreadyInstalled: "Este plumín ya está instalado en otra pluma.",
       unavailableNib: "Elige un plumín disponible que sea de tu propiedad.",
       sectionRequired: "Elige una sección disponible para esta pluma fuente.",
+      proprietaryMountMaker:
+        "Una sección usa el alojamiento propietario de otro fabricante. Elige un alojamiento estándar o cambia el fabricante de esta pluma para que coincida.",
       options: {
         length: {
           short: "Solo corto",
@@ -435,6 +437,7 @@ export const esMX = {
       defaultHousingMaterial: "Material predeterminado del alojamiento",
       feedAndHousing: "Alimentador y alojamiento",
       feedMaterial: "Material del alimentador",
+      feedNotes: "Notas del alimentador",
       housingMaterial: "Material del alojamiento",
       baseMaterialHelp:
         "El material base define este modelo de plumín. El recubrimiento se registra por separado.",
@@ -459,6 +462,10 @@ export const esMX = {
         twoTone: "Bicolor",
         reverseTwoTone: "Bicolor inverso",
       },
+      mountKind: {
+        standard: "Alojamientos estándar",
+        proprietary: "Alojamientos propietarios",
+      },
       componentMaterials: {
         plastic: "Plástico",
         ebonite: "Ebonita",
@@ -475,6 +482,8 @@ export const esMX = {
           "Elige el recubrimiento o el área natural del cuerpo y de los gavilanes del plumín.",
         offering:
           "Elige un recubrimiento disponible para este modelo de plumín.",
+        proprietaryMountMaker:
+          "Un alojamiento propietario solo es compatible con los plumines de su propio fabricante. Quítalo o cambia el fabricante de este plumín para que coincida.",
       },
     },
     site: {
@@ -1770,6 +1779,21 @@ export const esMX = {
         offerings: "Ofertas de repuesto",
         requiresTip: "Requiere {tip}",
       },
+    },
+    serviceHistory: {
+      title: "Historial de servicio",
+      ownerOnly: "Solo tú puedes ver el historial de servicio de tu pluma.",
+      empty: "Aún no hay servicios registrados.",
+      add: "Agregar entrada de servicio",
+      servicedOn: "Fecha",
+      description: "Trabajo realizado",
+      descriptionHelp: "Por ejemplo, se cambió el saco por uno de silicona.",
+      servicedBy: "Realizado por (opcional)",
+      byline: "Por {name}",
+      deleteConfirm: "¿Eliminar la entrada de servicio del {date}?",
+      added: "Entrada de servicio agregada.",
+      updated: "Entrada de servicio guardada.",
+      deleted: "Entrada de servicio eliminada.",
     },
     currency: {
       aud: "",

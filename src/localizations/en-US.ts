@@ -171,6 +171,8 @@ export const enUS = {
       alreadyInstalled: "This nib is already installed on another pen.",
       unavailableNib: "Choose an available nib that you currently own.",
       sectionRequired: "Choose a section offered by this fountain pen.",
+      proprietaryMountMaker:
+        "A section uses another maker's proprietary housing. Choose a standard housing, or change this pen's maker to match.",
       options: {
         length: {
           short: "Short only",
@@ -445,6 +447,7 @@ export const enUS = {
       defaultHousingMaterial: "Default housing material",
       feedAndHousing: "Feed and housing",
       feedMaterial: "Feed material",
+      feedNotes: "Feed notes",
       housingMaterial: "Housing material",
       baseMaterialHelp:
         "The base material defines this nib model. Plating is recorded separately.",
@@ -469,6 +472,10 @@ export const enUS = {
         twoTone: "Two-tone",
         reverseTwoTone: "Reverse two-tone",
       },
+      mountKind: {
+        standard: "Standard housings",
+        proprietary: "Proprietary housings",
+      },
       componentMaterials: {
         plastic: "Plastic",
         ebonite: "Ebonite",
@@ -481,6 +488,8 @@ export const enUS = {
         full: "Full plating requires one coating metal.",
         zones: "Choose the coating or natural area for the nib body and tines.",
         offering: "Choose plating offered by this nib model.",
+        proprietaryMountMaker:
+          "A proprietary housing only fits its own maker's nibs. Remove it, or change this nib's maker to match.",
       },
     },
     site: {
@@ -1732,6 +1741,21 @@ export const enUS = {
         offerings: "Refill offerings",
         requiresTip: "Requires {tip}",
       },
+    },
+    serviceHistory: {
+      title: "Service history",
+      ownerOnly: "Only you can see your pen's service history.",
+      empty: "No service recorded yet.",
+      add: "Add service entry",
+      servicedOn: "Date",
+      description: "Work done",
+      descriptionHelp: "For example, resacked with a silicone sac.",
+      servicedBy: "Done by (optional)",
+      byline: "By {name}",
+      deleteConfirm: "Delete the {date} service entry?",
+      added: "Service entry added.",
+      updated: "Service entry saved.",
+      deleted: "Service entry deleted.",
     },
     currency: {
       aud: "$ AUD",
