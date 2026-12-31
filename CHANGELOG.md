@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.76.0
+
+_Published 2026-12-31._
+
+### Minor Changes
+
+- 2c0073e: Add localizations for owned-nib feed notes, nib housing kind groups, and owner-only pen service history.
+
 ## 0.75.0
 
 _Published 2026-12-31._
