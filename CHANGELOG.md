@@ -1,5 +1,14 @@
 # @pocket-trash/localizations
 
+## 0.74.3
+
+_Published 2026-12-31._
+
+### Patch Changes
+
+- e0dde33: Rename the currency dropdown's screen-reader label to "Default currency for new prices".
+- 4f1806d: Update the js-yaml development dependency to 4.3.3 to clear advisory GHSA-2xrw-5p2q-h55j.
+
 ## 0.74.2
 
 _Published 2026-12-30._
