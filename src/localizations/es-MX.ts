@@ -156,6 +156,8 @@ export const esMX = {
       alreadyInstalled: "Este plumín ya está instalado en otra pluma.",
       unavailableNib: "Elige un plumín disponible que sea de tu propiedad.",
       sectionRequired: "Elige una sección disponible para esta pluma fuente.",
+      proprietaryMountMaker:
+        "Una sección usa el alojamiento propietario de otro fabricante. Elige un alojamiento estándar o cambia el fabricante de esta pluma para que coincida.",
       options: {
         length: {
           short: "Solo corto",
@@ -480,6 +482,8 @@ export const esMX = {
           "Elige el recubrimiento o el área natural del cuerpo y de los gavilanes del plumín.",
         offering:
           "Elige un recubrimiento disponible para este modelo de plumín.",
+        proprietaryMountMaker:
+          "Un alojamiento propietario solo es compatible con los plumines de su propio fabricante. Quítalo o cambia el fabricante de este plumín para que coincida.",
       },
     },
     site: {

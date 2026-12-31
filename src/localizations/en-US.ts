@@ -171,6 +171,8 @@ export const enUS = {
       alreadyInstalled: "This nib is already installed on another pen.",
       unavailableNib: "Choose an available nib that you currently own.",
       sectionRequired: "Choose a section offered by this fountain pen.",
+      proprietaryMountMaker:
+        "A section uses another maker's proprietary housing. Choose a standard housing, or change this pen's maker to match.",
       options: {
         length: {
           short: "Short only",
@@ -486,6 +488,8 @@ export const enUS = {
         full: "Full plating requires one coating metal.",
         zones: "Choose the coating or natural area for the nib body and tines.",
         offering: "Choose plating offered by this nib model.",
+        proprietaryMountMaker:
+          "A proprietary housing only fits its own maker's nibs. Remove it, or change this nib's maker to match.",
       },
     },
     site: {
