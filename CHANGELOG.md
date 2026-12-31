@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.77.0
+
+_Published 2026-12-31._
+
+### Minor Changes
+
+- 5d07f22: Add localizations for proprietary housing maker mismatch errors on nib and fountain pen forms.
+
 ## 0.76.0
 
 _Published 2026-12-31._
