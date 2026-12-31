@@ -162,6 +162,7 @@ export type CompleteLocalizationResource = Readonly<{
       alreadyInstalled: string;
       unavailableNib: string;
       sectionRequired: string;
+      proprietaryMountMaker: string;
       options: {
         length: {
           short: string;
@@ -460,6 +461,7 @@ export type CompleteLocalizationResource = Readonly<{
         full: string;
         zones: string;
         offering: string;
+        proprietaryMountMaker: string;
       };
     };
     site: {
