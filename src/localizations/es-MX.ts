@@ -77,6 +77,21 @@ export const esMX = {
         "Los enlaces de las imágenes vencen el {time}. Vuelve a solicitar esta página para obtener enlaces nuevos.",
       filesOnWebsite:
         "Descarga estos archivos desde esta página del sitio web.",
+      llms: {
+        summary:
+          "Pocket Trash es un catálogo público de objetos de uso diario (EDC), plumas y tintas, con fabricantes, materiales, colecciones y recursos compartidos.",
+        markdownHelp:
+          "Cada página pública tiene una versión en Markdown en la misma dirección. Envía `Accept: text/markdown` o agrega `.md` a la ruta, por ejemplo `/products.md`. La página de inicio es `/index.md`. Los perfiles, `/users/<name>`, no tienen dirección `.md`.",
+        pages: "Páginas",
+        api: "API",
+        apiReference: "Referencia de la API de usuario",
+        openApi: "Documento OpenAPI",
+      },
+      makerMap: {
+        description: "Fabricantes con una ubicación pública.",
+        view: "Esta lista muestra los fabricantes dentro de la vista compartida del mapa en {latitude}, {longitude}, zoom {zoom}.",
+        emptyView: "No hay fabricantes dentro de esta vista del mapa.",
+      },
     },
     fountainPen: {
       productType: "Plumas fuente",
@@ -1492,6 +1507,7 @@ export const esMX = {
       },
     },
     collections: {
+      itemsHeading: "Artículos de colección",
       itemDetails: {
         title: "Detalles del artículo",
         materialsAndFinish: "Materiales y acabado: {name}",

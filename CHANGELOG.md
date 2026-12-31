@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.75.0
+
+_Published 2026-12-31._
+
+### Minor Changes
+
+- 2e511f3: Add localizations for the agent Markdown `llms` pages, the maker map Markdown view, and the collection items heading.
+
 ## 0.74.4
 
 _Published 2026-12-31._

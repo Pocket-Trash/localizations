@@ -92,6 +92,19 @@ export type CompleteLocalizationResource = Readonly<{
       imageOriginal: string;
       imageLinksExpire: string;
       filesOnWebsite: string;
+      llms: {
+        summary: string;
+        markdownHelp: string;
+        pages: string;
+        api: string;
+        apiReference: string;
+        openApi: string;
+      };
+      makerMap: {
+        description: string;
+        view: string;
+        emptyView: string;
+      };
     };
     fountainPen: {
       productType: string;
@@ -1340,6 +1353,7 @@ export type CompleteLocalizationResource = Readonly<{
       };
     };
     collections: {
+      itemsHeading: string;
       itemDetails: {
         title: string;
         materialsAndFinish: string;
