@@ -2569,7 +2569,7 @@ export const enUS = {
       dark: "Dark",
       dimensionUnits: "Dimension units",
       dimensions: "Dimensions",
-      displayCurrency: "Display currency",
+      displayCurrency: "Default currency for new prices",
       displayPreferences: "Display preferences for the archive.",
       displayPreferencesMachinedPens: "Display preferences for Pocket Trash.",
       grams: "Grams",

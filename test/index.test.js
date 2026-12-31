@@ -1141,3 +1141,14 @@ test("component privacy copy includes Pens by describing the parent item", () =>
     "Este componente instalado usa la privacidad del artículo en el que está instalado.",
   );
 });
+
+test("currency dropdown label says it sets the default for new prices", () => {
+  assert.equal(
+    translations["en-US"]["web.settings.displayCurrency"],
+    "Default currency for new prices",
+  );
+  assert.equal(
+    translations["es-MX"]["web.settings.displayCurrency"],
+    "Moneda predeterminada para nuevos precios",
+  );
+});
