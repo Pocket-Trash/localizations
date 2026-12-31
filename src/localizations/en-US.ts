@@ -445,6 +445,7 @@ export const enUS = {
       defaultHousingMaterial: "Default housing material",
       feedAndHousing: "Feed and housing",
       feedMaterial: "Feed material",
+      feedNotes: "Feed notes",
       housingMaterial: "Housing material",
       baseMaterialHelp:
         "The base material defines this nib model. Plating is recorded separately.",
@@ -468,6 +469,10 @@ export const enUS = {
         partial: "Partial",
         twoTone: "Two-tone",
         reverseTwoTone: "Reverse two-tone",
+      },
+      mountKind: {
+        standard: "Standard housings",
+        proprietary: "Proprietary housings",
       },
       componentMaterials: {
         plastic: "Plastic",
@@ -1732,6 +1737,21 @@ export const enUS = {
         offerings: "Refill offerings",
         requiresTip: "Requires {tip}",
       },
+    },
+    serviceHistory: {
+      title: "Service history",
+      ownerOnly: "Only you can see your pen's service history.",
+      empty: "No service recorded yet.",
+      add: "Add service entry",
+      servicedOn: "Date",
+      description: "Work done",
+      descriptionHelp: "For example, resacked with a silicone sac.",
+      servicedBy: "Done by (optional)",
+      byline: "By {name}",
+      deleteConfirm: "Delete the {date} service entry?",
+      added: "Service entry added.",
+      updated: "Service entry saved.",
+      deleted: "Service entry deleted.",
     },
     currency: {
       aud: "$ AUD",

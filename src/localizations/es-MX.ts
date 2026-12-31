@@ -435,6 +435,7 @@ export const esMX = {
       defaultHousingMaterial: "Material predeterminado del alojamiento",
       feedAndHousing: "Alimentador y alojamiento",
       feedMaterial: "Material del alimentador",
+      feedNotes: "Notas del alimentador",
       housingMaterial: "Material del alojamiento",
       baseMaterialHelp:
         "El material base define este modelo de plumín. El recubrimiento se registra por separado.",
@@ -458,6 +459,10 @@ export const esMX = {
         partial: "Parcial",
         twoTone: "Bicolor",
         reverseTwoTone: "Bicolor inverso",
+      },
+      mountKind: {
+        standard: "Alojamientos estándar",
+        proprietary: "Alojamientos propietarios",
       },
       componentMaterials: {
         plastic: "Plástico",
@@ -1770,6 +1775,21 @@ export const esMX = {
         offerings: "Ofertas de repuesto",
         requiresTip: "Requiere {tip}",
       },
+    },
+    serviceHistory: {
+      title: "Historial de servicio",
+      ownerOnly: "Solo tú puedes ver el historial de servicio de tu pluma.",
+      empty: "Aún no hay servicios registrados.",
+      add: "Agregar entrada de servicio",
+      servicedOn: "Fecha",
+      description: "Trabajo realizado",
+      descriptionHelp: "Por ejemplo, se cambió el saco por uno de silicona.",
+      servicedBy: "Realizado por (opcional)",
+      byline: "Por {name}",
+      deleteConfirm: "¿Eliminar la entrada de servicio del {date}?",
+      added: "Entrada de servicio agregada.",
+      updated: "Entrada de servicio guardada.",
+      deleted: "Entrada de servicio eliminada.",
     },
     currency: {
       aud: "",

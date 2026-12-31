@@ -423,6 +423,7 @@ export type CompleteLocalizationResource = Readonly<{
       defaultHousingMaterial: string;
       feedAndHousing: string;
       feedMaterial: string;
+      feedNotes: string;
       housingMaterial: string;
       baseMaterialHelp: string;
       widthHelp: string;
@@ -447,6 +448,10 @@ export type CompleteLocalizationResource = Readonly<{
         plastic: string;
         ebonite: string;
         metal: string;
+      };
+      mountKind: {
+        standard: string;
+        proprietary: string;
       };
       validation: {
         baseMaterial: string;
@@ -1593,6 +1598,21 @@ export type CompleteLocalizationResource = Readonly<{
         offerings: string;
         requiresTip: string;
       };
+    };
+    serviceHistory: {
+      title: string;
+      ownerOnly: string;
+      empty: string;
+      add: string;
+      servicedOn: string;
+      description: string;
+      descriptionHelp: string;
+      servicedBy: string;
+      byline: string;
+      deleteConfirm: string;
+      added: string;
+      updated: string;
+      deleted: string;
     };
     currency: {
       aud: string;
