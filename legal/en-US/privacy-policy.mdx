@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
-effectiveDate: 2026-10-01
-version: 1.1
+effectiveDate: 2027-01-01
+version: 1.2
 ---
 
 Pocket Trash is a personal, independently operated, non-commercial hobby project based in Ontario, Canada. This voluntary Privacy Policy explains how Pocket Trash ("we," "us," or "our") collects, uses, discloses, retains, and deletes personal information when you use the Pocket Trash website and related services (the "Service").
@@ -38,7 +38,7 @@ We collect technical and activity information needed to operate and protect the 
 
 The Service uses authentication cookies required to keep you signed in. It may store your theme, language, and pen preferences in browser storage.
 
-The Service does not currently use advertising or behavioural analytics.
+The Service does not use advertising or behavioural analytics. When the Service sends a visitor from an old or moved address to its current one, it counts that redirect so we know when the old address can be retired. Each count records the address that was visited, the browser's user agent, and the time. It does not include your IP address, cookies, or account identifier, and it is not linked to you or to your other activity.
 
 ## How we use information
 
@@ -70,6 +70,7 @@ We disclose information to these service providers so they can process it for us
 - **Neon:** database hosting;
 - **Bunny:** file storage and content delivery;
 - **Axiom:** application logging and diagnostics;
+- **PostHog:** counts of visits to redirected addresses, recording the address, browser user agent, and time, with no IP address or cookies;
 - **Vercel:** web hosting and delivery;
 - **Cloudflare:** network, security, and delivery services; and
 - **Railway:** application hosting and related infrastructure.
@@ -87,7 +88,7 @@ We do not sell personal information or share it for cross-context behavioural ad
 
 Pocket Trash and its service providers process personal information outside Canada. Foreign laws may allow courts, law enforcement, or national-security authorities to access information in those locations.
 
-Current infrastructure includes Neon in AWS US East; Bunny origin replication in Singapore, Los Angeles, and Stockholm; Axiom in AWS US East; Cloudflare global processing; Vercel global edge processing; and Railway in US East. Clerk manages its own processing locations.
+Current infrastructure includes Neon in AWS US East; Bunny origin replication in Singapore, Los Angeles, and Stockholm; Axiom in AWS US East; PostHog in the United States; Cloudflare global processing; Vercel global edge processing; and Railway in US East. Clerk manages its own processing locations.
 
 ## Retention
 
@@ -101,8 +102,9 @@ The approved retention limits for copies outside active application storage are:
 - Bunny CDN cache: removed through exact purge, with a 30-day automatic ceiling;
 - Bunny request logs: 3 days with IP anonymization;
 - Axiom events already emitted: 30 days;
+- PostHog redirect counts: 1 year on the current plan;
 - Cloudflare logs and traces: no more than 7 days;
-- Vercel runtime logs: 1 hour on the current plan;
+- Vercel runtime logs: 1 day on the current plan;
 - Clerk application logs: 30 days; and
 - Clerk deletion processing: up to 3 days.
 
