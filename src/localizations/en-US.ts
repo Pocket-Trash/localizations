@@ -1235,6 +1235,8 @@ export const enUS = {
         unauthorized: "You do not have permission to moderate this content.",
         approvedProductWriteBlocked:
           "Only authorized product staff can directly change an approved product. Suggest changes for review.",
+        moderationOff:
+          "Collection moderation is off. A system administrator must turn it on before you can make this decision.",
         approveAction: "Approve",
         declineAction: "Decline",
         openDecline: "Decline…",
@@ -1912,6 +1914,21 @@ export const enUS = {
         collectionUnapproved: "Collection unapproved.",
         itemUnapproved: "Item unapproved.",
         approvalRestored: "Approval restored.",
+        rollout: {
+          title: "Collection moderation",
+          switchLabel: "Moderate new collections and items",
+          help: "When on, new collections and items are approved automatically and wait in Auto-approved for review, except items from users who require approval. Moderators can also decline, unapprove, and restore collections. When off, new items wait for approval as before, and existing decisions stay as they are.",
+          statusOn: "Collection moderation is on.",
+          statusOff:
+            "Collection moderation is off. New items wait for approval, and collection decisions are unavailable.",
+          turnedOn: "Collection moderation is now on.",
+          turnedOff: "Collection moderation is now off.",
+          conflict:
+            "Another administrator changed this setting. Review its current value before trying again.",
+          saveFailed: "We couldn't change collection moderation. Try again.",
+          unauthorized:
+            "Only system administrators can change collection moderation.",
+        },
       },
     },
     pens: {

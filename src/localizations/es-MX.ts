@@ -1256,6 +1256,8 @@ export const esMX = {
         unauthorized: "No tienes permiso para moderar este contenido.",
         approvedProductWriteBlocked:
           "Solo el personal autorizado para administrar productos puede cambiar directamente un producto aprobado. Sugiere cambios para su revisión.",
+        moderationOff:
+          "La moderación de colecciones está desactivada. Un administrador del sistema debe activarla antes de que puedas tomar esta decisión.",
         approveAction: "Aprobar",
         declineAction: "Rechazar",
         openDecline: "Rechazar…",
@@ -1951,6 +1953,22 @@ export const esMX = {
         collectionUnapproved: "Se retiró la aprobación de la colección.",
         itemUnapproved: "Se retiró la aprobación del artículo.",
         approvalRestored: "Aprobación restaurada.",
+        rollout: {
+          title: "Moderación de colecciones",
+          switchLabel: "Moderar nuevas colecciones y artículos",
+          help: "Cuando está activada, las nuevas colecciones y artículos se aprueban automáticamente y esperan revisión en Aprobados automáticamente, excepto los artículos de usuarios que requieren aprobación. Los moderadores también pueden rechazar, retirar la aprobación y restaurar colecciones. Cuando está desactivada, los nuevos artículos esperan aprobación como antes y las decisiones existentes se mantienen.",
+          statusOn: "La moderación de colecciones está activada.",
+          statusOff:
+            "La moderación de colecciones está desactivada. Los nuevos artículos esperan aprobación y las decisiones sobre colecciones no están disponibles.",
+          turnedOn: "La moderación de colecciones ahora está activada.",
+          turnedOff: "La moderación de colecciones ahora está desactivada.",
+          conflict:
+            "Otro administrador cambió esta configuración. Revisa su valor actual antes de intentarlo de nuevo.",
+          saveFailed:
+            "No se pudo cambiar la moderación de colecciones. Inténtalo de nuevo.",
+          unauthorized:
+            "Solo los administradores del sistema pueden cambiar la moderación de colecciones.",
+        },
       },
     },
     pens: {
