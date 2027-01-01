@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.77.2
+
+_Published 2027-01-01._
+
+### Patch Changes
+
+- 7932001: Add missing accents to es-MX strings.
+
 ## 0.77.1
 
 _Published 2026-12-31._
