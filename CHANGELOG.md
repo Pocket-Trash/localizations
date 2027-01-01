@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.77.3
+
+_Published 2027-01-01._
+
+### Patch Changes
+
+- 97e69f1: Fix `localization:sync` so it writes double-quoted, escaped strings, formats with Biome, and skips en-US-only blocks such as `discord`.
+
 ## 0.77.2
 
 _Published 2027-01-01._
