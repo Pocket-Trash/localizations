@@ -4,6 +4,8 @@ import vm from "node:vm";
 
 const root = process.cwd();
 const sourceLocale = "en-US";
+// en-US-only top-level blocks that other locales never get.
+const sourceOnlyBlocks = ["discord"];
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [, , command, locale] = process.argv;
@@ -31,9 +33,7 @@ export function createLocalization(locale, options = {}) {
     throw new Error(`${filePath} already exists`);
   }
 
-  const source = readLocalization(
-    path.join(paths.localizationsDir, `${sourceLocale}.ts`),
-  );
+  const source = readSource(paths);
   writeLocalization(filePath, locale, blankValues(source));
   wireLocale(paths.indexPath, locale);
 }
@@ -41,9 +41,7 @@ export function createLocalization(locale, options = {}) {
 export function syncLocalizations(options = {}) {
   const cwd = options.cwd ?? root;
   const paths = getPaths(cwd);
-  const source = readLocalization(
-    path.join(paths.localizationsDir, `${sourceLocale}.ts`),
-  );
+  const source = readSource(paths);
 
   for (const entry of fs.readdirSync(paths.localizationsDir)) {
     if (!entry.endsWith(".ts") || entry === `${sourceLocale}.ts`) continue;
@@ -66,6 +64,14 @@ function usage() {
   throw new Error(
     "Usage: pnpm localization:create <locale> or pnpm localization:sync",
   );
+}
+
+function readSource(paths) {
+  const source = readLocalization(
+    path.join(paths.localizationsDir, `${sourceLocale}.ts`),
+  );
+  for (const block of sourceOnlyBlocks) delete source[block];
+  return source;
 }
 
 function readLocalization(filePath) {
@@ -91,13 +97,17 @@ function extractObjectLiteral(source) {
     const char = source[index];
 
     if (quote) {
-      escaped = char === "\\" && !escaped;
-      if (char === quote && !escaped) quote = "";
-      if (char !== "\\") escaped = false;
+      if (escaped) {
+        escaped = false;
+      } else if (char === "\\") {
+        escaped = true;
+      } else if (char === quote) {
+        quote = "";
+      }
       continue;
     }
 
-    if (char === '"' || char === "'") {
+    if (char === '"' || char === "'" || char === "`") {
       quote = char;
       continue;
     }
@@ -143,7 +153,7 @@ function mapLeaves(value, visit) {
 function writeLocalization(filePath, locale, resource) {
   fs.writeFileSync(
     filePath,
-    `import type { LocalizationResource } from '../types/localization.js';
+    `import type { LocalizationResource } from "../types/localization.js";
 
 /**
  * ${locale} translations for Pocket Trash.
@@ -160,7 +170,7 @@ export const ${localeVariable(locale)} = ${formatObject(resource)} satisfies Loc
 }
 
 function formatObject(value, level = 0) {
-  if (typeof value === "string") return `'${escapeString(value)}'`;
+  if (typeof value === "string") return JSON.stringify(value);
 
   const indent = "  ".repeat(level);
   const childIndent = "  ".repeat(level + 1);
@@ -175,13 +185,7 @@ function formatObject(value, level = 0) {
 }
 
 function safeKey(key) {
-  return /^[a-zA-Z_$][a-zA-Z0-9_$]*$/.test(key)
-    ? key
-    : `'${escapeString(key)}'`;
-}
-
-function escapeString(value) {
-  return value.replaceAll("\\", "\\\\").replaceAll("'", "\\'");
+  return /^[a-zA-Z_$][a-zA-Z0-9_$]*$/.test(key) ? key : JSON.stringify(key);
 }
 
 function localeVariable(locale) {
