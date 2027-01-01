@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.79.1
+
+_Published 2027-01-01._
+
+### Patch Changes
+
+- 5625725: Tests remove the temp folders they create.
+
 ## 0.79.0
 
 _Published 2027-01-01._
