@@ -47,7 +47,7 @@
     "format": "biome format --write .",
     "lint": "biome ci .",
     "localization:create": "node scripts/localizations.mjs create",
-    "localization:sync": "node scripts/localizations.mjs sync",
+    "localization:sync": "node scripts/localizations.mjs sync && biome format --write src/localizations",
     "prepack": "pnpm run build",
     "prepare": "husky",
     "release": "gh workflow run publish.yml --repo Pocket-Trash/localizations --ref main",

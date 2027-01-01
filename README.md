@@ -197,7 +197,7 @@ pnpm localization:create nl-BE
 That command:
 
 1. Creates `src/localizations/nl-BE.ts`.
-2. Copies the nested `en-US` shape with every value set to `''`.
+2. Copies the nested `en-US` shape with every value set to `""`.
 3. Adds the locale to `SupportedLocale`, `SUPPORTED_LOCALES`, `localizations`,
    and `translations`.
 

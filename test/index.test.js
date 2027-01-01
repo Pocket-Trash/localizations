@@ -1102,7 +1102,7 @@ test("scaffolds and syncs locale files from en-US", () => {
   );
 
   assert.match(scaffold, /export const nlBE =/);
-  assert.match(scaffold, /save: '',/);
+  assert.match(scaffold, /save: "",/);
   assert.match(wiredIndex, /'nl-BE'/);
   assert.match(
     wiredIndex,
@@ -1127,8 +1127,51 @@ test("scaffolds and syncs locale files from en-US", () => {
 
   assert.match(
     fs.readFileSync(nlBEPath, "utf8"),
-    /buttons: \{\n {4}action: \{\n {6}save: '',/,
+    /buttons: \{\n {4}action: \{\n {6}save: "",/,
   );
+});
+
+test("sync keeps multi-line, quoted, and backtick strings parseable", () => {
+  const fixture = fs.mkdtempSync(path.join(os.tmpdir(), "localizations-"));
+  const dir = path.join(fixture, "src/localizations");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(
+    path.join(dir, "en-US.ts"),
+    `export const enUS = {
+  discord: { title: "Discord" },
+  notice: {
+    message: "Line one.\\n\\nLine two.",
+    quoted: 'Say "hi"',
+    added: "New",
+  },
+};
+`,
+  );
+  const esMXPath = path.join(dir, "es-MX.ts");
+  fs.writeFileSync(
+    esMXPath,
+    `export const esMX = {
+  notice: {
+    message: "Línea uno.\\n\\nLínea dos.",
+    quoted: 'Di "hola"',
+    template: \`Cierra }\`,
+  },
+};
+`,
+  );
+
+  syncLocalizations({ cwd: fixture });
+
+  const synced = fs.readFileSync(esMXPath, "utf8");
+  assert.ok(synced.includes('message: "Línea uno.\\n\\nLínea dos."'));
+  assert.ok(synced.includes('quoted: "Di \\"hola\\""'));
+  assert.ok(synced.includes('added: ""'));
+  assert.ok(synced.includes('template: "Cierra }"'));
+  assert.ok(!synced.includes("discord"));
+
+  syncLocalizations({ cwd: fixture });
+
+  assert.equal(fs.readFileSync(esMXPath, "utf8"), synced);
 });
 
 test("component privacy copy includes Pens by describing the parent item", () => {
