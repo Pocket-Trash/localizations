@@ -1003,6 +1003,20 @@ export const esMX = {
         unban: "Desbloquear usuario",
         updated: "Se actualizó el acceso del usuario.",
         updateReason: "Actualizar motivo",
+        itemApproval: {
+          label: "Requerir aprobación para nuevos artículos de colección",
+          help: "Los nuevos artículos esperarán aprobación. Las nuevas colecciones seguirán aprobándose automáticamente. Los artículos existentes conservan su estado actual.",
+          disabledHelp:
+            "Los artículos futuros se aprobarán automáticamente. Los artículos que ya esperan aprobación conservan su estado actual.",
+          save: "Guardar configuración",
+          saved: "Se guardó la configuración de aprobación de artículos.",
+          saveFailed:
+            "No se pudo guardar la configuración de aprobación de artículos. Inténtalo de nuevo.",
+          conflict:
+            "Esta configuración cambió mientras la editabas. Revisa su valor actual antes de guardar.",
+          unauthorized:
+            "Solo los administradores y administradores del sistema pueden cambiar esta configuración de aprobación de artículos.",
+        },
       },
       hub: {
         catalogImageTrash: "Papelera de imágenes del catálogo",
@@ -1062,6 +1076,68 @@ export const esMX = {
       },
       trash: {
         title: "Papelera",
+      },
+      collectionReview: {
+        title: "Revisión de colecciones",
+        description:
+          "Revisa nuevas colecciones y artículos y administra las decisiones de aprobación.",
+        tabs: {
+          autoApproved: "Aprobados automáticamente",
+          needsApproval: "Necesitan aprobación",
+          existingPending: "Pendientes existentes",
+          unapproved: "Aprobación denegada o retirada",
+        },
+        existingPendingHelp:
+          "Los artículos que esperaban aprobación antes del lanzamiento siguen ocultos mientras se revisan.",
+        searchPlaceholder: "Buscar por colección, artículo o creador",
+        typeFilter: "Tipo de contenido",
+        allTypes: "Todos los tipos",
+        creatorFilter: "Creador",
+        ageFilter: "Antigüedad",
+        oldestFirst: "Más antiguos primero",
+        newestFirst: "Más recientes primero",
+        empty: "No hay entradas en esta lista de revisión.",
+        emptyFiltered: "Ninguna entrada coincide con estos filtros.",
+        loading: "Cargando entradas para revisión…",
+        loadFailed:
+          "No se pudieron cargar las entradas para revisión. Inténtalo de nuevo.",
+        review: "Revisar",
+        markReviewed: "Marcar como revisado",
+        markedReviewed:
+          "Marcado como revisado. La aprobación y la visibilidad no cambian.",
+        markReviewedFailed:
+          "No se pudo marcar esta entrada como revisada. Inténtalo de nuevo.",
+        privateCollection: "Colección privada",
+        publicCollection: "Colección pública",
+        createdBy: "Creado por {name}",
+        createdAt: "Creado el {date}",
+        reviewedAt: "Revisado el {date}",
+        paginationLabel: "Páginas de revisión de colecciones",
+        nextPage: "Página siguiente",
+        previousPage: "Página anterior",
+        lookupPlaceholder:
+          "Busca una colección o artículo, incluidas las entradas ya revisadas.",
+        lookupUnavailable: "Esta colección o artículo ya no está disponible.",
+      },
+      productReview: {
+        title: "Revisión de productos",
+        description:
+          "Revisa los productos del catálogo pendientes de aprobación.",
+        empty: "No hay productos pendientes de aprobación.",
+        loading: "Cargando productos para revisión…",
+        loadFailed:
+          "No se pudieron cargar los productos para revisión. Inténtalo de nuevo.",
+        searchPlaceholder: "Buscar por producto o creador",
+      },
+      productChanges: {
+        title: "Cambios en productos",
+        description:
+          "Revisa los cambios y las fotos sugeridos para los productos del catálogo.",
+        empty: "No hay sugerencias pendientes de revisión.",
+        loading: "Cargando sugerencias de productos…",
+        loadFailed:
+          "No se pudieron cargar las sugerencias de productos. Inténtalo de nuevo.",
+        searchPlaceholder: "Buscar por producto o remitente",
       },
     },
     archive: {
@@ -1127,6 +1203,12 @@ export const esMX = {
           approve: "Aprobar artículo de la colección",
           reject: "Rechazar artículo de la colección",
           title: "Aprobación del artículo de la colección",
+          decline: "Rechazar artículo",
+          unapprove: "Retirar aprobación del artículo",
+          unapproveReasonLabel:
+            "Motivo para retirar la aprobación del artículo",
+          unapproveHelp:
+            "Esto oculta el artículo a otros usuarios. Su configuración de privacidad no cambia.",
         },
         ownerReasonHelp: "El propietario verá este motivo en su notificación.",
         ownerReasonLabel: "Motivo para el propietario",
@@ -1138,8 +1220,49 @@ export const esMX = {
           approved: "Aprobado",
           pending: "Pendiente de revisión",
           rejected: "Rechazado",
+          unapproved: "Aprobación denegada o retirada",
+          awaitingApproval: "Pendiente de aprobación",
+          approvalRequired: "Requiere aprobación",
         },
         title: "Aprobación del producto",
+        approvalStatus: "Estado de aprobación",
+        approvedSwitch: "Aprobado",
+        decline: "Rechazar producto",
+        unapprove: "Retirar aprobación del producto",
+        restore: "Restaurar aprobación",
+        unapproveReasonLabel: "Motivo para retirar la aprobación del producto",
+        declineReasonLabel: "Motivo del rechazo (opcional)",
+        declineReasonHelp:
+          "El propietario verá esta explicación si la proporcionas.",
+        unapproveReasonHelp: "El propietario verá este motivo.",
+        reasonRequired: "Escribe un motivo antes de ocultar este contenido.",
+        reasonTooLong: "Escribe {maxLength} caracteres o menos.",
+        internalNoteLabel: "Nota interna",
+        internalNoteHelp: "Solo el personal autorizado puede ver esta nota.",
+        internalNotePlaceholder: "Agrega una nota privada para el personal",
+        productImpactWarning:
+          "Ocultar este producto también puede ocultar artículos de colecciones vinculados a él.",
+        privacyHelp: "La aprobación no cambia la configuración de privacidad.",
+        reviewTitle: "Revisar {name}",
+        selfApproveHelp:
+          "Tu artículo está pendiente de revisión. Puedes aprobarlo tú mismo. La privacidad de la colección y del artículo sigue aplicándose.",
+        selfRestoreHelp:
+          "Otro moderador retiró la aprobación de tu artículo. Puedes restaurarla sin cambiar su configuración de privacidad ni la visibilidad de la colección.",
+        conflict:
+          "Este contenido cambió mientras lo revisabas. Revisa su estado más reciente antes de guardar. Se conservó tu borrador.",
+        reviewLatest: "Revisar la versión más reciente",
+        saveFailed: "No se pudo guardar esta decisión. Inténtalo de nuevo.",
+        updated: "Aprobación actualizada.",
+        unauthorized: "No tienes permiso para moderar este contenido.",
+        approvedProductWriteBlocked:
+          "Solo el personal autorizado para administrar productos puede cambiar directamente un producto aprobado. Sugiere cambios para su revisión.",
+        approveAction: "Aprobar",
+        declineAction: "Rechazar",
+        openDecline: "Rechazar…",
+        declineTitle: "¿Rechazar {name}?",
+        currentUser: "Tú",
+        switchOn: "Activado",
+        switchOff: "Desactivado",
       },
       collectionsWithProduct: "Colecciones con este producto",
       colorEffect: {
@@ -1290,6 +1413,103 @@ export const esMX = {
         editPending: "Editar tu producto pendiente",
         useProduct: "Usar este producto",
         useProductLabel: "Usar {name}",
+      },
+      actionsLabel: "Acciones del producto",
+      visibilityLabel: "Visibilidad",
+      approvedCreatorNotice:
+        "Tú agregaste este producto. Sugiere cambios o fotos para que el personal los revise.",
+      createdApproved:
+        "Tu producto se guardó y se aprobó. Su configuración de privacidad sigue aplicándose.",
+      createdPending: "Tu producto se guardó y está pendiente de aprobación.",
+      suggestions: {
+        action: "Sugerir cambios",
+        title: "Sugerir cambios a {name}",
+        description:
+          "Sugiere cambios o fotos para que el personal los revise. El producto publicado no cambia hasta que se apruebe la sugerencia.",
+        photos: "Fotos sugeridas",
+        privateDraft: "Borrador privado",
+        photoPrivacyHelp:
+          "Solo tú y los revisores autorizados pueden ver las fotos del borrador.",
+        detailsLabel: "Detalles y enlaces a fuentes",
+        detailsPlaceholder:
+          "Explica tus cambios sugeridos e incluye enlaces a tus fuentes.",
+        submit: "Enviar sugerencia",
+        submitting: "Enviando sugerencia…",
+        submitted: "Tu sugerencia se envió para revisión.",
+        submitFailed:
+          "No se pudo enviar tu sugerencia. Se conservó tu borrador. Inténtalo de nuevo.",
+        existingOpen:
+          "Ya tienes una sugerencia abierta para este producto. Edítala en lugar de enviar otra.",
+        revise: "Editar sugerencia",
+        saveRevision: "Guardar cambios en la sugerencia",
+        revisionSaved: "Sugerencia actualizada.",
+        uploadFailed:
+          "No se pudo subir una foto del borrador. Inténtalo de nuevo antes de enviar la sugerencia.",
+        uploadExpired:
+          "Esta carga del borrador venció. Vuelve a subir la foto antes de enviar la sugerencia.",
+        draftPhotoAlt: "Foto sugerida para {name}",
+        removePhoto: "Quitar foto sugerida {number}",
+        retentionHelp:
+          "Esta sugerencia permanece abierta hasta que se revise. Después de aprobarla o rechazarla, estará disponible durante 60 días. Los cambios aplicados permanecen en el registro de auditoría según su política de retención habitual.",
+        status: {
+          pending: "Pendiente de revisión",
+          approved: "Aprobada",
+          declined: "Rechazada",
+        },
+        reviewTitle: "Revisar cambios a {name}",
+        reviewNameTitle: "Revisar nombre del producto",
+        proposedName: "Nombre propuesto",
+        renameHelp:
+          "La dirección web del producto no cambia. Los enlaces existentes seguirán funcionando.",
+        field: "Campo",
+        original: "Original",
+        current: "Actual",
+        proposed: "Propuesto",
+        noValue: "Sin valor",
+        proposedRemoval: "Eliminar valor",
+        submittedBy: "Enviado por {name}",
+        submittedAt: "Enviado el {date}",
+        reviewerReasonLabel: "Motivo para el remitente (opcional)",
+        reviewerReasonHelp:
+          "El remitente verá este motivo si lo proporcionas. Las notas internas del personal permanecen privadas.",
+        apply: "Aplicar cambios",
+        applyRename: "Aplicar cambio de nombre",
+        decline: "Rechazar sugerencia",
+        confirmApply: "Confirmar y aplicar cambios",
+        applied: "Cambios sugeridos aplicados.",
+        declined: "Sugerencia rechazada.",
+        applyFailed:
+          "No se pudo aplicar esta sugerencia. El producto y la sugerencia no cambiaron. Inténtalo de nuevo.",
+        declineFailed:
+          "No se pudo rechazar esta sugerencia. Inténtalo de nuevo.",
+        stale:
+          "El producto cambió después de que se envió la sugerencia. Revisa la versión más reciente y elige qué valor conservar.",
+        fieldStale:
+          "{field} cambió después de que se envió la sugerencia. Revisa la versión más reciente y elige qué valor conservar.",
+        reviewLatest: "Revisar la versión más reciente",
+        resolveConflict: "Resolver el conflicto",
+        resolveHelp:
+          "Después de abrir la versión más reciente, elige un valor para cada conflicto.",
+        keepCurrent: "Conservar {value}",
+        useProposed: "Usar {value}",
+        keepCurrentEmpty: "Conservar el valor vacío actual",
+        useProposedRemoval: "Eliminar este valor",
+        unchangedFieldsHelp:
+          "Todos los demás campos conservan sus valores actuales.",
+        conflictsRequired:
+          "Elige un valor para cada conflicto antes de aplicar los cambios.",
+        changedAgain:
+          "El producto volvió a cambiar. Revisa la versión más reciente antes de confirmar.",
+        productUnavailable:
+          "Este producto ya no está disponible para cambios. Aún puedes rechazar la sugerencia.",
+        referenceUnavailable:
+          "Un producto o valor relacionado que seleccionaste ya no está disponible. Revisa tus elecciones.",
+        unauthorized: "No tienes permiso para revisar esta sugerencia.",
+        alreadyResolved: "Esta sugerencia ya se revisó.",
+        detailsTooLong: "Escribe {maxLength} caracteres o menos.",
+        invalidSourceUrl: "Escribe una URL de origen válida.",
+        noChanges:
+          "Cambia al menos un campo o agrega una foto antes de enviar la sugerencia.",
       },
     },
     slider: {
@@ -1562,6 +1782,44 @@ export const esMX = {
         moveSummary: "Mover {count} artículos a {destination}.",
         noDestination: "Crea otra colección antes de mover artículos.",
         open: "Eliminar o archivar",
+        action: "Eliminar colección permanentemente",
+        title: "¿Eliminar {name} permanentemente?",
+        collectionReasonLabel: "Motivo para eliminar la colección",
+        itemReasonLabel: "Motivo para eliminar el artículo",
+        reasonRequired:
+          "Escribe un motivo para eliminar este contenido permanentemente.",
+        descriptionZero:
+          "Esto elimina permanentemente la colección vacía. No se puede deshacer.",
+        descriptionOne:
+          "Esto elimina permanentemente la colección y su único artículo, aunque esté oculto. No se puede deshacer.",
+        descriptionMany:
+          "Esto elimina permanentemente la colección y sus {count} artículos, incluidos los que no son visibles públicamente. No se puede deshacer.",
+        confirmationZero:
+          "Entiendo que esta colección vacía se eliminará permanentemente.",
+        confirmationOne:
+          "Entiendo que la colección y su único artículo se eliminarán permanentemente.",
+        confirmationMany:
+          "Entiendo que la colección y sus {count} artículos se eliminarán permanentemente.",
+        submitZero: "Eliminar colección vacía",
+        submitOne: "Eliminar colección y 1 artículo",
+        submitMany: "Eliminar colección y {count} artículos",
+        staleTitle: "Revisar la colección actualizada",
+        staleZero:
+          "{name} cambió desde que abriste este diálogo. Ahora está vacía. Revisa y confirma de nuevo.",
+        staleOne:
+          "{name} cambió desde que abriste este diálogo. Ahora contiene 1 artículo. Revisa y confirma de nuevo.",
+        staleMany:
+          "{name} cambió desde que abriste este diálogo. Ahora contiene {count} artículos. Revisa y confirma de nuevo.",
+        staleItem:
+          "Este artículo cambió desde que abriste este diálogo. Revísalo antes de confirmar su eliminación.",
+        confirmationRequired:
+          "Revisa y confirma el contenido actual de la colección antes de eliminarla.",
+        unauthorized:
+          "Solo los administradores y administradores del sistema pueden eliminar permanentemente la colección o el artículo de otro usuario.",
+        failed: "No se pudo eliminar esta colección. Inténtalo de nuevo.",
+        itemFailed: "No se pudo eliminar este artículo. Inténtalo de nuevo.",
+        deleted: "Colección eliminada permanentemente.",
+        itemDeleted: "Artículo eliminado permanentemente.",
       },
       duplicateWarning: "",
       edit: {
@@ -1654,6 +1912,45 @@ export const esMX = {
       visibility: {
         privateCallout:
           "Esta colección es privada, así que este artículo no puede hacerse público aquí.",
+      },
+      moderation: {
+        actionsLabel: "Acciones de la colección",
+        itemActionsLabel: "Acciones del artículo de la colección",
+        title: "Aprobación de la colección",
+        approve: "Aprobar colección",
+        decline: "Rechazar colección",
+        unapprove: "Retirar aprobación de la colección",
+        unapproveReasonLabel:
+          "Motivo para retirar la aprobación de la colección",
+        unapproveHelp:
+          "Esto oculta la colección y su contenido a otros usuarios. Cada artículo conserva su estado de aprobación actual.",
+        restoreHelp:
+          "Al restaurar la aprobación, solo vuelven a ser visibles los artículos que cumplen los requisitos. Cada artículo conserva su estado de aprobación y su configuración de privacidad.",
+        ownerCollectionUnapproved:
+          "Otros usuarios no pueden ver esta colección ni sus artículos. Un moderador debe restaurar la aprobación antes de que puedas mover artículos.",
+        ownerItemUnapproved:
+          "Otros usuarios no pueden ver este artículo hasta que un moderador restaure su aprobación y su configuración de privacidad lo permita.",
+        ownerItemPending:
+          "Tu artículo se guardó. Seguirá oculto a otros usuarios mientras espera aprobación.",
+        ownerCollectionApproved:
+          "Tu colección se guardó y se aprobó. Su configuración de privacidad sigue aplicándose.",
+        ownerItemApproved:
+          "Tu artículo se guardó y se aprobó. Su configuración de privacidad y la visibilidad de la colección siguen aplicándose.",
+        ownerReason: "Motivo del moderador",
+        ownerReasonValue: "Motivo del moderador: {reason}",
+        moveBlocked:
+          "Se retiró la aprobación de esta colección. No puedes sacar artículos de ella hasta que un moderador restaure la aprobación.",
+        installBlocked:
+          "Se retiró la aprobación de la colección de este artículo o de un componente vinculado. Un moderador debe restaurarla antes de la instalación.",
+        collectionHiddenWarning:
+          "Estos metadatos están guardados como públicos, pero permanecen ocultos hasta que se apruebe la colección.",
+        collectionApproved: "Colección aprobada.",
+        itemApproved: "Artículo aprobado.",
+        collectionDeclined: "Colección rechazada.",
+        itemDeclined: "Artículo rechazado.",
+        collectionUnapproved: "Se retiró la aprobación de la colección.",
+        itemUnapproved: "Se retiró la aprobación del artículo.",
+        approvalRestored: "Aprobación restaurada.",
       },
     },
     pens: {
@@ -2331,6 +2628,7 @@ export const esMX = {
           approved: {
             title: "Producto aprobado",
             message: "Tu producto {name} fue aprobado.\n\nMotivo: {reason}",
+            messageWithoutReason: "Tu producto {name} fue aprobado.",
           },
           rejected: {
             title: "Producto rechazado",
@@ -2341,12 +2639,29 @@ export const esMX = {
             message:
               "Tu producto {name} volvió a quedar pendiente de revisión.\n\nMotivo: {reason}",
           },
+          declined: {
+            title: "Producto rechazado",
+            message: "Tu producto {name} fue rechazado.",
+            messageWithReason:
+              "Tu producto {name} fue rechazado.\n\nMotivo: {reason}",
+          },
+          unapproved: {
+            title: "Aprobación del producto retirada",
+            message:
+              "Se retiró la aprobación de tu producto {name}.\n\nMotivo: {reason}",
+          },
+          restored: {
+            title: "Aprobación del producto restaurada",
+            message: "Se restauró la aprobación de tu producto {name}.",
+          },
         },
         collectionItem: {
           approved: {
             title: "Artículo de la colección aprobado",
             message:
               "Tu artículo de la colección {name} fue aprobado.\n\nMotivo: {reason}",
+            messageWithoutReason:
+              "Tu artículo de la colección {name} fue aprobado.",
           },
           rejected: {
             title: "Artículo de la colección rechazado",
@@ -2357,6 +2672,43 @@ export const esMX = {
             title: "Artículo de la colección devuelto a revisión",
             message:
               "Tu artículo de la colección {name} volvió a quedar pendiente de revisión.\n\nMotivo: {reason}",
+          },
+          declined: {
+            title: "Artículo de la colección rechazado",
+            message: "Tu artículo de la colección {name} fue rechazado.",
+            messageWithReason:
+              "Tu artículo de la colección {name} fue rechazado.\n\nMotivo: {reason}",
+          },
+          unapproved: {
+            title: "Aprobación del artículo de la colección retirada",
+            message:
+              "Se retiró la aprobación de tu artículo de la colección {name}.\n\nMotivo: {reason}",
+          },
+          restored: {
+            title: "Aprobación del artículo de la colección restaurada",
+            message:
+              "Se restauró la aprobación de tu artículo de la colección {name}.",
+          },
+        },
+        collection: {
+          approved: {
+            title: "Colección aprobada",
+            message: "Tu colección {name} fue aprobada.",
+          },
+          declined: {
+            title: "Colección rechazada",
+            message: "Tu colección {name} fue rechazada.",
+            messageWithReason:
+              "Tu colección {name} fue rechazada.\n\nMotivo: {reason}",
+          },
+          unapproved: {
+            title: "Aprobación de la colección retirada",
+            message:
+              "Se retiró la aprobación de tu colección {name}.\n\nMotivo: {reason}",
+          },
+          restored: {
+            title: "Aprobación de la colección restaurada",
+            message: "Se restauró la aprobación de tu colección {name}.",
           },
         },
       },
@@ -2385,6 +2737,18 @@ export const esMX = {
         flushReminder: {
           title: "Es hora de enjuagar {pen}",
           message: "{pen} tiene {ink} desde hace {days} días.",
+        },
+      },
+      productSuggestion: {
+        approved: {
+          title: "Sugerencia de producto aprobada",
+          message: "Tus cambios sugeridos a {name} se aplicaron.",
+        },
+        declined: {
+          title: "Sugerencia de producto rechazada",
+          message: "Tus cambios sugeridos a {name} fueron rechazados.",
+          messageWithReason:
+            "Tus cambios sugeridos a {name} fueron rechazados.\n\nMotivo: {reason}",
         },
       },
     },

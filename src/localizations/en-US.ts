@@ -987,6 +987,20 @@ export const enUS = {
         unban: "Unban user",
         updated: "User access updated.",
         updateReason: "Update reason",
+
+        itemApproval: {
+          label: "Require approval for new collection items",
+          help: "New items will wait for approval. New collections will still be approved automatically. Existing items keep their current status.",
+          disabledHelp:
+            "Future items will be approved automatically. Items already awaiting approval keep their current status.",
+          save: "Save setting",
+          saved: "Item approval setting saved.",
+          saveFailed: "We couldn't save the item approval setting. Try again.",
+          conflict:
+            "This setting changed while you were editing. Review its current value before saving.",
+          unauthorized:
+            "Only admins and system admins can change this item approval setting.",
+        },
       },
       hub: {
         catalogImageTrash: "Catalog image trash",
@@ -1044,6 +1058,64 @@ export const enUS = {
       },
       trash: {
         title: "Trash",
+      },
+
+      collectionReview: {
+        title: "Collection review",
+        description:
+          "Review new collections and items and manage approval decisions.",
+        tabs: {
+          autoApproved: "Auto-approved",
+          needsApproval: "Needs approval",
+          existingPending: "Existing pending",
+          unapproved: "Unapproved",
+        },
+        existingPendingHelp:
+          "Items awaiting approval before launch stay hidden while they are reviewed.",
+        searchPlaceholder: "Find by collection, item or creator",
+        typeFilter: "Content type",
+        allTypes: "All types",
+        creatorFilter: "Creator",
+        ageFilter: "Age",
+        oldestFirst: "Oldest first",
+        newestFirst: "Newest first",
+        empty: "No entries in this review list.",
+        emptyFiltered: "No entries match these filters.",
+        loading: "Loading review entries…",
+        loadFailed: "We couldn't load review entries. Try again.",
+        review: "Review",
+        markReviewed: "Mark reviewed",
+        markedReviewed:
+          "Marked as reviewed. Approval and visibility are unchanged.",
+        markReviewedFailed:
+          "We couldn't mark this entry as reviewed. Try again.",
+        privateCollection: "Private collection",
+        publicCollection: "Public collection",
+        createdBy: "Created by {name}",
+        createdAt: "Created {date}",
+        reviewedAt: "Reviewed {date}",
+        paginationLabel: "Collection review pages",
+        nextPage: "Next page",
+        previousPage: "Previous page",
+        lookupPlaceholder:
+          "Find a collection or item, including reviewed entries.",
+        lookupUnavailable: "This collection or item is no longer available.",
+      },
+      productReview: {
+        title: "Product review",
+        description: "Review pending catalog products.",
+        empty: "No products are awaiting approval.",
+        loading: "Loading products for review…",
+        loadFailed: "We couldn't load products for review. Try again.",
+        searchPlaceholder: "Find by product or creator",
+      },
+      productChanges: {
+        title: "Product changes",
+        description: "Review suggested edits and photos for catalog products.",
+        empty: "No suggestions are awaiting review.",
+        loading: "Loading product suggestions…",
+        loadFailed: "We couldn't load product suggestions. Try again.",
+        searchPlaceholder: "Find by product or submitter",
       },
     },
     archive: {
@@ -1108,6 +1180,12 @@ export const enUS = {
           approve: "Approve collection item",
           reject: "Reject collection item",
           title: "Collection item approval",
+
+          decline: "Decline item",
+          unapprove: "Unapprove item",
+          unapproveReasonLabel: "Reason for unapproving item",
+          unapproveHelp:
+            "This hides the item from other users. Its privacy settings stay the same.",
         },
         ownerReasonHelp: "The owner sees this reason in their notification.",
         ownerReasonLabel: "Reason for the owner",
@@ -1119,8 +1197,51 @@ export const enUS = {
           approved: "Approved",
           pending: "Pending review",
           rejected: "Rejected",
+
+          unapproved: "Unapproved",
+          awaitingApproval: "Awaiting approval",
+          approvalRequired: "Approval required",
         },
         title: "Product approval",
+
+        approvalStatus: "Approval status",
+        approvedSwitch: "Approved",
+        decline: "Decline product",
+        unapprove: "Unapprove product",
+        restore: "Restore approval",
+        unapproveReasonLabel: "Reason for unapproving product",
+        declineReasonLabel: "Reason for declining (optional)",
+        declineReasonHelp:
+          "The owner will see this explanation if you provide one.",
+        unapproveReasonHelp: "The owner will see this reason.",
+        reasonRequired: "Enter a reason before taking this content offline.",
+        reasonTooLong: "Enter {maxLength} characters or fewer.",
+        internalNoteLabel: "Internal note",
+        internalNoteHelp: "Only authorized staff can see this note.",
+        internalNotePlaceholder: "Add a private note for staff",
+        productImpactWarning:
+          "Taking this product offline can also hide collection items linked to it.",
+        privacyHelp: "Approval does not change privacy settings.",
+        reviewTitle: "Review {name}",
+        selfApproveHelp:
+          "Your item is awaiting review. You can approve it yourself. Collection and item privacy still apply.",
+        selfRestoreHelp:
+          "Another moderator unapproved your item. You can restore approval without changing its privacy settings or collection visibility.",
+        conflict:
+          "This content changed while you were reviewing it. Review the latest state before saving. Your draft has been kept.",
+        reviewLatest: "Review latest version",
+        saveFailed: "We couldn't save this decision. Try again.",
+        updated: "Approval updated.",
+        unauthorized: "You do not have permission to moderate this content.",
+        approvedProductWriteBlocked:
+          "Only authorized product staff can directly change an approved product. Suggest changes for review.",
+        approveAction: "Approve",
+        declineAction: "Decline",
+        openDecline: "Decline…",
+        declineTitle: "Decline {name}?",
+        currentUser: "You",
+        switchOn: "On",
+        switchOff: "Off",
       },
       collectionsWithProduct: "Collections with this product",
       colorEffect: {
@@ -1264,6 +1385,102 @@ export const enUS = {
         editPending: "Edit your pending product",
         useProduct: "Use this product",
         useProductLabel: "Use {name}",
+      },
+
+      actionsLabel: "Product actions",
+      visibilityLabel: "Visibility",
+      approvedCreatorNotice:
+        "You added this product. Suggest edits or photos for staff to review.",
+      createdApproved:
+        "Your product was saved and approved. Its privacy settings still apply.",
+      createdPending: "Your product was saved and is awaiting approval.",
+      suggestions: {
+        action: "Suggest changes",
+        title: "Suggest changes to {name}",
+        description:
+          "Suggest edits or photos for staff to review. The live product stays unchanged until approval.",
+        photos: "Suggested photos",
+        privateDraft: "Private draft",
+        photoPrivacyHelp:
+          "Only you and authorized reviewers can see draft photos.",
+        detailsLabel: "Details and source links",
+        detailsPlaceholder:
+          "Explain your suggested changes and include links to your sources.",
+        submit: "Submit suggestion",
+        submitting: "Submitting suggestion…",
+        submitted: "Your suggestion was submitted for review.",
+        submitFailed:
+          "We couldn't submit your suggestion. Your draft has been kept. Try again.",
+        existingOpen:
+          "You already have an open suggestion for this product. Revise it instead of submitting another.",
+        revise: "Revise suggestion",
+        saveRevision: "Save suggestion changes",
+        revisionSaved: "Suggestion updated.",
+        uploadFailed:
+          "We couldn't upload a draft photo. Try again before submitting.",
+        uploadExpired:
+          "This draft upload expired. Upload the photo again before submitting.",
+        draftPhotoAlt: "Suggested photo for {name}",
+        removePhoto: "Remove suggested photo {number}",
+        retentionHelp:
+          "This suggestion stays open until reviewed. After approval or decline, it remains available for 60 days. Applied changes remain in the audit log under its normal retention policy.",
+        status: {
+          pending: "Awaiting review",
+          approved: "Approved",
+          declined: "Declined",
+        },
+        reviewTitle: "Review changes to {name}",
+        reviewNameTitle: "Review product name",
+        proposedName: "Proposed name",
+        renameHelp:
+          "The product’s web address stays the same. Existing links will keep working.",
+        field: "Field",
+        original: "Original",
+        current: "Current",
+        proposed: "Proposed",
+        noValue: "No value",
+        proposedRemoval: "Remove value",
+        submittedBy: "Submitted by {name}",
+        submittedAt: "Submitted {date}",
+        reviewerReasonLabel: "Reason for the submitter (optional)",
+        reviewerReasonHelp:
+          "The submitter will see this reason if you provide one. Internal staff notes remain private.",
+        apply: "Apply changes",
+        applyRename: "Apply rename",
+        decline: "Decline suggestion",
+        confirmApply: "Confirm and apply changes",
+        applied: "Suggested changes applied.",
+        declined: "Suggestion declined.",
+        applyFailed:
+          "We couldn't apply this suggestion. The product and suggestion are unchanged. Try again.",
+        declineFailed: "We couldn't decline this suggestion. Try again.",
+        stale:
+          "The product changed after submission. Review the latest version and choose which value to keep.",
+        fieldStale:
+          "{field} changed after submission. Review the latest version and choose which value to keep.",
+        reviewLatest: "Review latest version",
+        resolveConflict: "Resolve the conflict",
+        resolveHelp:
+          "After opening the latest version, choose a value for each conflict.",
+        keepCurrent: "Keep {value}",
+        useProposed: "Use {value}",
+        keepCurrentEmpty: "Keep the current empty value",
+        useProposedRemoval: "Remove this value",
+        unchangedFieldsHelp: "All other fields keep their current values.",
+        conflictsRequired:
+          "Choose a value for every conflict before applying changes.",
+        changedAgain:
+          "The product changed again. Review the latest version before confirming.",
+        productUnavailable:
+          "This product is no longer available for changes. You can still decline the suggestion.",
+        referenceUnavailable:
+          "A selected product or related value is no longer available. Review your choices.",
+        unauthorized: "You do not have permission to review this suggestion.",
+        alreadyResolved: "This suggestion has already been reviewed.",
+        detailsTooLong: "Enter {maxLength} characters or fewer.",
+        invalidSourceUrl: "Enter a valid source URL.",
+        noChanges:
+          "Change at least one field or add a photo before submitting.",
       },
     },
     slider: {
@@ -1526,6 +1743,44 @@ export const enUS = {
         moveSummary: "Move {count} items to {destination}.",
         noDestination: "Create another collection before moving items.",
         open: "Delete or archive",
+
+        action: "Permanently delete collection",
+        title: "Permanently delete {name}?",
+        collectionReasonLabel: "Reason for deleting collection",
+        itemReasonLabel: "Reason for deleting item",
+        reasonRequired: "Enter a reason for permanently deleting this content.",
+        descriptionZero:
+          "This permanently deletes the empty collection. This cannot be undone.",
+        descriptionOne:
+          "This permanently deletes the collection and its only item, even if the item is hidden. This cannot be undone.",
+        descriptionMany:
+          "This permanently deletes the collection and all {count} items, including items hidden from public view. This cannot be undone.",
+        confirmationZero:
+          "I understand that this empty collection will be permanently deleted.",
+        confirmationOne:
+          "I understand that the collection and its only item will be permanently deleted.",
+        confirmationMany:
+          "I understand that the collection and all {count} items will be permanently deleted.",
+        submitZero: "Delete empty collection",
+        submitOne: "Delete collection and 1 item",
+        submitMany: "Delete collection and {count} items",
+        staleTitle: "Review the updated collection",
+        staleZero:
+          "{name} changed since you opened this dialog. It is now empty. Review and confirm again.",
+        staleOne:
+          "{name} changed since you opened this dialog. It now contains 1 item. Review and confirm again.",
+        staleMany:
+          "{name} changed since you opened this dialog. It now contains {count} items. Review and confirm again.",
+        staleItem:
+          "This item changed since you opened this dialog. Review it before confirming deletion.",
+        confirmationRequired:
+          "Review and confirm the current collection contents before deleting.",
+        unauthorized:
+          "Only admins and system admins can permanently delete another user's collection or item.",
+        failed: "We couldn't delete this collection. Try again.",
+        itemFailed: "We couldn't delete this item. Try again.",
+        deleted: "Collection permanently deleted.",
+        itemDeleted: "Item permanently deleted.",
       },
       duplicateWarning:
         "Matching products already owned: {count}. Confirm to add another.",
@@ -1618,6 +1873,45 @@ export const enUS = {
       visibility: {
         privateCallout:
           "This collection is private, so this item cannot be made public here.",
+      },
+
+      moderation: {
+        actionsLabel: "Collection actions",
+        itemActionsLabel: "Collection item actions",
+        title: "Collection approval",
+        approve: "Approve collection",
+        decline: "Decline collection",
+        unapprove: "Unapprove collection",
+        unapproveReasonLabel: "Reason for unapproving collection",
+        unapproveHelp:
+          "This hides the collection and its contents from other users. Each item keeps its current approval status.",
+        restoreHelp:
+          "Restoring approval makes only eligible items visible. Each item keeps its current approval status and privacy settings.",
+        ownerCollectionUnapproved:
+          "Other users can’t see this collection or its items. A moderator must restore approval before you can move items.",
+        ownerItemUnapproved:
+          "Other users can’t see this item until a moderator restores approval and its privacy settings allow it.",
+        ownerItemPending:
+          "Your item was saved. It stays hidden from other users while it awaits approval.",
+        ownerCollectionApproved:
+          "Your collection was saved and approved. Its privacy settings still apply.",
+        ownerItemApproved:
+          "Your item was saved and approved. Its privacy settings and collection visibility still apply.",
+        ownerReason: "Reason from the moderator",
+        ownerReasonValue: "Reason from the moderator: {reason}",
+        moveBlocked:
+          "Items cannot be moved out of an unapproved collection until a moderator restores its approval.",
+        installBlocked:
+          "This item or a linked component belongs to an unapproved collection. Approval must be restored before installation.",
+        collectionHiddenWarning:
+          "This metadata is saved as public, but is hidden until the collection is approved.",
+        collectionApproved: "Collection approved.",
+        itemApproved: "Item approved.",
+        collectionDeclined: "Collection declined.",
+        itemDeclined: "Item declined.",
+        collectionUnapproved: "Collection unapproved.",
+        itemUnapproved: "Item unapproved.",
+        approvalRestored: "Approval restored.",
       },
     },
     pens: {
@@ -2285,6 +2579,8 @@ export const enUS = {
           approved: {
             title: "Product approved",
             message: "Your product {name} was approved.\n\nReason: {reason}",
+
+            messageWithoutReason: "Your product {name} was approved.",
           },
           rejected: {
             title: "Product rejected",
@@ -2295,12 +2591,29 @@ export const enUS = {
             message:
               "Your product {name} was returned to pending review.\n\nReason: {reason}",
           },
+
+          declined: {
+            title: "Product declined",
+            message: "Your product {name} was declined.",
+            messageWithReason:
+              "Your product {name} was declined.\n\nReason: {reason}",
+          },
+          unapproved: {
+            title: "Product unapproved",
+            message: "Your product {name} was unapproved.\n\nReason: {reason}",
+          },
+          restored: {
+            title: "Product approval restored",
+            message: "Approval was restored for your product {name}.",
+          },
         },
         collectionItem: {
           approved: {
             title: "Collection item approved",
             message:
               "Your collection item {name} was approved.\n\nReason: {reason}",
+
+            messageWithoutReason: "Your collection item {name} was approved.",
           },
           rejected: {
             title: "Collection item rejected",
@@ -2311,6 +2624,44 @@ export const enUS = {
             title: "Collection item returned to review",
             message:
               "Your collection item {name} was returned to pending review.\n\nReason: {reason}",
+          },
+
+          declined: {
+            title: "Collection item declined",
+            message: "Your collection item {name} was declined.",
+            messageWithReason:
+              "Your collection item {name} was declined.\n\nReason: {reason}",
+          },
+          unapproved: {
+            title: "Collection item unapproved",
+            message:
+              "Your collection item {name} was unapproved.\n\nReason: {reason}",
+          },
+          restored: {
+            title: "Collection item approval restored",
+            message: "Approval was restored for your collection item {name}.",
+          },
+        },
+
+        collection: {
+          approved: {
+            title: "Collection approved",
+            message: "Your collection {name} was approved.",
+          },
+          declined: {
+            title: "Collection declined",
+            message: "Your collection {name} was declined.",
+            messageWithReason:
+              "Your collection {name} was declined.\n\nReason: {reason}",
+          },
+          unapproved: {
+            title: "Collection unapproved",
+            message:
+              "Your collection {name} was unapproved.\n\nReason: {reason}",
+          },
+          restored: {
+            title: "Collection approval restored",
+            message: "Approval was restored for your collection {name}.",
           },
         },
       },
@@ -2340,6 +2691,19 @@ export const enUS = {
         flushReminder: {
           title: "Time to flush {pen}",
           message: "{pen} has held {ink} for {days} days.",
+        },
+      },
+
+      productSuggestion: {
+        approved: {
+          title: "Product suggestion approved",
+          message: "Your suggested changes to {name} were applied.",
+        },
+        declined: {
+          title: "Product suggestion declined",
+          message: "Your suggested changes to {name} were declined.",
+          messageWithReason:
+            "Your suggested changes to {name} were declined.\n\nReason: {reason}",
         },
       },
     },
