@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.78.0
+
+_Published 2027-01-01._
+
+### Minor Changes
+
+- 460ccbf: Add English and Mexican Spanish copy for collection moderation and product suggestions.
+
 ## 0.77.3
 
 _Published 2027-01-01._
