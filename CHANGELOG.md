@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.79.0
+
+_Published 2027-01-01._
+
+### Minor Changes
+
+- e6cc2bd: Add English and Mexican Spanish copy for the collection moderation rollout toggle.
+
 ## 0.78.0
 
 _Published 2027-01-01._
