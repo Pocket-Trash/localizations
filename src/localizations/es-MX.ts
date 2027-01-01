@@ -599,7 +599,7 @@ export const esMX = {
         "Ingresa un importe no negativo con los decimales que admite la moneda seleccionada.",
       moneyCurrencyError: "Elige una moneda admitida.",
       soldPriceError:
-        "El precio de venta requiere un período de propiedad finalizado por una venta.",
+        "El precio de venta requiere un periodo de propiedad finalizado por una venta.",
       saleDateError:
         "Ingresa una fecha de venta válida antes de seleccionar Vendido.",
       saveError:
