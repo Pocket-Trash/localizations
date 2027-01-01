@@ -197,7 +197,7 @@ pnpm localization:create nl-BE
 That command:
 
 1. Creates `src/localizations/nl-BE.ts`.
-2. Copies the nested `en-US` shape with every value set to `""`.
+2. Copies the nested `en-US` shape (excluding `en-US`-only blocks such as `discord`) with every value set to `""`.
 3. Adds the locale to `SupportedLocale`, `SUPPORTED_LOCALES`, `localizations`,
    and `translations`.
 
@@ -207,8 +207,7 @@ Sync missing keys into existing non-English locales:
 pnpm localization:sync
 ```
 
-`en-US` is the source of truth. Sync adds missing nested keys with blank values
-and preserves existing translations.
+`en-US` is the source of truth. Sync adds missing nested keys (excluding `en-US`-only blocks such as `discord`) with blank values and preserves existing translations.
 
 ## Develop
 Common commands:

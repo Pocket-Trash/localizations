@@ -1142,6 +1142,8 @@ test("sync keeps multi-line, quoted, and backtick strings parseable", () => {
   notice: {
     message: "Line one.\\n\\nLine two.",
     quoted: 'Say "hi"',
+    mixed: 'Can\\'t find "x" {',
+    oddQuote: 'Unclosed "quote }',
     added: "New",
   },
 };
@@ -1154,6 +1156,8 @@ test("sync keeps multi-line, quoted, and backtick strings parseable", () => {
   notice: {
     message: "Línea uno.\\n\\nLínea dos.",
     quoted: 'Di "hola"',
+    mixed: 'Can\\'t find "x" {',
+    oddQuote: 'Unclosed "quote }',
     template: \`Cierra }\`,
   },
 };
@@ -1165,6 +1169,8 @@ test("sync keeps multi-line, quoted, and backtick strings parseable", () => {
   const synced = fs.readFileSync(esMXPath, "utf8");
   assert.ok(synced.includes('message: "Línea uno.\\n\\nLínea dos."'));
   assert.ok(synced.includes('quoted: "Di \\"hola\\""'));
+  assert.ok(synced.includes('mixed: "Can\'t find \\"x\\" {"'));
+  assert.ok(synced.includes('oddQuote: "Unclosed \\"quote }"'));
   assert.ok(synced.includes('added: ""'));
   assert.ok(synced.includes('template: "Cierra }"'));
   assert.ok(!synced.includes("discord"));

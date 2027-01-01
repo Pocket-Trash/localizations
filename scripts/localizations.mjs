@@ -97,9 +97,13 @@ function extractObjectLiteral(source) {
     const char = source[index];
 
     if (quote) {
-      escaped = char === "\\" && !escaped;
-      if (char === quote && !escaped) quote = "";
-      if (char !== "\\") escaped = false;
+      if (escaped) {
+        escaped = false;
+      } else if (char === "\\") {
+        escaped = true;
+      } else if (char === quote) {
+        quote = "";
+      }
       continue;
     }
 
