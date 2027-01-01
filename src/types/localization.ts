@@ -903,6 +903,17 @@ export type CompleteLocalizationResource = Readonly<{
         unban: string;
         updated: string;
         updateReason: string;
+
+        itemApproval: {
+          label: string;
+          help: string;
+          disabledHelp: string;
+          save: string;
+          saved: string;
+          saveFailed: string;
+          conflict: string;
+          unauthorized: string;
+        };
       };
       hub: {
         catalogImageTrash: string;
@@ -958,6 +969,59 @@ export type CompleteLocalizationResource = Readonly<{
       };
       trash: {
         title: string;
+      };
+
+      collectionReview: {
+        title: string;
+        description: string;
+        tabs: {
+          autoApproved: string;
+          needsApproval: string;
+          existingPending: string;
+          unapproved: string;
+        };
+        existingPendingHelp: string;
+        searchPlaceholder: string;
+        typeFilter: string;
+        allTypes: string;
+        creatorFilter: string;
+        ageFilter: string;
+        oldestFirst: string;
+        newestFirst: string;
+        empty: string;
+        emptyFiltered: string;
+        loading: string;
+        loadFailed: string;
+        review: string;
+        markReviewed: string;
+        markedReviewed: string;
+        markReviewedFailed: string;
+        privateCollection: string;
+        publicCollection: string;
+        createdBy: string;
+        createdAt: string;
+        reviewedAt: string;
+        paginationLabel: string;
+        nextPage: string;
+        previousPage: string;
+        lookupPlaceholder: string;
+        lookupUnavailable: string;
+      };
+      productReview: {
+        title: string;
+        description: string;
+        empty: string;
+        loading: string;
+        loadFailed: string;
+        searchPlaceholder: string;
+      };
+      productChanges: {
+        title: string;
+        description: string;
+        empty: string;
+        loading: string;
+        loadFailed: string;
+        searchPlaceholder: string;
       };
     };
     archive: {
@@ -1022,6 +1086,11 @@ export type CompleteLocalizationResource = Readonly<{
           approve: string;
           reject: string;
           title: string;
+
+          decline: string;
+          unapprove: string;
+          unapproveReasonLabel: string;
+          unapproveHelp: string;
         };
         ownerReasonHelp: string;
         ownerReasonLabel: string;
@@ -1033,8 +1102,45 @@ export type CompleteLocalizationResource = Readonly<{
           approved: string;
           pending: string;
           rejected: string;
+
+          unapproved: string;
+          awaitingApproval: string;
+          approvalRequired: string;
         };
         title: string;
+
+        approvalStatus: string;
+        approvedSwitch: string;
+        decline: string;
+        unapprove: string;
+        restore: string;
+        unapproveReasonLabel: string;
+        declineReasonLabel: string;
+        declineReasonHelp: string;
+        unapproveReasonHelp: string;
+        reasonRequired: string;
+        reasonTooLong: string;
+        internalNoteLabel: string;
+        internalNoteHelp: string;
+        internalNotePlaceholder: string;
+        productImpactWarning: string;
+        privacyHelp: string;
+        reviewTitle: string;
+        selfApproveHelp: string;
+        selfRestoreHelp: string;
+        conflict: string;
+        reviewLatest: string;
+        saveFailed: string;
+        updated: string;
+        unauthorized: string;
+        approvedProductWriteBlocked: string;
+        approveAction: string;
+        declineAction: string;
+        openDecline: string;
+        declineTitle: string;
+        currentUser: string;
+        switchOn: string;
+        switchOff: string;
       };
       collectionsWithProduct: string;
       colorEffect: {
@@ -1168,6 +1274,81 @@ export type CompleteLocalizationResource = Readonly<{
         editPending: string;
         useProduct: string;
         useProductLabel: string;
+      };
+
+      actionsLabel: string;
+      visibilityLabel: string;
+      approvedCreatorNotice: string;
+      createdApproved: string;
+      createdPending: string;
+      suggestions: {
+        action: string;
+        title: string;
+        description: string;
+        photos: string;
+        privateDraft: string;
+        photoPrivacyHelp: string;
+        detailsLabel: string;
+        detailsPlaceholder: string;
+        submit: string;
+        submitting: string;
+        submitted: string;
+        submitFailed: string;
+        existingOpen: string;
+        revise: string;
+        saveRevision: string;
+        revisionSaved: string;
+        uploadFailed: string;
+        uploadExpired: string;
+        draftPhotoAlt: string;
+        removePhoto: string;
+        retentionHelp: string;
+        status: {
+          pending: string;
+          approved: string;
+          declined: string;
+        };
+        reviewTitle: string;
+        reviewNameTitle: string;
+        proposedName: string;
+        renameHelp: string;
+        field: string;
+        original: string;
+        current: string;
+        proposed: string;
+        noValue: string;
+        proposedRemoval: string;
+        submittedBy: string;
+        submittedAt: string;
+        reviewerReasonLabel: string;
+        reviewerReasonHelp: string;
+        apply: string;
+        applyRename: string;
+        decline: string;
+        confirmApply: string;
+        applied: string;
+        declined: string;
+        applyFailed: string;
+        declineFailed: string;
+        stale: string;
+        fieldStale: string;
+        reviewLatest: string;
+        resolveConflict: string;
+        resolveHelp: string;
+        keepCurrent: string;
+        useProposed: string;
+        keepCurrentEmpty: string;
+        useProposedRemoval: string;
+        unchangedFieldsHelp: string;
+        conflictsRequired: string;
+        changedAgain: string;
+        productUnavailable: string;
+        referenceUnavailable: string;
+        unauthorized: string;
+        alreadyResolved: string;
+        detailsTooLong: string;
+        invalidSourceUrl: string;
+        noChanges: string;
       };
     };
     slider: {
@@ -1399,6 +1580,32 @@ export type CompleteLocalizationResource = Readonly<{
         moveSummary: string;
         noDestination: string;
         open: string;
+
+        action: string;
+        title: string;
+        collectionReasonLabel: string;
+        itemReasonLabel: string;
+        reasonRequired: string;
+        descriptionZero: string;
+        descriptionOne: string;
+        descriptionMany: string;
+        confirmationZero: string;
+        confirmationOne: string;
+        confirmationMany: string;
+        submitZero: string;
+        submitOne: string;
+        submitMany: string;
+        staleTitle: string;
+        staleZero: string;
+        staleOne: string;
+        staleMany: string;
+        staleItem: string;
+        confirmationRequired: string;
+        unauthorized: string;
+        failed: string;
+        itemFailed: string;
+        deleted: string;
+        itemDeleted: string;
       };
       duplicateWarning: string;
       edit: {
@@ -1485,6 +1692,35 @@ export type CompleteLocalizationResource = Readonly<{
       };
       visibility: {
         privateCallout: string;
+      };
+
+      moderation: {
+        actionsLabel: string;
+        itemActionsLabel: string;
+        title: string;
+        approve: string;
+        decline: string;
+        unapprove: string;
+        unapproveReasonLabel: string;
+        unapproveHelp: string;
+        restoreHelp: string;
+        ownerCollectionUnapproved: string;
+        ownerItemUnapproved: string;
+        ownerItemPending: string;
+        ownerCollectionApproved: string;
+        ownerItemApproved: string;
+        ownerReason: string;
+        ownerReasonValue: string;
+        moveBlocked: string;
+        installBlocked: string;
+        collectionHiddenWarning: string;
+        collectionApproved: string;
+        itemApproved: string;
+        collectionDeclined: string;
+        itemDeclined: string;
+        collectionUnapproved: string;
+        itemUnapproved: string;
+        approvalRestored: string;
       };
     };
     pens: {
@@ -2117,12 +2353,28 @@ export type CompleteLocalizationResource = Readonly<{
           approved: {
             title: string;
             message: string;
+
+            messageWithoutReason: string;
           };
           rejected: {
             title: string;
             message: string;
           };
           pending: {
+            title: string;
+            message: string;
+          };
+
+          declined: {
+            title: string;
+            message: string;
+            messageWithReason: string;
+          };
+          unapproved: {
+            title: string;
+            message: string;
+          };
+          restored: {
             title: string;
             message: string;
           };
@@ -2131,12 +2383,48 @@ export type CompleteLocalizationResource = Readonly<{
           approved: {
             title: string;
             message: string;
+
+            messageWithoutReason: string;
           };
           rejected: {
             title: string;
             message: string;
           };
           pending: {
+            title: string;
+            message: string;
+          };
+
+          declined: {
+            title: string;
+            message: string;
+            messageWithReason: string;
+          };
+          unapproved: {
+            title: string;
+            message: string;
+          };
+          restored: {
+            title: string;
+            message: string;
+          };
+        };
+
+        collection: {
+          approved: {
+            title: string;
+            message: string;
+          };
+          declined: {
+            title: string;
+            message: string;
+            messageWithReason: string;
+          };
+          unapproved: {
+            title: string;
+            message: string;
+          };
+          restored: {
             title: string;
             message: string;
           };
@@ -2164,6 +2452,18 @@ export type CompleteLocalizationResource = Readonly<{
         flushReminder: {
           title: string;
           message: string;
+        };
+      };
+
+      productSuggestion: {
+        approved: {
+          title: string;
+          message: string;
+        };
+        declined: {
+          title: string;
+          message: string;
+          messageWithReason: string;
         };
       };
     };
