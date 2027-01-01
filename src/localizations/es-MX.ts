@@ -1085,7 +1085,7 @@ export const esMX = {
           autoApproved: "Aprobados automáticamente",
           needsApproval: "Necesitan aprobación",
           existingPending: "Pendientes existentes",
-          unapproved: "Sin aprobar",
+          unapproved: "Aprobación denegada o retirada",
         },
         existingPendingHelp:
           "Los artículos que esperaban aprobación antes del lanzamiento siguen ocultos mientras se revisan.",
@@ -1220,7 +1220,7 @@ export const esMX = {
           approved: "Aprobado",
           pending: "Pendiente de revisión",
           rejected: "Rechazado",
-          unapproved: "Sin aprobar",
+          unapproved: "Aprobación denegada o retirada",
           awaitingApproval: "Pendiente de aprobación",
           approvalRequired: "Requiere aprobación",
         },
@@ -1939,9 +1939,9 @@ export const esMX = {
         ownerReason: "Motivo del moderador",
         ownerReasonValue: "Motivo del moderador: {reason}",
         moveBlocked:
-          "No se pueden mover artículos fuera de una colección sin aprobar hasta que un moderador restaure su aprobación.",
+          "Se retiró la aprobación de esta colección. No puedes sacar artículos de ella hasta que un moderador restaure la aprobación.",
         installBlocked:
-          "Este artículo o un componente vinculado pertenece a una colección sin aprobar. Debe restaurarse la aprobación antes de instalarlo.",
+          "Se retiró la aprobación de la colección de este artículo o de un componente vinculado. Un moderador debe restaurarla antes de la instalación.",
         collectionHiddenWarning:
           "Estos metadatos están guardados como públicos, pero permanecen ocultos hasta que se apruebe la colección.",
         collectionApproved: "Colección aprobada.",
@@ -2646,7 +2646,7 @@ export const esMX = {
               "Tu producto {name} fue rechazado.\n\nMotivo: {reason}",
           },
           unapproved: {
-            title: "Producto sin aprobar",
+            title: "Aprobación del producto retirada",
             message:
               "Se retiró la aprobación de tu producto {name}.\n\nMotivo: {reason}",
           },
@@ -2661,7 +2661,7 @@ export const esMX = {
             message:
               "Tu artículo de la colección {name} fue aprobado.\n\nMotivo: {reason}",
             messageWithoutReason:
-              "Tu artículo de colección «{name}» fue aprobado.",
+              "Tu artículo de la colección {name} fue aprobado.",
           },
           rejected: {
             title: "Artículo de la colección rechazado",
@@ -2675,19 +2675,19 @@ export const esMX = {
           },
           declined: {
             title: "Artículo de la colección rechazado",
-            message: "Tu artículo de colección «{name}» fue rechazado.",
+            message: "Tu artículo de la colección {name} fue rechazado.",
             messageWithReason:
-              "Tu artículo de colección «{name}» fue rechazado.\n\nMotivo: {reason}",
+              "Tu artículo de la colección {name} fue rechazado.\n\nMotivo: {reason}",
           },
           unapproved: {
-            title: "Artículo de la colección sin aprobar",
+            title: "Aprobación del artículo de la colección retirada",
             message:
-              "Se retiró la aprobación de tu artículo de colección «{name}».\n\nMotivo: {reason}",
+              "Se retiró la aprobación de tu artículo de la colección {name}.\n\nMotivo: {reason}",
           },
           restored: {
             title: "Aprobación del artículo de la colección restaurada",
             message:
-              "Se restauró la aprobación de tu artículo de colección «{name}».",
+              "Se restauró la aprobación de tu artículo de la colección {name}.",
           },
         },
         collection: {
@@ -2702,7 +2702,7 @@ export const esMX = {
               "Tu colección {name} fue rechazada.\n\nMotivo: {reason}",
           },
           unapproved: {
-            title: "Colección sin aprobar",
+            title: "Aprobación de la colección retirada",
             message:
               "Se retiró la aprobación de tu colección {name}.\n\nMotivo: {reason}",
           },

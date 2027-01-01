@@ -53,6 +53,17 @@ test("owner notifications omit reason labels when a decision has no reason", () 
     for (const target of ["product", "collectionItem", "collection"]) {
       const prefix = `web.notifications.approval.${target}`;
       const approval = `${prefix}.approved.${target === "collection" ? "message" : "messageWithoutReason"}`;
+      const messages = locale === "en-US" ? english : spanish;
+      if (target !== "collection") {
+        assert.equal(
+          messages[`${prefix}.approved.message`].split("\n")[0],
+          messages[approval],
+        );
+      }
+      assert.equal(
+        messages[`${prefix}.declined.messageWithReason`].split("\n")[0],
+        messages[`${prefix}.declined.message`],
+      );
       for (const key of [
         approval,
         `${prefix}.restored.message`,
