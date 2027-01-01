@@ -18,7 +18,7 @@ export const esMX = {
     save: "Guardar",
   },
   error: {
-    generic: "Algo salio mal.",
+    generic: "Algo salió mal.",
   },
   locale: {
     current: "Idioma actual: {locale}",
@@ -847,14 +847,14 @@ export const esMX = {
       saveFlag: "Guardar bandera",
       search: "Buscar",
       selectCover: "Usar como portada",
-      signIn: "Iniciar sesion",
+      signIn: "Iniciar sesión",
       signOut: "Cerrar sesión",
       uploadImages: "Subir imágenes",
       view: "Ver",
       viewCollection: "Ver colección",
       viewItem: "Ver artículo",
       viewProductDetails: "Ver detalles del producto",
-      visitProductPage: "Visitar pagina del producto",
+      visitProductPage: "Visitar página del producto",
       visitProductPageFor: "Visitar la página de producto de {name}",
       visitProductPageNumbered:
         "Visitar la página de producto {number} de {name}",
@@ -916,11 +916,11 @@ export const esMX = {
       },
       featureFlags: {
         actions: "Acciones",
-        adminOnlyTargeting: "Segmentacion solo para admins",
+        adminOnlyTargeting: "Segmentación solo para admins",
         audience: "Audiencia",
         booleanControls:
           "Controles booleanos para superficies globales, privadas y beta.",
-        description: "Descripcion",
+        description: "Descripción",
         displayName: "Nombre visible",
         editFlag: "Editar bandera",
         emailUsernameOrName: "Email, usuario o nombre",
@@ -1066,7 +1066,7 @@ export const esMX = {
     },
     archive: {
       filters: "Filtros",
-      noItems: "Ningun articulo coincide con estos filtros.",
+      noItems: "Ningún artículo coincide con estos filtros.",
       searchPlaceholder: "Buscar...",
       filter: {
         all: "todos",
@@ -1074,7 +1074,7 @@ export const esMX = {
         matchMode: "Modo de coincidencia de {label}",
       },
       spec: {
-        diameter: "Diametro",
+        diameter: "Diámetro",
         length: "Longitud",
         weight: "Peso",
       },
@@ -2285,7 +2285,7 @@ export const esMX = {
     },
     navigation: {
       account: "Cuenta",
-      accountMenu: "Menu de cuenta",
+      accountMenu: "Menú de cuenta",
       admin: "Administración",
       apiKeys: "Claves de API",
       betaFeatures: "Funciones beta",
@@ -2295,7 +2295,7 @@ export const esMX = {
       help: "Ayuda",
       home: "Inicio",
       language: "Idioma",
-      logOut: "Cerrar sesion",
+      logOut: "Cerrar sesión",
       materials: "Materiales",
       makers: "Fabricantes",
       notifications: "Notificaciones",
@@ -2401,7 +2401,7 @@ export const esMX = {
         empty: "No hay funciones beta disponibles.",
       },
       collections: {
-        empty: "Las colecciones estaran disponibles mas adelante.",
+        empty: "Las colecciones estarán disponibles más adelante.",
       },
       error: {
         copied: "Copiado",
@@ -2415,11 +2415,11 @@ export const esMX = {
         title: "Algo salió mal",
       },
       notFound: {
-        description: "Esta pagina no existe o ya no esta disponible.",
+        description: "Esta página no existe o ya no está disponible.",
         returnHome: "Volver al inicio",
         returnToArchive: "Volver al archivo",
         title: "No encontrado",
-        unavailable: "Pagina no disponible",
+        unavailable: "Página no disponible",
       },
       resources: {
         stub: "",
@@ -2665,9 +2665,9 @@ export const esMX = {
       dimensionUnits: "Unidades de dimensiones",
       dimensions: "Dimensiones",
       displayCurrency: "Moneda predeterminada para nuevos precios",
-      displayPreferences: "Preferencias de visualizacion para el archivo.",
+      displayPreferences: "Preferencias de visualización para el archivo.",
       displayPreferencesMachinedPens:
-        "Preferencias de visualizacion para el archivo de plumas maquinadas.",
+        "Preferencias de visualización para el archivo de plumas maquinadas.",
       grams: "Gramos",
       inches: "Pulgadas",
       inkFlushReminderDays: "{days} días",
@@ -2681,7 +2681,7 @@ export const esMX = {
       measurementSystem: "",
       measurementSystemLabel: "",
       metric: "",
-      millimeters: "Milimetros",
+      millimeters: "Milímetros",
       profileVisibilityDescription:
         "Los perfiles privados no aparecen en la búsqueda de personas ni se pueden consultar en las páginas de perfil. En tu contenido público se muestra “Usuario privado” en lugar de tu nombre de usuario y avatar; los títulos y las descripciones del contenido no cambian.",
       profileVisibilityLabel: "Visibilidad del perfil",
@@ -2703,7 +2703,7 @@ export const esMX = {
     sidebar: {
       adminMenu: "Menú de administración",
       close: "Cerrar barra lateral",
-      description: "Muestra la barra lateral movil.",
+      description: "Muestra la barra lateral móvil.",
       profile: "Perfil",
       sidebar: "Barra lateral",
       toggle: "Alternar barra lateral",
