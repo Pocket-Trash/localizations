@@ -1079,8 +1079,9 @@ test("shared upload copy formats sizes and keeps failures target-neutral", () =>
   );
 });
 
-test("scaffolds and syncs locale files from en-US", () => {
+test("scaffolds and syncs locale files from en-US", (context) => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), "localizations-"));
+  context.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   fs.mkdirSync(path.join(fixture, "src/localizations"), { recursive: true });
   fs.cpSync(
     "src/localizations/en-US.ts",
@@ -1131,8 +1132,9 @@ test("scaffolds and syncs locale files from en-US", () => {
   );
 });
 
-test("sync keeps multi-line, quoted, and backtick strings parseable", () => {
+test("sync keeps multi-line, quoted, and backtick strings parseable", (context) => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), "localizations-"));
+  context.after(() => fs.rmSync(fixture, { recursive: true, force: true }));
   const dir = path.join(fixture, "src/localizations");
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(
