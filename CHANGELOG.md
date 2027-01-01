@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.79.2
+
+_Published 2027-01-01._
+
+### Patch Changes
+
+- 7bfc7f6: Disclose PostHog redirect counts in the privacy policy and update Vercel runtime-log retention to 1 day.
+
 ## 0.79.1
 
 _Published 2027-01-01._
