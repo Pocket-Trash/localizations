@@ -1134,6 +1134,7 @@ export type CompleteLocalizationResource = Readonly<{
         updated: string;
         unauthorized: string;
         approvedProductWriteBlocked: string;
+        moderationOff: string;
         approveAction: string;
         declineAction: string;
         openDecline: string;
@@ -1721,6 +1722,18 @@ export type CompleteLocalizationResource = Readonly<{
         collectionUnapproved: string;
         itemUnapproved: string;
         approvalRestored: string;
+        rollout: {
+          title: string;
+          switchLabel: string;
+          help: string;
+          statusOn: string;
+          statusOff: string;
+          turnedOn: string;
+          turnedOff: string;
+          conflict: string;
+          saveFailed: string;
+          unauthorized: string;
+        };
       };
     };
     pens: {
