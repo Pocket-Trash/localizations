@@ -108,6 +108,10 @@ export const enUS = {
         view: "This list shows the makers inside the shared map view at {latitude}, {longitude}, zoom {zoom}.",
         emptyView: "No makers are inside this map view.",
       },
+      refillCompare: {
+        description:
+          "A side-by-side comparison of refill specifications. Values marked from photo were measured from a product photo.",
+      },
     },
     fountainPen: {
       productType: "Fountain pens",
@@ -1934,6 +1938,7 @@ export const enUS = {
     pens: {
       admin: {
         action: {
+          "clear-refill-outline": "Clear refill outline",
           "compatibility-assertion": "Add compatibility relationship",
           "compatibility-assertion-remove": "Remove compatibility relationship",
           "compatibility-group": "Add compatibility group",
@@ -1942,14 +1947,18 @@ export const enUS = {
           "offering-identifier": "Add offering identifier",
           "refill-ink-color": "Add refill ink colour",
           "refill-offering": "Add refill offering",
+          "refill-offering-tip-style": "Change refill offering tip style",
           "refill-tip-style": "Add refill tip style",
         },
         actionLabel: "Action",
         aliases: "Aliases",
         and: "and",
+        clearOutlineHelp:
+          "Removes the traced outline and any tip values measured from the photo. A new outline needs a reviewed seed run.",
         compatibilityGroup: "Compatibility group",
         compatibilityMembership: "Compatibility membership",
         compatibilityRelationship: "Compatibility relationship",
+        currentTipStyle: "Current tip style",
         heading: "Pens administration",
         identifier: "Identifier",
         identifierKind: {
@@ -1960,7 +1969,10 @@ export const enUS = {
         inkColor: "Ink colour",
         mechanism: "Mechanism",
         name: "Name",
+        newTipStyle: "New tip style",
+        noOutline: "This refill has no outline.",
         offering: "Offering",
+        offeringOption: "{size} · {color} · {style}",
         refillModel: "Refill model",
         registeredGroup: "Registered group",
         requiredTip: "Required Pen tip",
@@ -1973,6 +1985,11 @@ export const enUS = {
         targetTypeLabel: "Target type",
         tipSize: "Tip size",
         tipStyle: "Tip style",
+        tipStyleCollision:
+          "Another offering of this refill already has this tip style, size, and ink colour.",
+        tipStyleStale:
+          "This offering's tip style changed since you opened the editor. Reload and try again.",
+        tipStyleUnchanged: "This offering already has that tip style.",
       },
       collection: {
         installedParts: "Installed parts",
@@ -2047,10 +2064,56 @@ export const enUS = {
         topCap: "Pen top caps",
       },
       refill: {
+        barrelMaterial: {
+          metal: "Metal",
+          plastic: "Plastic",
+        },
+        compare: "Compare to other refills",
         compatiblePens: "Compatible Pens",
+        error: {
+          decimal: "Enter millimetres with up to 2 decimals.",
+          diameterMax: "Enter a value under 20 mm.",
+          lengthMax: "Enter a value under 300 mm.",
+          sourceRequired: "Choose where this value came from.",
+          tipLengthTooLong:
+            "Tip length must be shorter than the refill length.",
+          valueRequired: "Enter a value, or clear its source.",
+        },
+        facts: {
+          barrelDiameter: "Barrel diameter",
+          barrelMaterial: "Barrel material",
+          compatibilityGroups: "Compatibility groups",
+          constructionNote:
+            "Fit and trimming depend on how the refill is built",
+          fromPhoto: "from photo",
+          fromPhotoHelp: "Measured from a product photo, not a published spec.",
+          heading: "Physical size",
+          inkType: "Ink type",
+          length: "Length",
+          measurementHelp: "Millimetres, up to 2 decimals.",
+          notSet: "Not set",
+          outlineWarning:
+            "This refill has a traced outline. Changing its length, barrel diameter, maker, or model removes the outline and any tip values measured from the photo.",
+          pressurizedNote: "Pressurized: do not cut",
+          tipDiameter: "Tip diameter",
+          tipDiameterSource: "Tip diameter source",
+          tipLength: "Tip length",
+          tipLengthSource: "Tip length source",
+        },
+        inkType: {
+          ballpoint: "Ballpoint",
+          gel: "Gel",
+          "hybrid-ballpoint": "Hybrid ballpoint",
+          "pressurized-ballpoint": "Pressurized ballpoint",
+          rollerball: "Rollerball",
+        },
         noCompatiblePens: "No compatible Pens recorded.",
         offerings: "Refill offerings",
         requiresTip: "Requires {tip}",
+        valueSource: {
+          photo: "From photo",
+          spec: "Published spec",
+        },
       },
     },
     serviceHistory: {
@@ -2764,6 +2827,81 @@ export const enUS = {
     profiles: {
       privateUser: "Private user",
     },
+    refillCompare: {
+      title: "Compare refills",
+      description:
+        "Compare refill length, diameter, tip, ink type, and barrel material side by side.",
+      empty: "Choose up to three refills to compare.",
+      disclaimer:
+        "Measurements come from published specs, traced product photos, and catalog edits. Check your pen before modifying a refill.",
+      picker: {
+        heading: "Refills",
+        slot: "Refill {number}",
+        placeholder: "Find a refill by maker, model, or family",
+        noResults: "No refills match.",
+      },
+      overlay: {
+        heading: "Outlines",
+        align: "Align at",
+        alignTip: "Writing tip",
+        alignBack: "Back end",
+        view: "View",
+        viewWhole: "Whole refill",
+        viewTip: "Tip close-up",
+        legend: "Legend",
+        ruler: "Ruler in millimetres",
+        caption: "Common scale, not life size. Outlines are drawn symmetric.",
+      },
+      legendState: {
+        traced: "Traced outline",
+        schematic: "Schematic",
+        notEnough: "Not enough measurements",
+        hidden: "Hidden",
+      },
+      summary: {
+        alignedTip: "Outlines aligned at the writing tip.",
+        alignedBack: "Outlines aligned at the back end.",
+        viewWhole: "Showing whole refills.",
+        viewTip: "Showing the first 25 mm from the tip.",
+        refill: "{name}: {state}.",
+        allHidden: "All refills are hidden.",
+      },
+      table: {
+        caption: "Refill specifications",
+        fact: "Specification",
+        photo: "Photo",
+        photoAlt: "Photo of {name}",
+        noPhoto: "No photo",
+        model: "Model",
+        tipSizes: "Tip sizes",
+        tipStyles: "Tip styles",
+        note: "Note",
+        unknown: "Unknown",
+        difference: "{value} vs. {reference}",
+        differenceHelp: "Differences are measured against the first refill.",
+      },
+      notice: {
+        unavailable:
+          "Some refills in this link aren't available, so they were left out.",
+        referenceChanged:
+          "{name} is now the first refill. Differences are measured against it.",
+        removed: "{name} removed.",
+        interchangeable: "Listed as interchangeable",
+        interchangeablePair:
+          "{first} and {second} are both in the {group} compatibility group.",
+        lengthDiffers:
+          "{first} and {second}: listed lengths differ by {value}.",
+        barrelDiameterDiffers:
+          "{first} and {second}: listed barrel diameters differ by {value}.",
+        tipDiameterDiffers:
+          "{first} and {second}: listed tip diameters differ by {value}.",
+      },
+      diagram: {
+        heading: "How refills are measured",
+        description:
+          "Length runs from the writing point to the back end, plug included. Barrel diameter is the widest point behind the tip section. Tip diameter is the front section just behind the cone. Tip length runs from the writing point to the step out to the barrel.",
+      },
+    },
     resources: {
       action: {
         accept: "Accept",
@@ -3006,7 +3144,7 @@ export const enUS = {
       measurementSystem: "Measurement system options",
       measurementSystemLabel: "Measurement system",
       metric: "Metric",
-      millimeters: "Millimeters",
+      millimeters: "Millimetres",
       profileVisibilityDescription:
         "Private profiles are hidden from People search and profile pages. Your public content shows “Private user” instead of your username and avatar; content titles and descriptions stay unchanged.",
       profileVisibilityLabel: "Profile visibility",

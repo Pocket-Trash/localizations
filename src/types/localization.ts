@@ -105,6 +105,9 @@ export type CompleteLocalizationResource = Readonly<{
         view: string;
         emptyView: string;
       };
+      refillCompare: {
+        description: string;
+      };
     };
     fountainPen: {
       productType: string;
@@ -1739,6 +1742,7 @@ export type CompleteLocalizationResource = Readonly<{
     pens: {
       admin: {
         action: {
+          "clear-refill-outline": string;
           "compatibility-assertion": string;
           "compatibility-assertion-remove": string;
           "compatibility-group": string;
@@ -1747,14 +1751,17 @@ export type CompleteLocalizationResource = Readonly<{
           "offering-identifier": string;
           "refill-ink-color": string;
           "refill-offering": string;
+          "refill-offering-tip-style": string;
           "refill-tip-style": string;
         };
         actionLabel: string;
         aliases: string;
         and: string;
+        clearOutlineHelp: string;
         compatibilityGroup: string;
         compatibilityMembership: string;
         compatibilityRelationship: string;
+        currentTipStyle: string;
         heading: string;
         identifier: string;
         identifierKind: {
@@ -1765,7 +1772,10 @@ export type CompleteLocalizationResource = Readonly<{
         inkColor: string;
         mechanism: string;
         name: string;
+        newTipStyle: string;
+        noOutline: string;
         offering: string;
+        offeringOption: string;
         refillModel: string;
         registeredGroup: string;
         requiredTip: string;
@@ -1778,6 +1788,9 @@ export type CompleteLocalizationResource = Readonly<{
         targetTypeLabel: string;
         tipSize: string;
         tipStyle: string;
+        tipStyleCollision: string;
+        tipStyleStale: string;
+        tipStyleUnchanged: string;
       };
       collection: {
         installedParts: string;
@@ -1844,10 +1857,53 @@ export type CompleteLocalizationResource = Readonly<{
         topCap: string;
       };
       refill: {
+        barrelMaterial: {
+          metal: string;
+          plastic: string;
+        };
+        compare: string;
         compatiblePens: string;
+        error: {
+          decimal: string;
+          diameterMax: string;
+          lengthMax: string;
+          sourceRequired: string;
+          tipLengthTooLong: string;
+          valueRequired: string;
+        };
+        facts: {
+          barrelDiameter: string;
+          barrelMaterial: string;
+          compatibilityGroups: string;
+          constructionNote: string;
+          fromPhoto: string;
+          fromPhotoHelp: string;
+          heading: string;
+          inkType: string;
+          length: string;
+          measurementHelp: string;
+          notSet: string;
+          outlineWarning: string;
+          pressurizedNote: string;
+          tipDiameter: string;
+          tipDiameterSource: string;
+          tipLength: string;
+          tipLengthSource: string;
+        };
+        inkType: {
+          ballpoint: string;
+          gel: string;
+          "hybrid-ballpoint": string;
+          "pressurized-ballpoint": string;
+          rollerball: string;
+        };
         noCompatiblePens: string;
         offerings: string;
         requiresTip: string;
+        valueSource: {
+          photo: string;
+          spec: string;
+        };
       };
     };
     serviceHistory: {
@@ -2519,6 +2575,72 @@ export type CompleteLocalizationResource = Readonly<{
     };
     profiles: {
       privateUser: string;
+    };
+    refillCompare: {
+      title: string;
+      description: string;
+      empty: string;
+      disclaimer: string;
+      picker: {
+        heading: string;
+        slot: string;
+        placeholder: string;
+        noResults: string;
+      };
+      overlay: {
+        heading: string;
+        align: string;
+        alignTip: string;
+        alignBack: string;
+        view: string;
+        viewWhole: string;
+        viewTip: string;
+        legend: string;
+        ruler: string;
+        caption: string;
+      };
+      legendState: {
+        traced: string;
+        schematic: string;
+        notEnough: string;
+        hidden: string;
+      };
+      summary: {
+        alignedTip: string;
+        alignedBack: string;
+        viewWhole: string;
+        viewTip: string;
+        refill: string;
+        allHidden: string;
+      };
+      table: {
+        caption: string;
+        fact: string;
+        photo: string;
+        photoAlt: string;
+        noPhoto: string;
+        model: string;
+        tipSizes: string;
+        tipStyles: string;
+        note: string;
+        unknown: string;
+        difference: string;
+        differenceHelp: string;
+      };
+      notice: {
+        unavailable: string;
+        referenceChanged: string;
+        removed: string;
+        interchangeable: string;
+        interchangeablePair: string;
+        lengthDiffers: string;
+        barrelDiameterDiffers: string;
+        tipDiameterDiffers: string;
+      };
+      diagram: {
+        heading: string;
+        description: string;
+      };
     };
     resources: {
       action: {

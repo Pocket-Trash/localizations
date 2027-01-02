@@ -92,6 +92,10 @@ export const esMX = {
         view: "Esta lista muestra los fabricantes dentro de la vista compartida del mapa en {latitude}, {longitude}, zoom {zoom}.",
         emptyView: "No hay fabricantes dentro de esta vista del mapa.",
       },
+      refillCompare: {
+        description:
+          "Una comparación lado a lado de las especificaciones de los repuestos. Los valores marcados como de la foto se midieron a partir de una foto del producto.",
+      },
     },
     fountainPen: {
       productType: "Plumas fuente",
@@ -1974,6 +1978,7 @@ export const esMX = {
     pens: {
       admin: {
         action: {
+          "clear-refill-outline": "Borrar el contorno del repuesto",
           "compatibility-assertion": "Agregar relación de compatibilidad",
           "compatibility-assertion-remove":
             "Eliminar relación de compatibilidad",
@@ -1984,14 +1989,19 @@ export const esMX = {
           "offering-identifier": "Agregar identificador de oferta",
           "refill-ink-color": "Agregar color de tinta del repuesto",
           "refill-offering": "Agregar oferta de repuesto",
+          "refill-offering-tip-style":
+            "Cambiar el estilo de punta de la oferta de repuesto",
           "refill-tip-style": "Agregar estilo de punta del repuesto",
         },
         actionLabel: "Acción",
         aliases: "Alias",
         and: "y",
+        clearOutlineHelp:
+          "Elimina el contorno trazado y los valores de la punta medidos a partir de la foto. Un contorno nuevo requiere una carga de datos revisada.",
         compatibilityGroup: "Grupo de compatibilidad",
         compatibilityMembership: "Pertenencia de compatibilidad",
         compatibilityRelationship: "Relación de compatibilidad",
+        currentTipStyle: "Estilo de punta actual",
         heading: "Administración de plumas",
         identifier: "Identificador",
         identifierKind: {
@@ -2002,7 +2012,10 @@ export const esMX = {
         inkColor: "Color de tinta",
         mechanism: "Mecanismo",
         name: "Nombre",
+        newTipStyle: "Estilo de punta nuevo",
+        noOutline: "Este repuesto no tiene contorno.",
         offering: "Oferta",
+        offeringOption: "{size} · {color} · {style}",
         refillModel: "Modelo de repuesto",
         registeredGroup: "Grupo registrado",
         requiredTip: "Punta de pluma requerida",
@@ -2015,6 +2028,11 @@ export const esMX = {
         targetTypeLabel: "Tipo de destino",
         tipSize: "Tamaño de punta",
         tipStyle: "Estilo de punta",
+        tipStyleCollision:
+          "Otra oferta de este repuesto ya tiene este estilo de punta, tamaño y color de tinta.",
+        tipStyleStale:
+          "El estilo de punta de esta oferta cambió desde que abriste el editor. Vuelve a cargar la página e inténtalo de nuevo.",
+        tipStyleUnchanged: "Esta oferta ya tiene ese estilo de punta.",
       },
       collection: {
         installedParts: "Piezas instaladas",
@@ -2089,10 +2107,57 @@ export const esMX = {
         topCap: "Tapas superiores de pluma",
       },
       refill: {
+        barrelMaterial: {
+          metal: "Metal",
+          plastic: "Plástico",
+        },
+        compare: "Comparar con otros repuestos",
         compatiblePens: "Plumas compatibles",
+        error: {
+          decimal: "Ingresa milímetros con hasta 2 decimales.",
+          diameterMax: "Ingresa un valor menor a 20 mm.",
+          lengthMax: "Ingresa un valor menor a 300 mm.",
+          sourceRequired: "Elige de dónde proviene este valor.",
+          tipLengthTooLong:
+            "La longitud de la punta debe ser menor que la longitud del repuesto.",
+          valueRequired: "Ingresa un valor o borra su fuente.",
+        },
+        facts: {
+          barrelDiameter: "Diámetro del cuerpo",
+          barrelMaterial: "Material del cuerpo",
+          compatibilityGroups: "Grupos de compatibilidad",
+          constructionNote:
+            "El ajuste y el recorte dependen de cómo está fabricado el repuesto",
+          fromPhoto: "de la foto",
+          fromPhotoHelp:
+            "Medido a partir de una foto del producto, no de una especificación publicada.",
+          heading: "Tamaño físico",
+          inkType: "Tipo de tinta",
+          length: "Longitud",
+          measurementHelp: "Milímetros, hasta 2 decimales.",
+          notSet: "Sin definir",
+          outlineWarning:
+            "Este repuesto tiene un contorno trazado. Si cambias su longitud, el diámetro del cuerpo, el fabricante o el modelo, se eliminan el contorno y los valores de la punta medidos a partir de la foto.",
+          pressurizedNote: "Presurizado: no lo cortes",
+          tipDiameter: "Diámetro de la punta",
+          tipDiameterSource: "Fuente del diámetro de la punta",
+          tipLength: "Longitud de la punta",
+          tipLengthSource: "Fuente de la longitud de la punta",
+        },
+        inkType: {
+          ballpoint: "Bolígrafo",
+          gel: "Gel",
+          "hybrid-ballpoint": "Bolígrafo híbrido",
+          "pressurized-ballpoint": "Bolígrafo presurizado",
+          rollerball: "Rollerball",
+        },
         noCompatiblePens: "No hay plumas compatibles registradas.",
         offerings: "Ofertas de repuesto",
         requiresTip: "Requiere {tip}",
+        valueSource: {
+          photo: "De la foto",
+          spec: "Especificación publicada",
+        },
       },
     },
     serviceHistory: {
@@ -2809,6 +2874,83 @@ export const esMX = {
     },
     profiles: {
       privateUser: "Usuario privado",
+    },
+    refillCompare: {
+      title: "Comparar repuestos",
+      description:
+        "Compara la longitud, el diámetro, la punta, el tipo de tinta y el material del cuerpo de los repuestos lado a lado.",
+      empty: "Elige hasta tres repuestos para comparar.",
+      disclaimer:
+        "Las medidas provienen de especificaciones publicadas, fotos de productos trazadas y ediciones del catálogo. Revisa tu pluma antes de modificar un repuesto.",
+      picker: {
+        heading: "Repuestos",
+        slot: "Repuesto {number}",
+        placeholder: "Busca un repuesto por fabricante, modelo o familia",
+        noResults: "Ningún repuesto coincide.",
+      },
+      overlay: {
+        heading: "Contornos",
+        align: "Alinear en",
+        alignTip: "Punta de escritura",
+        alignBack: "Extremo trasero",
+        view: "Vista",
+        viewWhole: "Repuesto completo",
+        viewTip: "Acercamiento de la punta",
+        legend: "Leyenda",
+        ruler: "Regla en milímetros",
+        caption:
+          "Escala común, no a tamaño real. Los contornos se dibujan simétricos.",
+      },
+      legendState: {
+        traced: "Contorno trazado",
+        schematic: "Esquemático",
+        notEnough: "Medidas insuficientes",
+        hidden: "Oculto",
+      },
+      summary: {
+        alignedTip: "Contornos alineados en la punta de escritura.",
+        alignedBack: "Contornos alineados en el extremo trasero.",
+        viewWhole: "Mostrando repuestos completos.",
+        viewTip: "Mostrando los primeros 25 mm desde la punta.",
+        refill: "{name}: {state}.",
+        allHidden: "Todos los repuestos están ocultos.",
+      },
+      table: {
+        caption: "Especificaciones de los repuestos",
+        fact: "Especificación",
+        photo: "Foto",
+        photoAlt: "Foto de {name}",
+        noPhoto: "Sin foto",
+        model: "Modelo",
+        tipSizes: "Tamaños de punta",
+        tipStyles: "Estilos de punta",
+        note: "Nota",
+        unknown: "Desconocido",
+        difference: "{value} vs. {reference}",
+        differenceHelp:
+          "Las diferencias se miden con respecto al primer repuesto.",
+      },
+      notice: {
+        unavailable:
+          "Algunos repuestos de este enlace no están disponibles, por lo que se omitieron.",
+        referenceChanged:
+          "{name} ahora es el primer repuesto. Las diferencias se miden con respecto a él.",
+        removed: "Se quitó {name}.",
+        interchangeable: "Registrados como intercambiables",
+        interchangeablePair:
+          "{first} y {second} están en el grupo de compatibilidad {group}.",
+        lengthDiffers:
+          "{first} y {second}: las longitudes registradas difieren en {value}.",
+        barrelDiameterDiffers:
+          "{first} y {second}: los diámetros de cuerpo registrados difieren en {value}.",
+        tipDiameterDiffers:
+          "{first} y {second}: los diámetros de punta registrados difieren en {value}.",
+      },
+      diagram: {
+        heading: "Cómo se miden los repuestos",
+        description:
+          "La longitud va desde el punto de escritura hasta el extremo trasero, incluido el tapón. El diámetro del cuerpo es el punto más ancho detrás de la sección de la punta. El diámetro de la punta es la sección delantera justo detrás del cono. La longitud de la punta va desde el punto de escritura hasta el escalón que da paso al cuerpo.",
+      },
     },
     resources: {
       action: {
