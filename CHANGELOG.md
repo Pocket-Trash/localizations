@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.81.0
+
+_Published 2027-01-02._
+
+### Minor Changes
+
+- a473c8a: Add product suggestion photo removal and staff-changed notice strings.
+
 ## 0.80.0
 
 _Published 2027-01-02._
