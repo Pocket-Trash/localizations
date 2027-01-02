@@ -1473,6 +1473,10 @@ export const esMX = {
         proposed: "Propuesto",
         noValue: "Sin valor",
         proposedRemoval: "Eliminar valor",
+        proposePhotoRemoval: "Sugerir quitar esta foto",
+        photoProposedForRemoval: "Sugerida para quitar",
+        liveChanged:
+          "El personal cambió {fields} después de que enviaste esta sugerencia. Tus cambios se conservan; revisa estos campos antes de guardar.",
         submittedBy: "Enviado por {name}",
         submittedAt: "Enviado el {date}",
         reviewerReasonLabel: "Motivo para el remitente (opcional)",
