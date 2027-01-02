@@ -1,5 +1,13 @@
 # @pocket-trash/localizations
 
+## 0.80.0
+
+_Published 2027-01-02._
+
+### Minor Changes
+
+- e627f50: Add refill comparison, refill size facts, and refill offering admin strings.
+
 ## 0.79.2
 
 _Published 2027-01-01._
