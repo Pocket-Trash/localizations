@@ -3144,7 +3144,7 @@ export const enUS = {
       measurementSystem: "Measurement system options",
       measurementSystemLabel: "Measurement system",
       metric: "Metric",
-      millimeters: "Millimeters",
+      millimeters: "Millimetres",
       profileVisibilityDescription:
         "Private profiles are hidden from People search and profile pages. Your public content shows “Private user” instead of your username and avatar; content titles and descriptions stay unchanged.",
       profileVisibilityLabel: "Profile visibility",

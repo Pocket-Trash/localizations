@@ -1997,7 +1997,7 @@ export const esMX = {
         aliases: "Alias",
         and: "y",
         clearOutlineHelp:
-          "Elimina el contorno trazado y los valores de la punta medidos a partir de la foto. Un contorno nuevo requiere una ejecución de seed revisada.",
+          "Elimina el contorno trazado y los valores de la punta medidos a partir de la foto. Un contorno nuevo requiere una carga de datos revisada.",
         compatibilityGroup: "Grupo de compatibilidad",
         compatibilityMembership: "Pertenencia de compatibilidad",
         compatibilityRelationship: "Relación de compatibilidad",
