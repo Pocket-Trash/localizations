@@ -1322,6 +1322,9 @@ export type CompleteLocalizationResource = Readonly<{
         proposed: string;
         noValue: string;
         proposedRemoval: string;
+        proposePhotoRemoval: string;
+        photoProposedForRemoval: string;
+        liveChanged: string;
         submittedBy: string;
         submittedAt: string;
         reviewerReasonLabel: string;

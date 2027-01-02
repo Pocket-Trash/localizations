@@ -1446,6 +1446,10 @@ export const enUS = {
         proposed: "Proposed",
         noValue: "No value",
         proposedRemoval: "Remove value",
+        proposePhotoRemoval: "Suggest removing this photo",
+        photoProposedForRemoval: "Suggested for removal",
+        liveChanged:
+          "Staff changed {fields} after you suggested this. Your changes are kept; check these fields before saving.",
         submittedBy: "Submitted by {name}",
         submittedAt: "Submitted {date}",
         reviewerReasonLabel: "Reason for the submitter (optional)",
@@ -1486,7 +1490,7 @@ export const enUS = {
         detailsTooLong: "Enter {maxLength} characters or fewer.",
         invalidSourceUrl: "Enter a valid source URL.",
         noChanges:
-          "Change at least one field or add a photo before submitting.",
+          "Change at least one field or add or remove a photo before submitting.",
       },
     },
     slider: {
