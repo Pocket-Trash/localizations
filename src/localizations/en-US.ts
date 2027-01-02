@@ -1490,7 +1490,7 @@ export const enUS = {
         detailsTooLong: "Enter {maxLength} characters or fewer.",
         invalidSourceUrl: "Enter a valid source URL.",
         noChanges:
-          "Change at least one field or add a photo before submitting.",
+          "Change at least one field or add or remove a photo before submitting.",
       },
     },
     slider: {

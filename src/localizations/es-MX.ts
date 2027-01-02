@@ -1519,7 +1519,7 @@ export const esMX = {
         detailsTooLong: "Escribe {maxLength} caracteres o menos.",
         invalidSourceUrl: "Escribe una URL de origen válida.",
         noChanges:
-          "Cambia al menos un campo o agrega una foto antes de enviar la sugerencia.",
+          "Cambia al menos un campo o agrega o quita una foto antes de enviar la sugerencia.",
       },
     },
     slider: {
